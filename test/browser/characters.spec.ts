@@ -8,6 +8,7 @@ import {CharacterLibraryService} from '../../apps/server/src/characters.ts'
 import {CharacterAssets} from '../../apps/server/src/character-assets.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -72,6 +73,7 @@ test('character library, editor, historical revisions and pinned chronicles in t
         collections:i<2?[seafarers.id]:[seafarers.id,night.id]})
       if(i===0)library.select({ids:[saved.character.id],operation:'favorite'})
     }
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Characters',exact:true}).click()
     await expect(page.getByRole('heading',{name:'Iona Vale'})).toBeVisible()
     await expect(page.locator('.characterCards article')).toHaveCount(4)
@@ -134,6 +136,7 @@ test('character library, editor, historical revisions and pinned chronicles in t
     await expect(page.getByRole('dialog')).toContainText('keeps a log of the copper lamps')
     await expect(page.getByRole('dialog')).not.toContainText('Never send this')
     await button('Close').click()
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Characters',exact:true}).click()
     await page.getByLabel('Show',{exact:true}).selectOption('recent')
     await expect(page.locator('.characterCards article')).toHaveCount(1)

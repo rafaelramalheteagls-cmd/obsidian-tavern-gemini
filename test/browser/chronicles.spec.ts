@@ -10,6 +10,7 @@ import {PersonaService} from '../../apps/server/src/personas.ts'
 import {Profiles} from '../../apps/server/src/profiles.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -46,6 +47,7 @@ test('Chronicles creates and resumes independent sessions and shows historical c
     await context.route('**/*',route=>new URL(route.request().url()).origin===host.origin?route.continue():route.abort())
     await context.routeWebSocket('**/*',ws=>ws.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await button('New campaign').click()
     await page.getByLabel('Campaign title').fill('Harbor lights')
@@ -93,12 +95,15 @@ test('Chronicles creates and resumes independent sessions and shows historical c
     await expect(page.locator('.workspace header')).toContainText('Quiet morning')
     await expect(page.locator('.row')).toHaveCount(0)
 
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await campaignCard().getByRole('button',{name:'Open campaign'}).click()
     await member('Evening watch').getByRole('button',{name:'Resume conversation'}).click()
     await expect(page.locator('.workspace header')).toContainText('Evening watch')
     await expect(page.getByText('Follow the copper lamp to my quay.')).toBeVisible()
+    await page.getByRole('button',{name:'Session details',exact:true}).click()
     await expect(page.getByRole('complementary',{name:'Session details'})).toContainText('Harbor profile')
+    await page.keyboard.press('Escape')
     await expect(page.locator('footer')).toContainText('Offline demo')
     await button('Inspect prompt').click()
     await expect(page.getByRole('dialog')).toContainText('A winter courier.')
@@ -107,13 +112,16 @@ test('Chronicles creates and resumes independent sessions and shows historical c
     await page.getByRole('textbox',{name:'Write a message…'}).fill('What does the lantern mark?')
     await button('Send').click()
     await expect(page.getByText(/One flash for the ferry/)).toBeVisible()
+    await page.getByRole('button',{name:'Session details',exact:true}).click()
     await expect(page.getByRole('complementary',{name:'Session details'})).toContainText('Selected reply used configuration 1')
+    await page.keyboard.press('Escape')
     await screenshots('04-active-chat')
     await page.getByRole('button',{name:'Branch here',exact:true}).last().click()
     await expect(page.locator('nav [aria-current]')).toContainText('Branch')
 
     const revision=characters.save({id:original.character.id,expectedRevision:original.revision.id,
       fields:{...card,description:'The keeper now maps the western harbor.'},tags:[],collections:[]})
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await campaignCard().getByRole('button',{name:'Open campaign'}).click()
     await expect(member('Evening watch').getByRole('button',{name:/Open branch/})).toBeVisible()
@@ -125,7 +133,9 @@ test('Chronicles creates and resumes independent sessions and shows historical c
     await expect(member('Evening watch')).toContainText('Configuration 2')
     await member('Evening watch').getByRole('button',{name:'Resume conversation'}).click()
     await expect(page.getByText(/One flash for the ferry/)).toBeVisible()
+    await page.getByRole('button',{name:'Session details',exact:true}).click()
     await expect(page.getByRole('complementary',{name:'Session details'})).toContainText('Selected reply used configuration 1')
+    await page.keyboard.press('Escape')
     await button('Inspect prompt').click()
     await expect(page.getByRole('dialog')).toContainText('maps the western harbor')
     await expect(page.getByRole('dialog')).toContainText('Mara Quill')
@@ -133,12 +143,14 @@ test('Chronicles creates and resumes independent sessions and shows historical c
     await expect(page.getByRole('dialog')).toContainText('Follow the copper lamp to my quay.')
     await button('Close').click()
 
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await campaignCard().getByRole('button',{name:'Open campaign'}).click()
     await button('Archive campaign').click()
     await expect(page.getByText('Archived campaign · Sessions are read-only.')).toBeVisible()
     await member('Evening watch').getByRole('button',{name:'Resume conversation'}).click()
     await expect(page.getByRole('textbox',{name:'Write a message…'})).toBeDisabled()
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await page.getByLabel('Show campaigns').selectOption('archived')
     await campaignCard().getByRole('button',{name:'Open campaign'}).click()

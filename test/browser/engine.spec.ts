@@ -9,6 +9,7 @@ import {Narrative} from '../../apps/server/src/index.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {engineFixture,balanced,concise} from '../fixtures/engine-reference.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -47,6 +48,7 @@ test('reviews a preset, edits scoped modules, previews activation and pins saved
     })
     await context.routeWebSocket('**/*',ws=>ws.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Obsidian Engine',exact:true}).click()
     await expect(page.getByRole('complementary',{name:'Engine details'})).not.toContainText('Lantern watch')
     const real=process.env.TAVERN_ENGINE_REFERENCE

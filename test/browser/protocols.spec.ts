@@ -10,6 +10,7 @@ import {openLocal} from '../../apps/server/src/http.ts'
 import {captureGateway} from '../fixtures/compilation.ts'
 import {protocolFixture} from '../fixtures/protocols.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -45,6 +46,7 @@ test('inspects expanded modes, malformed nested syntax and expanded budget limit
     await page.screenshot({path:'test-results/phase-3.4/'+name+'.png',animations:'disabled'})
   }
   const inspect=async(title:string)=>{
+    await openWorkspaceNavigation(page)
     await button(title).click()
     await button('Inspect prompt').click()
   }
@@ -88,7 +90,9 @@ test('inspects expanded modes, malformed nested syntax and expanded budget limit
     await shot('05-expanded-budget')
     await dialog.getByRole('button',{name:'Close',exact:true}).click()
 
+    await openWorkspaceNavigation(page)
     await page.getByRole('combobox',{name:'Language',exact:true}).selectOption('pt-BR')
+    await page.keyboard.press('Escape')
     await page.setViewportSize({width:390,height:844})
     await button('Inspecionar prompt').click()
     await expect(page.getByRole('region',{name:'Estado da compilação'})).toContainText('Compilação bloqueada')

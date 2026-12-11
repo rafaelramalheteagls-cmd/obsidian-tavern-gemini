@@ -11,6 +11,7 @@ import {PresetLibrary} from '../../apps/server/src/presets.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {closing,fullNexus,ompPreset,opening,prose} from '../fixtures/omp.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -97,6 +98,7 @@ test('inspects exact artifacts, compares locally, and exports bounded evidence i
     })
     await context.routeWebSocket('**/*',socket=>socket.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await button('Inspector Quay').click()
     await button('Quick Inspector').click()
     await expect(page.getByRole('region',{name:'Quick Inspector'})).toContainText('Estimated input')
@@ -208,6 +210,7 @@ test('inspects exact artifacts, compares locally, and exports bounded evidence i
     await shot('12-desktop-historical',history.locator('.inspectHistoricalRecord'))
     await close()
 
+    await openWorkspaceNavigation(page)
     await button('Blocked Workshop').click()
     await prompt()
     await navigate('Diagnostics')
@@ -219,6 +222,7 @@ test('inspects exact artifacts, compares locally, and exports bounded evidence i
     await close()
     await page.locator('.navToggle').click()
     await page.getByLabel('Language',{exact:true}).selectOption('pt-BR')
+    await openWorkspaceNavigation(page)
     await button('Blocked Workshop').click()
     await button('Inspecionar prompt').click()
     await scope.getByLabel('Seção do inspetor',{exact:true}).selectOption('diagnostics')

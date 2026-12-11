@@ -12,6 +12,7 @@ import {prepareGeneration} from '../../apps/server/src/prepare-generation.ts'
 import {closing,completeOmp,fixtureRecord,footerRecords,fullNexus,opening,prose} from '../fixtures/omp.ts'
 import {reviewOmpPreset} from '../fixtures/omp-reference.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -76,7 +77,7 @@ test('renders all OMP schemas and recovers, inspects and swipes from the real of
   const input=page.getByRole('textbox',{name:'Write a message…'})
   const outside:string[]=[]
   const go=async(title:string)=>{
-    if(page.viewportSize()!.width<600)await page.locator('.navToggle').click()
+    await openWorkspaceNavigation(page)
     await button(title).click()
     await expect(page.getByRole('heading',{name:title,exact:true,level:1})).toBeVisible()
   }
@@ -187,6 +188,7 @@ test('renders all OMP schemas and recovers, inspects and swipes from the real of
     await shot('09-desktop-raw')
     await button('Close').click()
 
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Settings',exact:true}).click()
     await button('Appearance').click()
     await page.getByText('Tracker visibility',{exact:true}).click()
@@ -204,11 +206,13 @@ test('renders all OMP schemas and recovers, inspects and swipes from the real of
     await go('Quay Watch')
     await expect(panel('T05')).toHaveCount(0)
     await expect(panel('T02').locator('summary')).toBeVisible()
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Settings',exact:true}).click()
     await button('Appearance').click()
     await save(()=>page.getByLabel('Render native panels').uncheck())
     await go('Quay Watch')
     await expect(page.getByLabel('Raw response',{exact:true})).toContainText('<obs_nexus>')
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Settings',exact:true}).click()
     await button('Appearance').click()
     await save(()=>page.getByLabel('Render native panels').check())
