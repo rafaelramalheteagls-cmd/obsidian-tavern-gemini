@@ -10,3 +10,6 @@
 - D008: Separate repositories approved for coordination: official is canonical; experimental is isolated AI Studio workspace. Selective mirrored documents, no force push, no full-tree integration.
 - D009: Codex Cloud deferred and local Codex reserved. Gemini is the current implementation candidate for isolated UX prototypes, subject to separate task authorization; stability remains an integration gate.
 - D010: Verify inbound AI Studio sync with a read-only challenge before dispatching any implementation.
+
+- D011: Inbound challenge verified from owner-relayed Gemini response. AI Studio lacks local .git; coordinator verifies remote commits, Gemini reports workspace evidence without inventing SHA.
+- D012: Owner authorizes OBS-002.1 only; isolated prototype may precede stability corrections, but official integration remains gated. Owner-assisted non-force experimental publication of this slice authorized.

@@ -1,0 +1,2 @@
+# Readiness review
+Owner-relayed Gemini response matched OBS-000 challenge and protocol v2, reported all six files read and no edits, push or live inference. Local Git revision unavailable. Owner-relayed Codex response reports identical trees between local a8f1f1f and public c6bc4a0, isolated checkout of eb318ea, and historical 261 Vitest + 22 Playwright passes; no rerun. Local report not independently accessed. No new runtime validation by coordinator. OBS-001 remains deferred.
