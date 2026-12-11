@@ -1,0 +1,28 @@
+
+Running 21 tests using 1 worker
+
+(node:12952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 test\browser\appearance.spec.ts:17:1 › previews appearance, restores legacy layout and exercises all workspace routes on mobile (4.0s)
+  ok  2 test\browser\card-transfer.spec.ts:13:1 › previews and confirms PNG imports, handles duplicates and reviews a lossy export on loopback (1.5s)
+  ok  3 test\browser\characters.spec.ts:14:1 › character library, editor, historical revisions and pinned chronicles in two layouts (3.1s)
+  ok  4 test\browser\chronicles.spec.ts:16:1 › Chronicles creates and resumes independent sessions and shows historical configurations (4.1s)
+  ok  5 test\browser\client.spec.ts:26:1 › T07 T08 paired local desktop, streaming, persistence, edit, branch and cancel (3.9s)
+  ok  6 test\browser\client.spec.ts:77:1 › T08 narrow layout, PT-BR, Unicode, keyboard and inert HTML (2.3s)
+  ok  7 test\browser\client.spec.ts:102:1 › Connections persist, renew, select and keep discovery and live actions gated (1.3s)
+  ok  8 test\browser\client.spec.ts:153:1 › BeaverNet synthetic review matches the proposed hash and cannot send without credentials (1.2s)
+  ok  9 test\browser\client.spec.ts:192:1 › workspace routes, resize, focus and mobile drawers preserve an accepted chronicle (2.6s)
+  ok 10 test\browser\compilation.spec.ts:17:1 › shows complete and blocked compilations, dispatches the exact reviewed fixture and blocks stale or unresolved sends (1.5s)
+  ok 11 test\browser\consolidation.spec.ts:17:1 › imports the reviewed reference and exercises its five operations through the offline workspace (8.8s)
+  ok 12 test\browser\credentials.spec.ts:19:1 › manages a Windows key in the paired UI, keeps it across restart and probes only the loopback fixture (7.0s)
+  ok 13 test\browser\engine.spec.ts:15:1 › reviews a preset, edits scoped modules, previews activation and pins saved revisions in both layouts (3.0s)
+  ok 14 test\browser\inspector.spec.ts:18:1 › inspects exact artifacts, compares locally, and exports bounded evidence in both layouts (4.5s)
+  ok 15 test\browser\interactive.spec.ts:14:1 › paired web review, explicit send, reload and mobile pre-header stop on loopback (5.1s)
+  ok 16 test\browser\live-access.spec.ts:18:1 › connects with unlimited local limits, restores on restart and explicitly dispatches each chat operation (6.5s)
+  ok 17 test\browser\model-budget.spec.ts:16:1 › configures pinned model revisions and inspects strict, history and unsupported budgets on desktop and mobile (3.5s)
+  ok 18 test\browser\omp.spec.ts:19:1 › renders all OMP schemas and recovers, inspects and swipes from the real offline workspace (7.0s)
+  ok 19 test\browser\personas.spec.ts:12:1 › personas manage defaults and revisions without changing an existing chronicle (2.8s)
+  ok 20 test\browser\phase13.spec.ts:42:1 › owner chat, local swipes, interrupted recovery, revocation and bilingual evidence (5.4s)
+  ok 21 test\browser\protocols.spec.ts:16:1 › inspects expanded modes, malformed nested syntax and expanded budget limits on desktop and mobile (1.7s)
+
+  21 passed (1.4m)

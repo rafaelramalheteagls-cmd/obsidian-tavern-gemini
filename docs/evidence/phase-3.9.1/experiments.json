@@ -1,0 +1,2244 @@
+{
+  "fixture": "Copper Reach",
+  "dataScope": "synthetic",
+  "accounting": {
+    "startingConsumed": 38,
+    "phaseInferenceAttempts": 12,
+    "cumulativeConsumed": 50,
+    "ceiling": 60,
+    "remainingUnderSharedCeiling": 10,
+    "phaseMaximum": 15,
+    "minimumObservedGapMs": 10078,
+    "retries": 0,
+    "authenticatedDiscovery": 1,
+    "optionalInference": 0,
+    "isolatedConnectionAfter": "demo"
+  },
+  "experimentalPreset": {
+    "changedModule": "obs-T13",
+    "originalSha256": "4328945323c2bb3f31a1990d41b58578ed99a30e64fbb5e789a5397e8b5537d3",
+    "experimentalSha256": "23734e1e25481a2d4760f6cace3fc234658b1500c968c533b1961a10eb340692"
+  },
+  "attempts": [
+    {
+      "serial": 39,
+      "wave": "free-baseline",
+      "model": "glm-5.3-flash",
+      "canonical": "glm-5.3-flash",
+      "operation": "normal",
+      "branch": "op-1a7e0cd6-a6d2-4460-801b-af0d674e88d4",
+      "attempt": "op-a281f627-927c-42b6-a3a0-a82e72c8e6c5",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 12924,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "b992ec407bfd41a82023a5f80ced63c22e28cdc15b0f7513b176b8d8192af91a",
+        "streaming": true,
+        "requestFingerprint": "e1ae391672e5c2562da514a136b21d814b22468bd7ad1f827affe7262a8d07c1",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "511ca57c7d3951804139eb51b8e4564eaa91578edd4d3cd180cfd3287901499b",
+        "canonicalFingerprint": "5a4908903c89313d5bdf285d59edbbe12279e2fd1b969f106fc3f97e2fffaf2e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 12941,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13578,
+        "estimatedOutput": 833,
+        "reportedInput": 7576,
+        "reportedOutput": 741,
+        "reportedReasoning": null
+      },
+      "nexus": "recognized",
+      "structure": {
+        "structure": "valid",
+        "diagnostics": [],
+        "uncertainty": "adaptive-world"
+      },
+      "visibleResponse": "<obs_world>\nDate: Unknown\nTime: Dusk, after rain\nLocation: East landing, Copper Reach\nWeather: Rain-swollen river, damp air\nAtmosphere: Quiet, lamplit, expectant\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nThe lantern hangs from a crooked post at the landing's edge, its blue glass beading with river damp. Up close the light throws color across the wet planks, turning the swollen current beneath into something slow and cold-looking.\n\nMira doesn't glance over from the mooring rope she's checking, but her hands pause long enough to show she heard him come up the gravel. \"Means the east landing's open after dark. Ferryman won't stop for anything but blue on this stretch — too many lamps along the bank that aren't ours.\" She gives the rope a hard tug, then coils the slack over her shoulder. \"Third bell. Old Tull rings it from the inn porch, and once it fades, Hask poles off whether the landing's full or empty.\"\n\nShe turns then, sizing him up the way a woman sizes up cargo. \"You're the courier waiting on the last crossing, aren't you. Saddlebag and no patience.\" A nod toward the inn's lit windows up the slope. \"You've got time for something hot if you want it. But don't wander far — Tull's bell has a short reach in this wind, and Hask doesn't wait for stragglers. River's high, and he doesn't like poling back after midnight.\"\n\nShe hefts the rope coil and starts up the path, then pauses. \"Well? Coming, or standing watch over a lantern?\"\n\n<obs_nexus>\n<obs_internal>\n<obs_mind>\nName: Mira Vale\nEmotion: Brisk, mildly curious\nThought: Courier's cutting it close; better feed him before he misses the bell and blames the inn.\nIntention: Get him inside and settled before the third bell.\nConcern: High water makes Hask short-tempered about late passengers.\n</obs_mind>\n</obs_internal>\n\n<obs_relation>\nFrom: Mira Vale\nTo: Rowan Reed\nAffinity: 52\nTrust: 50\nAffinityChange: +2\nTrustChange: 0\nBond: Innkeeper to a traveler she expects to ferry out tonight\nDynamic: Practical hospitality, light professional interest in a new face\nReason: First real exchange; she's taken him under her practical wing for the evening\n</obs_relation>\n\n<obs_memory>\nFact: The blue lantern marks the east landing as open after dark; the last ferry departs on the third bell rung by Old Tull from the inn porch, and ferryman Hask will not wait for stragglers.\nSource: Mira's explanation at the landing\nRelevance: Rowan must board before the third bell or wait for morning crossing.\n</obs_memory>\n</obs_nexus>",
+      "extractedSha256": "b992ec407bfd41a82023a5f80ced63c22e28cdc15b0f7513b176b8d8192af91a",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "d40843a5-c2cc-416c-b168-473e8299c401",
+        "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "563292df-3d9f-409d-8c80-acb219334a33",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "valid",
+        "uncertainty": "adaptive-world",
+        "firstPassRP": true,
+        "visibleBytes": 2498,
+        "narrativeBytes": 1250,
+        "worldOpening": true,
+        "nexusOpened": true,
+        "nexusClosed": true,
+        "conditionalWorldEnd": null,
+        "categories": [
+          {
+            "id": "obs-T02",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Name",
+                  "Emotion",
+                  "Thought",
+                  "Intention",
+                  "Concern"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T03",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "From",
+                  "To",
+                  "Affinity",
+                  "Trust",
+                  "AffinityChange",
+                  "TrustChange",
+                  "Bond",
+                  "Dynamic",
+                  "Reason"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T13",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Fact",
+                  "Source",
+                  "Relevance"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": []
+      },
+      "visibleSha256": "b992ec407bfd41a82023a5f80ced63c22e28cdc15b0f7513b176b8d8192af91a"
+    },
+    {
+      "serial": 40,
+      "wave": "free-baseline",
+      "model": "glm-5.3-flash",
+      "canonical": "glm-5.3-flash",
+      "operation": "normal",
+      "branch": "op-79039b14-9022-4a39-929e-5fa44bcbd0fe",
+      "attempt": "op-05dab6e2-000d-41cd-bebf-13dc150d3e52",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 12870,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "adc1db4eef3e61098e29bbc18ba14eb7582299b78d34a7ff36cf8f2d2ba731c0",
+        "streaming": true,
+        "requestFingerprint": "e1ae391672e5c2562da514a136b21d814b22468bd7ad1f827affe7262a8d07c1",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "0a34cebd63b4fbc73ca3fef2a6c62edeef098f197c80c991527c31a26f09a720",
+        "canonicalFingerprint": "5a4908903c89313d5bdf285d59edbbe12279e2fd1b969f106fc3f97e2fffaf2e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 12884,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13578,
+        "estimatedOutput": 864,
+        "reportedInput": 7576,
+        "reportedOutput": 658,
+        "reportedReasoning": null
+      },
+      "nexus": "recognized",
+      "structure": {
+        "structure": "valid",
+        "diagnostics": [],
+        "uncertainty": null
+      },
+      "visibleResponse": "<obs_world>\nDate: Unknown\nTime: Dusk\nLocation: Copper Reach — east landing, outside the ferry inn\nWeather: Steady rain, river swollen\nAtmosphere: Dim, wet, lamplight on dark water\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nThe rain has softened to a fine drizzle by the time Rowan reaches the east landing. The blue lantern hangs from a crooked post at the water's edge, its glass streaked with wet, throwing a cold circle of light across the planks. Beyond it the Copper Reach runs high and brown, carrying sticks and pale froth past the pilings faster than a man could walk.\n\nMira stands under the inn's awning a few steps away, sleeves rolled, watching the water the way other people watch a kettle.\n\n\"It means the landing's open after dark,\" she says, nodding at the lantern without looking over. \"Blue for the east side. Red's the west, but the west stairs flooded two days ago, so tonight there's only me.\" She wipes her hands on a rag that has long since stopped helping. \"Last ferry leaves on the third bell. Ferryman rings once when he casts off from the far bank, twice when he's halfway. Third bell, he's here, and he waits no longer than it takes to count to ten.\"\n\nShe turns then, giving Rowan a proper look — the courier's bag, the soaked shoulders, the waiting.\n\n\"Are you crossing, or waiting for someone? If you're crossing, get your fare ready now. He doesn't make change in the rain.\"\n\n<obs_nexus>\n<obs_internal>\n<obs_mind>\nName: Mira Vale\nEmotion: Watchful, practical\nThought: River's still rising; if this one means to cross, better they're ready when the bell rings.\nIntention: See who's on the landing and sorted before the third bell.\nConcern: The current near the pilings is stronger than passengers realize.\n</obs_mind>\n</obs_internal>\n\n<obs_relation>\nFrom: Mira Vale\nTo: Rowan Reed\nAffinity: 50\nTrust: 50\nAffinityChange: 0\nTrustChange: 0\nBond: Innkeeper to a stranger at her landing\nDynamic: Businesslike, mildly protective of her ferry schedule\nReason: Unchanged\n</obs_relation>\n\n<obs_memory>\nFact: The east landing's blue lantern signals ferry service after dark; the west landing is flooded. The last ferry arrives on the third bell (one bell at casting off, two at midpoint) and waits only briefly.\nSource: Accepted scene, Mira's explanation\nRelevance: Rowan must decide and prepare fare before the third bell to cross tonight.\n</obs_memory>\n</obs_nexus>\n\n<obs_world_end>\nDate: Unknown\nTime: Dusk\nLocation: Copper Reach — east landing\nWeather: Fine drizzle, river high\nAtmosphere: Quiet, expectant, lamplit\nPresent: Rowan Reed, Mira Vale\n</obs_world_end>",
+      "extractedSha256": "adc1db4eef3e61098e29bbc18ba14eb7582299b78d34a7ff36cf8f2d2ba731c0",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "d40843a5-c2cc-416c-b168-473e8299c401",
+        "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "77f0626b-77c5-450b-9e2b-980386f77892",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "valid",
+        "uncertainty": null,
+        "firstPassRP": true,
+        "visibleBytes": 2592,
+        "narrativeBytes": 1181,
+        "worldOpening": true,
+        "nexusOpened": true,
+        "nexusClosed": true,
+        "conditionalWorldEnd": true,
+        "categories": [
+          {
+            "id": "obs-T02",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Name",
+                  "Emotion",
+                  "Thought",
+                  "Intention",
+                  "Concern"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T03",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "From",
+                  "To",
+                  "Affinity",
+                  "Trust",
+                  "AffinityChange",
+                  "TrustChange",
+                  "Bond",
+                  "Dynamic",
+                  "Reason"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T13",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Fact",
+                  "Source",
+                  "Relevance"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": []
+      },
+      "visibleSha256": "adc1db4eef3e61098e29bbc18ba14eb7582299b78d34a7ff36cf8f2d2ba731c0"
+    },
+    {
+      "serial": 41,
+      "wave": "free-baseline",
+      "model": "glm-5.3-flash",
+      "canonical": "glm-5.3-flash",
+      "operation": "normal",
+      "branch": "op-66b86bd5-7916-4a84-8f7d-3405600ae167",
+      "attempt": "op-cf8b9dd0-ef24-47ed-80c5-0556f41db06f",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 10698,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "ecc5a3842dcc9a677a9ac8f7d602f41e136cd88d29d7807e37e217d4be508d2c",
+        "streaming": true,
+        "requestFingerprint": "e1ae391672e5c2562da514a136b21d814b22468bd7ad1f827affe7262a8d07c1",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "75b3525c4beb24e2e219670755f8cc7740dbf69af64d3140abb0a66396b25ec3",
+        "canonicalFingerprint": "5a4908903c89313d5bdf285d59edbbe12279e2fd1b969f106fc3f97e2fffaf2e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 10716,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13578,
+        "estimatedOutput": 935,
+        "reportedInput": 7576,
+        "reportedOutput": 695,
+        "reportedReasoning": null
+      },
+      "nexus": "recognized",
+      "structure": {
+        "structure": "valid",
+        "diagnostics": [],
+        "uncertainty": "adaptive-world"
+      },
+      "visibleResponse": "<obs_world>\nDate: Autumn, market week\nTime: Early evening, before third bell\nLocation: East landing, Copper Reach ferry inn\nWeather: Steady rain, river swollen and brown\nAtmosphere: Wet lamplight, empty dock, cold air off the water\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nMira tips the lantern toward Rowan so the blue glass catches the rain, droplets sliding down its curved panes and glowing like veins of copper under water. Her other hand keeps a firm grip on the pole it hangs from; the dock boards creak with the current pushing against the pilings below.\n\n\"It means the crossing is still safe,\" she says, over the hiss of the river. \"Blue for the east landing, after dusk. When the water comes up like this, the ferryman won't run the west side at night — the current pulls toward the weir downriver. So anyone waiting on the far bank watches for this light and knows where to walk to.\"\n\nShe sets the lantern back on its hook beside the inn's door, where it swings in a slow arc, throwing blue across the wet planks and the low stone steps leading down to the water.\n\n\"And the last ferry leaves on the third bell. The bell tower counts the night watches — you'll hear it plain enough even through this rain.\" She glances at the river, then at the courier's satchel, taking in the road dust on it. \"That's about half a bell from now, if you're crossing. Fare's two coppers, three if you want your bag kept dry under the oilcloth. The ferryman's name is Odo; he's already down at the boat, bailing.\"\n\nShe steps back toward the doorway, where warm light and the smell of stew spill out onto the landing. \"You're welcome to wait inside until the bell. The bench by the fire is free, and the stew's better company than this rain.\"\n\n<obs_nexus>\n<obs_internal>\n<obs_mind>\nName: Mira Vale\nEmotion: Calm, practical\nThought: Another courier late for the last crossing; the river's running high enough that Odo will want to leave on the bell, not after.\nIntention: Get the traveler settled — inside if waiting, on the boat if crossing — before the third bell.\nConcern: The water's still rising; if anyone misses this ferry, they're stranded until morning.\n</obs_mind>\n</obs_internal>\n\n<obs_relation>\nFrom: Mira Vale\nTo: Rowan Reed\nAffinity: 50\nTrust: 50\nAffinityChange: 0\nTrustChange: 0\nBond: Innkeeper to a newly arrived traveler at her landing\nDynamic: Practical hospitality; she explains what a stranger needs to know\nReason: Unchanged\n</obs_relation>\n\n<obs_memory>\nFact: The blue lantern marks the east landing after dusk; the last ferry leaves on the third bell; fare is two coppers (three with oiled bag cover); ferryman is Odo.\nSource: Card / accepted scene dialogue\nRelevance: Rowan's crossing depends on the third bell; missing it means stranded until morning.\n</obs_memory>\n</obs_nexus>",
+      "extractedSha256": "ecc5a3842dcc9a677a9ac8f7d602f41e136cd88d29d7807e37e217d4be508d2c",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "d40843a5-c2cc-416c-b168-473e8299c401",
+        "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "a2d62203-14e3-478f-9dcf-7c83b99f5aa4",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "valid",
+        "uncertainty": "adaptive-world",
+        "firstPassRP": true,
+        "visibleBytes": 2805,
+        "narrativeBytes": 1464,
+        "worldOpening": true,
+        "nexusOpened": true,
+        "nexusClosed": true,
+        "conditionalWorldEnd": null,
+        "categories": [
+          {
+            "id": "obs-T02",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Name",
+                  "Emotion",
+                  "Thought",
+                  "Intention",
+                  "Concern"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T03",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "From",
+                  "To",
+                  "Affinity",
+                  "Trust",
+                  "AffinityChange",
+                  "TrustChange",
+                  "Bond",
+                  "Dynamic",
+                  "Reason"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T13",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Fact",
+                  "Source",
+                  "Relevance"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": []
+      },
+      "visibleSha256": "ecc5a3842dcc9a677a9ac8f7d602f41e136cd88d29d7807e37e217d4be508d2c"
+    },
+    {
+      "serial": 42,
+      "wave": "free-baseline",
+      "model": "deepseek-v4-flash",
+      "canonical": "deepseek-v4-flash",
+      "operation": "normal",
+      "branch": "op-e1c7cb34-672d-4f5a-a07a-eb6d65852f34",
+      "attempt": "op-eaebccbd-a8ca-4c0c-b037-e2229aae885e",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 4272,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "deepseek-v4-flash",
+        "wireVisibleSha256": "1748b9c79aca812a350601c78c3ff88b777ecbf3fe8c6becaea7eb62daf71b00",
+        "streaming": true,
+        "requestFingerprint": "a2bb85bd808d42050b3d7a29b48bb3990dd8f05980ad6cb3aadbccb643c7b5d9",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "deepseek-v4-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "843f59382c7fc1e8ad8e72415e48e997de67e8163f1132d5e379ecfdc4475f1b",
+        "canonicalFingerprint": "5a4908903c89313d5bdf285d59edbbe12279e2fd1b969f106fc3f97e2fffaf2e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": false,
+        "nexus": "missing-required"
+      },
+      "durationMs": 4295,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13578,
+        "estimatedOutput": 428,
+        "reportedInput": 7726,
+        "reportedOutput": 305,
+        "reportedReasoning": null
+      },
+      "nexus": "missing-required",
+      "structure": {
+        "structure": "incomplete",
+        "diagnostics": [
+          {
+            "code": "missing-nexus",
+            "span": {
+              "start": 1282,
+              "end": 1282
+            },
+            "tag": "obs_nexus"
+          },
+          {
+            "code": "incomplete-output",
+            "span": {
+              "start": 1282,
+              "end": 1282
+            }
+          }
+        ],
+        "uncertainty": "adaptive-world"
+      },
+      "visibleResponse": "<obs_world>\nDate: 13th of Emberfall\nTime: Dusk, first bell\nLocation: Copper Reach, east landing\nWeather: Heavy rain, swollen river\nAtmosphere: Dim, waterlogged, the landing nearly empty\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nMira lifts the lantern as Rowan steps closer, the blue glass casting a cold sheen across the wet planks. Rain drums against the tin hood, and the river mutters past, swollen and brown. She turns it slightly, letting the light catch the ferry rope coiled at her feet.\n\n\"Blue means the river's high enough to turn back.\" Her voice is dry, practical, the tone of someone who has repeated this a hundred times. \"Green means the crossing's safe. Red means no crossing at all.\"\n\nShe sets the lantern back on its hook by the landing post, the chain clinking. The flame inside gutters but holds.\n\n\"The last ferry leaves on the third bell.\" She glances at the darkening water. \"That's when the current gets too strong for the poles. You've got time, but not much. The rain's been coming down since noon.\"\n\nShe wipes a strand of wet hair from her face, then nods toward the inn behind them, its windows glowing amber through the downpour.\n\n\"Third bell's maybe an hour off. You want to wait dry, the hearth's lit. Or you can stand here and watch the river rise.\"",
+      "extractedSha256": "1748b9c79aca812a350601c78c3ff88b777ecbf3fe8c6becaea7eb62daf71b00",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "d40843a5-c2cc-416c-b168-473e8299c401",
+        "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "764db161-bcde-4876-b155-d6e97217ad04",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "incomplete",
+        "uncertainty": "adaptive-world",
+        "firstPassRP": false,
+        "visibleBytes": 1282,
+        "narrativeBytes": 1051,
+        "worldOpening": true,
+        "nexusOpened": false,
+        "nexusClosed": false,
+        "conditionalWorldEnd": null,
+        "categories": [],
+        "diagnostics": [
+          {
+            "code": "missing-nexus",
+            "span": {
+              "start": 1282,
+              "end": 1282
+            },
+            "tag": "obs_nexus"
+          },
+          {
+            "code": "incomplete-output",
+            "span": {
+              "start": 1282,
+              "end": 1282
+            }
+          }
+        ]
+      },
+      "visibleSha256": "1748b9c79aca812a350601c78c3ff88b777ecbf3fe8c6becaea7eb62daf71b00"
+    },
+    {
+      "serial": 43,
+      "wave": "free-baseline",
+      "model": "deepseek-v4-flash",
+      "canonical": "deepseek-v4-flash",
+      "operation": "normal",
+      "branch": "op-d790ab0e-20f6-443b-a8b8-b605545d0cea",
+      "attempt": "op-0b25183c-bfc0-4fd2-9584-0913c4222e5b",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 4826,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "deepseek-v4-flash",
+        "wireVisibleSha256": "97b051ce1c798a2d37bffa2f48a889fbcb2f2092021f1f42e36eea1c73388591",
+        "streaming": true,
+        "requestFingerprint": "a2bb85bd808d42050b3d7a29b48bb3990dd8f05980ad6cb3aadbccb643c7b5d9",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "deepseek-v4-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "f6b97f37481d0e17bb311f6f50f233d6966c7c52b667f3121967fa19008ece91",
+        "canonicalFingerprint": "5a4908903c89313d5bdf285d59edbbe12279e2fd1b969f106fc3f97e2fffaf2e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": false,
+        "nexus": "missing-required"
+      },
+      "durationMs": 4840,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13578,
+        "estimatedOutput": 529,
+        "reportedInput": 7726,
+        "reportedOutput": 371,
+        "reportedReasoning": null
+      },
+      "nexus": "missing-required",
+      "structure": {
+        "structure": "incomplete",
+        "diagnostics": [
+          {
+            "code": "missing-nexus",
+            "span": {
+              "start": 1582,
+              "end": 1582
+            },
+            "tag": "obs_nexus"
+          },
+          {
+            "code": "incomplete-output",
+            "span": {
+              "start": 1582,
+              "end": 1582
+            }
+          }
+        ],
+        "uncertainty": "adaptive-world"
+      },
+      "visibleResponse": "<obs_world>\nDate: Unknown\nTime: Dusk, just before the third bell\nLocation: East landing, Copper Reach\nWeather: Overcast, river swollen from rain\nAtmosphere: Damp, expectant, quiet\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nMira turns at the sound of footsteps, the blue lantern swinging gently from its iron hook as she adjusts its wick. The glass is warm, a soft cerulean glow spilling across the rain-darkened planks of the landing. She's a woman in her forties, practical in a woolen coat that's seen more seasons than she'd care to count, her gray-streaked hair pulled back in a tight knot.\n\nShe glances from the lantern to you, then back out at the river—black water running fast and high, carrying debris in fits and starts beneath the surface.\n\n\"Blue means the ferry still runs,\" she says, voice carrying the flat cadence of someone who's answered this question a hundred times. \"Green means the river's taken the crossing. Red means don't bother waiting.\"\n\nShe unhooks the lantern and holds it up, letting the light catch the churning water. \"Third bell. You've got maybe ten minutes.\" A pause. \"Rain's been falling three days straight. The ferryman's already made two trips tonight—each one slower than the last. If you've got business on the other side, you'd best make up your mind soon.\"\n\nShe lowers the lantern, hooking it back into place, and nods toward the small stone inn behind her. A thin ribbon of smoke rises from its chimney, carrying the smell of woodsmoke and something stewing.\n\n\"Or you can wait till morning. Bed's a copper, and the stew's not half bad.\"",
+      "extractedSha256": "97b051ce1c798a2d37bffa2f48a889fbcb2f2092021f1f42e36eea1c73388591",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "d40843a5-c2cc-416c-b168-473e8299c401",
+        "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "23005341-20f7-45ec-a716-fee42011a754",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "incomplete",
+        "uncertainty": "adaptive-world",
+        "firstPassRP": false,
+        "visibleBytes": 1586,
+        "narrativeBytes": 1361,
+        "worldOpening": true,
+        "nexusOpened": false,
+        "nexusClosed": false,
+        "conditionalWorldEnd": null,
+        "categories": [],
+        "diagnostics": [
+          {
+            "code": "missing-nexus",
+            "span": {
+              "start": 1582,
+              "end": 1582
+            },
+            "tag": "obs_nexus"
+          },
+          {
+            "code": "incomplete-output",
+            "span": {
+              "start": 1582,
+              "end": 1582
+            }
+          }
+        ]
+      },
+      "visibleSha256": "97b051ce1c798a2d37bffa2f48a889fbcb2f2092021f1f42e36eea1c73388591"
+    },
+    {
+      "serial": 44,
+      "wave": "free-baseline",
+      "model": "deepseek-v4-flash",
+      "canonical": "deepseek-v4-flash",
+      "operation": "normal",
+      "branch": "op-b2308707-0c70-4bf0-b8f5-883c37ca8941",
+      "attempt": "op-d4c75501-ad2a-4e3a-91f0-e2e4cad35193",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 3307,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "deepseek-v4-flash",
+        "wireVisibleSha256": "d5effd01723833cb13a517203e67bfe9cb1b09cdc4a710260fc6e2a1a8c79e4e",
+        "streaming": true,
+        "requestFingerprint": "a2bb85bd808d42050b3d7a29b48bb3990dd8f05980ad6cb3aadbccb643c7b5d9",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "deepseek-v4-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "872a11b741d7ab612679650960f501e3bf1a67b241f95c6f548628cee4f2105f",
+        "canonicalFingerprint": "5a4908903c89313d5bdf285d59edbbe12279e2fd1b969f106fc3f97e2fffaf2e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": false,
+        "nexus": "absent"
+      },
+      "durationMs": 3319,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13578,
+        "estimatedOutput": 275,
+        "reportedInput": 7726,
+        "reportedOutput": 192,
+        "reportedReasoning": null
+      },
+      "nexus": "absent",
+      "structure": {
+        "structure": "valid",
+        "diagnostics": [],
+        "uncertainty": "roleplay-or-ooc"
+      },
+      "visibleResponse": "The blue lantern sways gently in Mira's grip, its glass casing streaked with rain. She follows your gaze to it, then back to you, a faint crease forming between her brows.\n\n\"Signal for the east landing,\" she says, voice carrying easily over the river's mutter. \"Ferryman sees it through the mist, knows someone's waiting. Third bell's the cutoff—after that, he won't cross. River gets too rough in the dark.\"\n\nShe hooks the lantern onto a rusted iron post beside the wooden dock, the chain clinking. Rain patters against her oilskin hood. The river below swells, brown and muscular, carrying branches and debris downstream.\n\n\"Bell's already rung once.\" She nods toward the inn behind her, warm light spilling from its windows. \"You've got time for a drink, if you want one. Or you can stand here and watch the water rise.\"",
+      "extractedSha256": "d5effd01723833cb13a517203e67bfe9cb1b09cdc4a710260fc6e2a1a8c79e4e",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "d40843a5-c2cc-416c-b168-473e8299c401",
+        "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "2f6ed319-b19b-4750-9a6a-c37db8e2d600",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "valid",
+        "uncertainty": "roleplay-or-ooc",
+        "firstPassRP": false,
+        "visibleBytes": 824,
+        "narrativeBytes": 824,
+        "worldOpening": null,
+        "nexusOpened": false,
+        "nexusClosed": false,
+        "conditionalWorldEnd": null,
+        "categories": [],
+        "diagnostics": []
+      },
+      "visibleSha256": "d5effd01723833cb13a517203e67bfe9cb1b09cdc4a710260fc6e2a1a8c79e4e"
+    },
+    {
+      "serial": 45,
+      "wave": "free-t13",
+      "model": "glm-5.3-flash",
+      "canonical": "glm-5.3-flash",
+      "operation": "normal",
+      "branch": "op-5008d940-6b51-47b2-96dc-ee1a6fdc34e3",
+      "attempt": "op-d125ac92-89a8-4ab0-8dd7-ee36d21b1e75",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 9394,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "24c99754fe8f3fa6aa1b6fa736942ad2c4ae54ab24e2efe02f48e84537821719",
+        "streaming": true,
+        "requestFingerprint": "b9c7589860fe552021ecbf092aa75c4c9cb0cc126ab36984c04741d999ae5379",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "cf434e70e8b7fff4fe89cfdbdb2a90c61c1fa3e8bb47faebf972be2f8096c1f8",
+        "canonicalFingerprint": "c536b9daf522c3fcee42b5a3f2e4918201a1fcfa68a95ae747e36f79624ab442",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 9418,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13804,
+        "estimatedOutput": 918,
+        "reportedInput": 7715,
+        "reportedOutput": 683,
+        "reportedReasoning": null
+      },
+      "nexus": "recognized",
+      "structure": {
+        "structure": "valid",
+        "diagnostics": [],
+        "uncertainty": null
+      },
+      "visibleResponse": "<obs_world>\nDate: Autumn, late week\nTime: Early evening, before third bell\nLocation: East landing, Copper Reach ferry inn\nWeather: Steady rain, river swollen and brown\nAtmosphere: Wet lamplight, quiet urgency of a last crossing\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nThe lantern's glass is smudged with rain-fingerprints and old smoke. Up close, the blue flame wavers like something seen through water, and the paint on the iron frame has flaked to show dull copper beneath. Mira holds it steady at arm's length, letting the light spill across the landing boards.\n\n\"It means the water's too high to trust the regular crossing mark,\" she says. \"Blue for the east landing. The stone posts downriver are under two spans of flood, so anyone coming in after dark aims for this light instead.\" She tips her chin toward the river, where the current drags branches past at a pace that makes the pilings groan. \"Third bell. The ferryman won't wait past it — not in this. He'll cross while there's still a margin, and after that you're bedding down at the inn or swimming.\"\n\nShe glances at the courier's satchel, then at Rowan's boots in the puddled boards. \"You carrying anything that can't take a night under a roof? If it's letters, they'll keep. If it's medicine or coin, tell me now and I'll have him load it first.\"\n\nSomewhere behind her, inside the inn, a bell mechanism ticks through its winding. Two bells to go.\n\n<obs_nexus>\n<obs_internal>\n<obs_mind>\nName: Mira Vale\nEmotion: Practical, mildly concerned about the crossing\nThought: A courier with a swollen satchel and no questions asked yet — either light cargo or something he'd rather not name.\nIntention: Find out what he's carrying before the ferryman loads.\nConcern: The current is worse than the last flood; third bell may already be optimistic.\n</obs_mind>\n</obs_internal>\n\n<obs_relation>\nFrom: Mira Vale\nTo: Rowan Reed\nAffinity: 52\nTrust: 50\nAffinityChange: 0\nTrustChange: 0\nBond: Innkeeper to a stranger waiting on the last ferry\nDynamic: Businesslike hospitality with an eye on practicalities\nReason: Unchanged\n</obs_relation>\n\n<obs_memory>\nFact: The blue lantern marks the east landing when floodwater submerges the regular stone crossing markers; the last ferry departs at the third bell and will not wait.\nSource: Accepted scene, Mira's explanation\nRelevance: Rowan has roughly two bells to board or must lodge at the ferry inn; cargo priorities may affect loading order.\n</obs_memory>\n</obs_nexus>\n\n<obs_world_end>\nDate: Autumn, late week\nTime: Evening, two bells before departure\nLocation: East landing, Copper Reach ferry inn\nWeather: Steady rain, river swollen and brown\nAtmosphere: Rising urgency as the crossing window narrows\nPresent: Rowan Reed, Mira Vale\n</obs_world_end>",
+      "extractedSha256": "24c99754fe8f3fa6aa1b6fa736942ad2c4ae54ab24e2efe02f48e84537821719",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "3319ed8a-a651-4979-b9e7-e30a503be4e8",
+        "revision": "ac7c40c3-ed8c-4f10-8fc0-3e2eddcd3364",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "34f8d7c3-a0c5-45e8-b6cb-18da90a29d01",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "valid",
+        "uncertainty": null,
+        "firstPassRP": true,
+        "visibleBytes": 2754,
+        "narrativeBytes": 1146,
+        "worldOpening": true,
+        "nexusOpened": true,
+        "nexusClosed": true,
+        "conditionalWorldEnd": true,
+        "categories": [
+          {
+            "id": "obs-T02",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Name",
+                  "Emotion",
+                  "Thought",
+                  "Intention",
+                  "Concern"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T03",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "From",
+                  "To",
+                  "Affinity",
+                  "Trust",
+                  "AffinityChange",
+                  "TrustChange",
+                  "Bond",
+                  "Dynamic",
+                  "Reason"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T13",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Fact",
+                  "Source",
+                  "Relevance"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": []
+      },
+      "visibleSha256": "24c99754fe8f3fa6aa1b6fa736942ad2c4ae54ab24e2efe02f48e84537821719"
+    },
+    {
+      "serial": 46,
+      "wave": "free-t13",
+      "model": "glm-5.3-flash",
+      "canonical": "glm-5.3-flash",
+      "operation": "normal",
+      "branch": "op-70b68ada-fb37-4b93-b2a9-3a8ce3eb21a9",
+      "attempt": "op-adc80222-f414-4ed9-aab9-8d24e71b100d",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 9727,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "705cc80fd3d0592578012dfc4402954c373b80f7feff7a7c3836a749caba9615",
+        "streaming": true,
+        "requestFingerprint": "b9c7589860fe552021ecbf092aa75c4c9cb0cc126ab36984c04741d999ae5379",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "8677eae3b136fc5e711a7f17a1c6c36dda6c7e2a05a42427765d6a6e6062a3be",
+        "canonicalFingerprint": "c536b9daf522c3fcee42b5a3f2e4918201a1fcfa68a95ae747e36f79624ab442",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 9759,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13804,
+        "estimatedOutput": 914,
+        "reportedInput": 7715,
+        "reportedOutput": 697,
+        "reportedReasoning": null
+      },
+      "nexus": "recognized",
+      "structure": {
+        "structure": "valid",
+        "diagnostics": [],
+        "uncertainty": "adaptive-world"
+      },
+      "visibleResponse": "<obs_world>\nDate: Unknown\nTime: Dusk\nLocation: East landing, Copper Reach ferry inn\nWeather: Rain, swollen river\nAtmosphere: Wet lamplight, waiting quiet\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nThe rain has soaked through Rowan's courier coat by the time the landing boards creak under his boots. Up close the lantern is nothing special—cheap river glass, a stub of tallow inside—but the blue paint over the glass turns the light cold, and it throws a pale disc across the black, fast-moving water.\n\nMira doesn't look up from the mooring line she's checking. Her sleeves are rolled to the elbow and her hands move with the ease of someone who has tied this knot a thousand times in worse weather than this.\n\n\"It means the crossing's still open, after dark,\" she says, tugging the line taut. \"Blue for east landing. When the water's up like this, the west landing floods, so everything comes through here. Travelers see that light, they know where to wait.\" She straightens and finally looks at him—quick, practical, measuring the satchel on his shoulder and the mud on his boots in one glance. \"Last ferry goes on the third bell. Ferryman rings it himself from the water, so you'll hear it even over this rain. Three rings, then he's off, and he won't turn back for anyone.\"\n\nShe nods toward the inn behind her, a low stone building with smoke curling from the chimney and warm light in the windows. \"That's an hour, maybe less. You're waiting for it, I take it? There's a dry spot by the hearth if you'd rather not stand in this. Ferry's coming from upriver, and the water's angry tonight—no telling if he's early or late.\"\n\nSomewhere upriver, the river groans against something heavy. Mira glances at the sound, then back to Rowan, unbothered but attentive.\n\n\"Well? Hearth or landing?\"\n\n<obs_nexus>\n<obs_internal>\n<obs_mind>\nName: Mira Vale\nEmotion: Calm, watchful\nThought: Another courier, and the river's running fast—hope the ferryman doesn't cut this crossing short.\nIntention: Finish securing the mooring, then get the guest inside or onto the boat.\nConcern: The swollen current may delay or cancel the third bell.\n</obs_mind>\n</obs_internal>\n\n<obs_relation>\nFrom: Mira Vale\nTo: Rowan Reed\nAffinity: 50\nTrust: 50\nAffinityChange: 0\nTrustChange: 0\nBond: Innkeeper to a traveler awaiting the last ferry\nDynamic: Practical, unhurried hospitality; sizing up a new arrival\nReason: Unchanged\n</obs_relation>\n\n<obs_memory>\nFact: The blue lantern marks the east landing as the active crossing after dark; the last ferry departs on the third bell rung by the ferryman from the water.\nSource: Accepted scene, Mira's explanation\nRelevance: Rowan must board by the third bell or lose the night's crossing.\n</obs_memory>\n</obs_nexus>",
+      "extractedSha256": "705cc80fd3d0592578012dfc4402954c373b80f7feff7a7c3836a749caba9615",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "3319ed8a-a651-4979-b9e7-e30a503be4e8",
+        "revision": "ac7c40c3-ed8c-4f10-8fc0-3e2eddcd3364",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "d302c129-43c8-4bb9-b298-8cf01ef6536e",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "valid",
+        "uncertainty": "adaptive-world",
+        "firstPassRP": true,
+        "visibleBytes": 2741,
+        "narrativeBytes": 1601,
+        "worldOpening": true,
+        "nexusOpened": true,
+        "nexusClosed": true,
+        "conditionalWorldEnd": null,
+        "categories": [
+          {
+            "id": "obs-T02",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Name",
+                  "Emotion",
+                  "Thought",
+                  "Intention",
+                  "Concern"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T03",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "From",
+                  "To",
+                  "Affinity",
+                  "Trust",
+                  "AffinityChange",
+                  "TrustChange",
+                  "Bond",
+                  "Dynamic",
+                  "Reason"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obs-T13",
+            "valid": true,
+            "records": [
+              {
+                "fields": [
+                  "Fact",
+                  "Source",
+                  "Relevance"
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": []
+      },
+      "visibleSha256": "705cc80fd3d0592578012dfc4402954c373b80f7feff7a7c3836a749caba9615"
+    },
+    {
+      "serial": 47,
+      "wave": "free-t13",
+      "model": "glm-5.3-flash",
+      "canonical": "glm-5.3-flash",
+      "operation": "normal",
+      "branch": "op-dd43ef09-f788-4eab-9ee3-3f4427fa2333",
+      "attempt": "op-bc400861-48a5-4864-a3e4-27d7b8e6a0d1",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 5358,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "2ba405569e4ef05ce48d10ea32097117aa586182d3da070128ef8e29d81b0c45",
+        "streaming": true,
+        "requestFingerprint": "b9c7589860fe552021ecbf092aa75c4c9cb0cc126ab36984c04741d999ae5379",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "fe66a9825754c967ecc8e23fba1049cc13252acbe1d3776733d84647a6e61a14",
+        "canonicalFingerprint": "c536b9daf522c3fcee42b5a3f2e4918201a1fcfa68a95ae747e36f79624ab442",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "missing-required"
+      },
+      "durationMs": 5379,
+      "roles": [
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "system",
+        "assistant",
+        "user",
+        "system",
+        "system"
+      ],
+      "roleCounts": {
+        "system": 55,
+        "assistant": 1,
+        "user": 1
+      },
+      "usage": {
+        "estimatedInput": 13804,
+        "estimatedOutput": 420,
+        "reportedInput": 7715,
+        "reportedOutput": 321,
+        "reportedReasoning": null
+      },
+      "nexus": "missing-required",
+      "structure": {
+        "structure": "incomplete",
+        "diagnostics": [
+          {
+            "code": "missing-nexus",
+            "span": {
+              "start": 1255,
+              "end": 1255
+            },
+            "tag": "obs_nexus"
+          },
+          {
+            "code": "incomplete-output",
+            "span": {
+              "start": 1255,
+              "end": 1255
+            }
+          }
+        ],
+        "uncertainty": "adaptive-world"
+      },
+      "visibleResponse": "<obs_world>\nDate: Autumn, unspecified\nTime: Early evening, before third bell\nLocation: East landing, Copper Reach ferry inn\nWeather: Rain-swollen river, damp air\nAtmosphere: Quiet dusk, lantern-lit\nPresent: Rowan Reed, Mira Vale\n</obs_world>\n\nThe lantern hangs from an iron hook on the landing post, its blue glass throwing a pale ring across the wet planks. Up close the paint on the frame is old, touched up more than once, and the oil inside sloshes steady against the current's tug on the dock.\n\nMira leans on the post beside it, sleeves rolled, forearms scarred from rope work. \"Blue means the east landing's open after dark. The west side flooded yesterday — nobody's crossing from there till the water drops.\" She taps the hook with one knuckle. \"Anyone standing under this light when the ferry comes, we take. Anyone not, we leave.\"\n\nShe glances at the river, where the Copper Reach runs thick and brown, carrying branches past the pilings faster than a man could swim.\n\n\"Third bell. The inn keeps the hour — you'll hear it from the porch.\" Her eyes go to the courier's bag, then back up. \"You carrying anything that can't take a wet night? Because if you miss this crossing, the next one's not till morning, and the morning's not certain either.\"",
+      "extractedSha256": "2ba405569e4ef05ce48d10ea32097117aa586182d3da070128ef8e29d81b0c45",
+      "wireMatchesExtracted": true,
+      "rateLimit": false,
+      "terminal": "accepted",
+      "preset": {
+        "preset": "3319ed8a-a651-4979-b9e7-e30a503be4e8",
+        "revision": "ac7c40c3-ed8c-4f10-8fc0-3e2eddcd3364",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "modelRevision": "685c90a7-be09-4af0-86a4-2b5eceea239d",
+      "repairEligible": false,
+      "analysis": {
+        "parser": "incomplete",
+        "uncertainty": "adaptive-world",
+        "firstPassRP": false,
+        "visibleBytes": 1259,
+        "narrativeBytes": 1016,
+        "worldOpening": true,
+        "nexusOpened": false,
+        "nexusClosed": false,
+        "conditionalWorldEnd": null,
+        "categories": [],
+        "diagnostics": [
+          {
+            "code": "missing-nexus",
+            "span": {
+              "start": 1255,
+              "end": 1255
+            },
+            "tag": "obs_nexus"
+          },
+          {
+            "code": "incomplete-output",
+            "span": {
+              "start": 1255,
+              "end": 1255
+            }
+          }
+        ]
+      },
+      "visibleSha256": "2ba405569e4ef05ce48d10ea32097117aa586182d3da070128ef8e29d81b0c45"
+    },
+    {
+      "serial": 48,
+      "wave": "free-complete",
+      "operation": "complete-trackers",
+      "model": "glm-5.3-flash",
+      "branch": "op-1209a3c7-0085-4476-ae8e-7714de800469",
+      "attempt": "op-dd6f98df-d6ee-47b0-bc26-9e4a694d21e0",
+      "terminal": "accepted",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 5585,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "45d0ebeda2e8cd42f0253a75412b1b7a8b0c1c58b85c96d2ceba68cb6acd7f72",
+        "streaming": true,
+        "requestFingerprint": "83122f51d657a846be26d5b2268967899fe609719323cf4fceaf4c629317135f",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "08a74cdb4eef0042643259ecafb74c53877e814a69a1d717fbef75d5b4bf3726",
+        "canonicalFingerprint": "78682ef84c34419d3d1c1cc2b386a66ef914e71de362606828b326867b460544",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 5785,
+      "sourceSerial": 22,
+      "sourceSha": "c08f8bb54df035fb8b02794e320b74a1995bca08e3e60b864b703ce17637c92f",
+      "missingCategory": null,
+      "sourceRevision": "a-op-82f50c1b-a4cc-41d4-b59a-92be2253e225",
+      "success": true,
+      "proof": {
+        "originalIntact": true,
+        "originalSelectable": true,
+        "exactRequest": true,
+        "wireMatchesExtracted": true,
+        "existingBytesPreserved": true,
+        "validated": true,
+        "published": true,
+        "lineage": true,
+        "worldUnchanged": true
+      },
+      "replySha": "48fa1365e1ba5ce171c66cfb488caf5213e10b82ad2a33197c666ea3a586b4a5",
+      "visibleResponse": "<obs_nexus>\n<obs_internal>\n<obs_mind>\nName: Mira Vale\nEmotion: Practical, unhurried, faintly watchful\nThought: A courier out in this rain with a full pack means a delivery that can't wait for the river to drop.\nIntention: Get the third bell rung on time and find out what Rowan is actually carrying before the ferryman arrives.\nConcern: High water is making the ferryman late all week; a missed third bell strands the crossing until the river drops.\n</obs_mind>\n</obs_internal>\n\n<obs_relation>\nFrom: Mira Vale\nTo: Rowan Reed\nAffinity: 50\nTrust: 50\nAffinityChange: 0\nTrustChange: 0\nBond: Innkeeper to a stranger courier at her landing\nDynamic: Blunt hospitality offered once; she expects a straight answer about the cargo before the third bell\nReason: Unchanged\n</obs_relation>\n\n<obs_memory>\nFact: The blue lantern at the east landing means the crossing is open; green means the boat is away, red means stay off the water. The last ferry leaves on the third bell, which has been running late all week due to high water; after it, no crossing until the river drops. Mira has offered Rowan a room over the stair with a lit fire for the hour before the bell.\nSource: Accepted scene, east landing exchange\nRelevance: Rowan must decide what to declare about the package and how to spend the hour before the third bell; missing it means being stranded by the swollen river.\n</obs_memory>\n\n</obs_nexus>",
+      "usage": {
+        "estimatedInput": 14406,
+        "estimatedOutput": 465,
+        "reportedInput": 8149,
+        "reportedOutput": 356,
+        "reportedReasoning": null
+      },
+      "repairRewrapped": false,
+      "recovery": {
+        "kind": "completion",
+        "sourceRevision": "a-op-82f50c1b-a4cc-41d4-b59a-92be2253e225",
+        "resultRevision": "a-op-dd6f98df-d6ee-47b0-bc26-9e4a694d21e0"
+      },
+      "inspector": {
+        "attempt": "op-dd6f98df-d6ee-47b0-bc26-9e4a694d21e0",
+        "provider": "0230ca5f-5c37-45cc-91ff-a1b2bb1f65fc",
+        "preset": {
+          "id": "d40843a5-c2cc-416c-b168-473e8299c401",
+          "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+          "order": "100000",
+          "strategy": "native"
+        },
+        "budget": {
+          "policy": "strict",
+          "input": 14406,
+          "output": 8192,
+          "contextLimit": 32000,
+          "inputLimit": 23680,
+          "remaining": 9274,
+          "margin": 128,
+          "reasoning": 0,
+          "compiled": 14406,
+          "projected": 14406,
+          "counter": "utf8-estimate-v1",
+          "overflow": false,
+          "costs": {
+            "protocol": 6490,
+            "modules": 6574,
+            "character": 53,
+            "persona": 16,
+            "lorebook": 0,
+            "state": 0,
+            "history": 1034,
+            "overhead": 239
+          },
+          "removed": [],
+          "removedCount": 0,
+          "excludedCount": 104
+        },
+        "operation": "continue",
+        "transport": {
+          "gateway": true,
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 5585,
+          "status": "accepted",
+          "streaming": true,
+          "visible": true,
+          "partial": false,
+          "reasoning": true,
+          "completed": true,
+          "canonicalFingerprint": "78682ef84c34419d3d1c1cc2b386a66ef914e71de362606828b326867b460544",
+          "wireVisibleSha256": "45d0ebeda2e8cd42f0253a75412b1b7a8b0c1c58b85c96d2ceba68cb6acd7f72",
+          "returnedModel": "glm-5.3-flash",
+          "settings": {
+            "model": "glm-5.3-flash",
+            "stream": true,
+            "max_tokens": 8192,
+            "temperature": 0.8,
+            "top_p": 0.95
+          },
+          "termination": "done",
+          "finishReason": "stop",
+          "timeoutStage": null,
+          "nexus": "recognized",
+          "compilationFingerprint": "08a74cdb4eef0042643259ecafb74c53877e814a69a1d717fbef75d5b4bf3726",
+          "requestFingerprint": "83122f51d657a846be26d5b2268967899fe609719323cf4fceaf4c629317135f",
+          "reportedInput": 8149,
+          "reportedOutput": 356,
+          "reportedReasoning": null
+        },
+        "recovery": {
+          "kind": "completion",
+          "sourceRevision": "a-op-82f50c1b-a4cc-41d4-b59a-92be2253e225",
+          "resultRevision": "a-op-dd6f98df-d6ee-47b0-bc26-9e4a694d21e0"
+        }
+      },
+      "analysis": {
+        "kind": "patch",
+        "recoveryAccepted": true,
+        "locallyRewrapped": false
+      },
+      "visibleSha256": "45d0ebeda2e8cd42f0253a75412b1b7a8b0c1c58b85c96d2ceba68cb6acd7f72"
+    },
+    {
+      "serial": 49,
+      "wave": "free-complete",
+      "operation": "complete-trackers",
+      "model": "glm-5.3-flash",
+      "branch": "op-ec79d599-68bf-4d66-bdac-d929590eb490",
+      "attempt": "op-a65cd357-c9fd-4370-83c1-6db797d94b11",
+      "terminal": "accepted",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 4358,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "98c2987ffcbc1d25105f89db6d89842344ed77b7005720277734dd9318f5de17",
+        "streaming": true,
+        "requestFingerprint": "3ccf7c96011b75fccbfb49133ca75c35486b06dcf225b2264b3beb663bfa8ce2",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "92cda7c0ecc72e7532d7624ef092667534665ffe8d0f57a07b33f7be5bb97bf0",
+        "canonicalFingerprint": "b5646356021bac3d4353b265b2d5e167ef20902658fd90bb10c4e4d4ae968a54",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 4579,
+      "sourceSerial": 1,
+      "sourceSha": "528335b3931d064f70109f621e7f539fac3f5778e6b7219ba04de122ebaa1697",
+      "missingCategory": "obs-T13",
+      "sourceRevision": "a-op-83654046-4a4e-4503-ac29-234613156c4f",
+      "success": true,
+      "proof": {
+        "originalIntact": true,
+        "originalSelectable": true,
+        "exactRequest": true,
+        "wireMatchesExtracted": true,
+        "existingBytesPreserved": true,
+        "validated": true,
+        "published": true,
+        "lineage": true,
+        "worldUnchanged": true
+      },
+      "replySha": "20f61fde0b8d123d3feeebc42314c4ee48b57f109f5acb0c69a138693477094c",
+      "visibleResponse": "<obs_nexus>\n<obs_memory>\nFact: Blue lantern on the east landing post marks the east bank after dusk; west landing hangs white; the lantern is Mira's cue for the last ferry.\nSource: Accepted event, east landing exchange\nRelevance: Distinguishes landings in fog or dark; misreading it strands a traveler on the wrong bank.\n</obs_memory>\n<obs_memory>\nFact: Last ferry departs on the third bell; first bell is boarding, second bell lines made fast and no further boarding; Mira rings the cupola bell and the ferryman answers from the far bank.\nSource: Accepted event, Mira's instructions and posted schedule\nRelevance: Rowan is waiting for the last ferry; missing the third bell means no crossing until the next run.\n</obs_memory>\n<obs_memory>\nFact: The swollen river has forced the ferryman to cut bow weight; riders and hand baggage cross tonight, but crates or chests must wait for tomorrow's run.\nSource: Accepted event, Mira's warning before boarding\nRelevance: Whatever Rowan carries may determine whether he crosses tonight or is delayed a day.\n</obs_memory>\n<obs_memory>\nFact: The first bell rang as Mira finished speaking; boarding has begun and light is failing on the east landing.\nSource: Accepted event, end of the exchange\nRelevance: Rowan is on a short clock between first and second bell to board.\n</obs_memory>\n</obs_nexus>",
+      "usage": {
+        "estimatedInput": 14729,
+        "estimatedOutput": 446,
+        "reportedInput": 8375,
+        "reportedOutput": 310,
+        "reportedReasoning": null
+      },
+      "repairRewrapped": false,
+      "recovery": {
+        "kind": "completion",
+        "sourceRevision": "a-op-83654046-4a4e-4503-ac29-234613156c4f",
+        "resultRevision": "a-op-a65cd357-c9fd-4370-83c1-6db797d94b11"
+      },
+      "inspector": {
+        "attempt": "op-a65cd357-c9fd-4370-83c1-6db797d94b11",
+        "provider": "0230ca5f-5c37-45cc-91ff-a1b2bb1f65fc",
+        "preset": {
+          "id": "d40843a5-c2cc-416c-b168-473e8299c401",
+          "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+          "order": "100000",
+          "strategy": "native"
+        },
+        "budget": {
+          "policy": "strict",
+          "input": 14729,
+          "output": 8192,
+          "contextLimit": 32000,
+          "inputLimit": 23680,
+          "remaining": 8951,
+          "margin": 128,
+          "reasoning": 0,
+          "compiled": 14729,
+          "projected": 14729,
+          "counter": "utf8-estimate-v1",
+          "overflow": false,
+          "costs": {
+            "protocol": 6490,
+            "modules": 6585,
+            "character": 53,
+            "persona": 16,
+            "lorebook": 0,
+            "state": 0,
+            "history": 1346,
+            "overhead": 239
+          },
+          "removed": [],
+          "removedCount": 0,
+          "excludedCount": 104
+        },
+        "operation": "continue",
+        "transport": {
+          "gateway": true,
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 4358,
+          "status": "accepted",
+          "streaming": true,
+          "visible": true,
+          "partial": false,
+          "reasoning": true,
+          "completed": true,
+          "canonicalFingerprint": "b5646356021bac3d4353b265b2d5e167ef20902658fd90bb10c4e4d4ae968a54",
+          "wireVisibleSha256": "98c2987ffcbc1d25105f89db6d89842344ed77b7005720277734dd9318f5de17",
+          "returnedModel": "glm-5.3-flash",
+          "settings": {
+            "model": "glm-5.3-flash",
+            "stream": true,
+            "max_tokens": 8192,
+            "temperature": 0.8,
+            "top_p": 0.95
+          },
+          "termination": "done",
+          "finishReason": "stop",
+          "timeoutStage": null,
+          "nexus": "recognized",
+          "compilationFingerprint": "92cda7c0ecc72e7532d7624ef092667534665ffe8d0f57a07b33f7be5bb97bf0",
+          "requestFingerprint": "3ccf7c96011b75fccbfb49133ca75c35486b06dcf225b2264b3beb663bfa8ce2",
+          "reportedInput": 8375,
+          "reportedOutput": 310,
+          "reportedReasoning": null
+        },
+        "recovery": {
+          "kind": "completion",
+          "sourceRevision": "a-op-83654046-4a4e-4503-ac29-234613156c4f",
+          "resultRevision": "a-op-a65cd357-c9fd-4370-83c1-6db797d94b11"
+        }
+      },
+      "analysis": {
+        "kind": "patch",
+        "recoveryAccepted": true,
+        "locallyRewrapped": false
+      },
+      "visibleSha256": "98c2987ffcbc1d25105f89db6d89842344ed77b7005720277734dd9318f5de17"
+    },
+    {
+      "serial": 50,
+      "wave": "free-complete",
+      "operation": "complete-trackers",
+      "model": "glm-5.3-flash",
+      "branch": "op-2b50f919-2871-4be3-8e9a-4496f1ad9ca1",
+      "attempt": "op-3351b2ee-b020-4e06-b983-75eb01bc0b03",
+      "terminal": "accepted",
+      "transport": {
+        "gateway": true,
+        "elapsedMs": 4487,
+        "status": "accepted",
+        "attempts": 1,
+        "httpStatus": 200,
+        "termination": "done",
+        "timeoutStage": null,
+        "returnedModel": "glm-5.3-flash",
+        "wireVisibleSha256": "6a81e3e2989fe1f5822687c718eebd510c8b2c40fd23a1c754e6eb2492cf79c8",
+        "streaming": true,
+        "requestFingerprint": "3098cd3250f3af369b8f3ad6d396faadf1c248ce7ef15d52be5b07ac4190d2bb",
+        "settings": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "model": "glm-5.3-flash",
+          "stream": true,
+          "max_tokens": 8192
+        },
+        "compilationFingerprint": "1ac9dd93d0ba4a094937a8f5b5139f5edbe8c991557fd3faad7e4fbba1d95ea9",
+        "canonicalFingerprint": "a14ff334da6f9c7a8044ee08c19f69e63ca9460b6c76afb3bff27a7f7223352e",
+        "finishReason": "stop",
+        "visible": true,
+        "partial": false,
+        "completed": true,
+        "reasoning": true,
+        "nexus": "recognized"
+      },
+      "durationMs": 4684,
+      "sourceSerial": 31,
+      "sourceSha": "41702b6186d6b8819bb8718535b5f0e78a697541d9c6f47a11d5a4eb0906c182",
+      "missingCategory": "obs-T13",
+      "sourceRevision": "a-op-39d3ff1f-507e-473a-a013-87eb2f6d6bb7",
+      "success": true,
+      "proof": {
+        "originalIntact": true,
+        "originalSelectable": true,
+        "exactRequest": true,
+        "wireMatchesExtracted": true,
+        "existingBytesPreserved": true,
+        "validated": true,
+        "published": true,
+        "lineage": true,
+        "worldUnchanged": true
+      },
+      "replySha": "50e97130e7c9e01e1d97c1ae3e348c5efa3c4c179d8e44e9a6d2587b61855f27",
+      "visibleResponse": "<obs_nexus>\n<obs_memory>\nFact: West landing steps have been undercut and submerged by the swollen river; after-dark crossings depart from the east landing, two hundred paces along the towpath, reached over mud with no railing.\nSource: Accepted scene, Mira's briefing\nRelevance: Rowan must use the east landing for the last ferry; the towpath is hazardous in the dark and rain.\n</obs_memory>\n<obs_memory>\nFact: The last ferry leaves on the third bell; the boatman Kessick will not wait for latecomers, and anyone missing it stays on the west side until the river drops on its own.\nSource: Accepted scene, Mira's warning\nRelevance: Hard deadline for Rowan's crossing; being late means an indefinite delay until floodwater recedes.\n</obs_memory>\n<obs_memory>\nFact: Mira has asked what cargo Rowan carries and how heavy it is, since deck or cabin passage changes what he carries himself, and she wants it written down before the bell.\nSource: Accepted scene, Mira's question\nRelevance: Unresolved exchange — Rowan's answer determines crossing arrangements and must be given before departure.\n</obs_memory>\n<obs_memory>\nFact: A blue lantern hung at the inn marks the east landing after dusk.\nSource: Card lore; confirmed in scene\nRelevance: Navigation marker for finding the correct crossing point in the dark.\n</obs_memory>\n</obs_nexus>",
+      "usage": {
+        "estimatedInput": 14400,
+        "estimatedOutput": 445,
+        "reportedInput": 8155,
+        "reportedOutput": 310,
+        "reportedReasoning": null
+      },
+      "repairRewrapped": false,
+      "recovery": {
+        "kind": "completion",
+        "sourceRevision": "a-op-39d3ff1f-507e-473a-a013-87eb2f6d6bb7",
+        "resultRevision": "a-op-3351b2ee-b020-4e06-b983-75eb01bc0b03"
+      },
+      "inspector": {
+        "attempt": "op-3351b2ee-b020-4e06-b983-75eb01bc0b03",
+        "provider": "0230ca5f-5c37-45cc-91ff-a1b2bb1f65fc",
+        "preset": {
+          "id": "d40843a5-c2cc-416c-b168-473e8299c401",
+          "revision": "2d89947e-0918-4bfe-b6fc-e4c53e1a4e46",
+          "order": "100000",
+          "strategy": "native"
+        },
+        "budget": {
+          "policy": "strict",
+          "input": 14400,
+          "output": 8192,
+          "contextLimit": 32000,
+          "inputLimit": 23680,
+          "remaining": 9280,
+          "margin": 128,
+          "reasoning": 0,
+          "compiled": 14400,
+          "projected": 14400,
+          "counter": "utf8-estimate-v1",
+          "overflow": false,
+          "costs": {
+            "protocol": 6490,
+            "modules": 6585,
+            "character": 53,
+            "persona": 16,
+            "lorebook": 0,
+            "state": 0,
+            "history": 1017,
+            "overhead": 239
+          },
+          "removed": [],
+          "removedCount": 0,
+          "excludedCount": 104
+        },
+        "operation": "continue",
+        "transport": {
+          "gateway": true,
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 4487,
+          "status": "accepted",
+          "streaming": true,
+          "visible": true,
+          "partial": false,
+          "reasoning": true,
+          "completed": true,
+          "canonicalFingerprint": "a14ff334da6f9c7a8044ee08c19f69e63ca9460b6c76afb3bff27a7f7223352e",
+          "wireVisibleSha256": "6a81e3e2989fe1f5822687c718eebd510c8b2c40fd23a1c754e6eb2492cf79c8",
+          "returnedModel": "glm-5.3-flash",
+          "settings": {
+            "model": "glm-5.3-flash",
+            "stream": true,
+            "max_tokens": 8192,
+            "temperature": 0.8,
+            "top_p": 0.95
+          },
+          "termination": "done",
+          "finishReason": "stop",
+          "timeoutStage": null,
+          "nexus": "recognized",
+          "compilationFingerprint": "1ac9dd93d0ba4a094937a8f5b5139f5edbe8c991557fd3faad7e4fbba1d95ea9",
+          "requestFingerprint": "3098cd3250f3af369b8f3ad6d396faadf1c248ce7ef15d52be5b07ac4190d2bb",
+          "reportedInput": 8155,
+          "reportedOutput": 310,
+          "reportedReasoning": null
+        },
+        "recovery": {
+          "kind": "completion",
+          "sourceRevision": "a-op-39d3ff1f-507e-473a-a013-87eb2f6d6bb7",
+          "resultRevision": "a-op-3351b2ee-b020-4e06-b983-75eb01bc0b03"
+        }
+      },
+      "analysis": {
+        "kind": "patch",
+        "recoveryAccepted": true,
+        "locallyRewrapped": false
+      },
+      "visibleSha256": "6a81e3e2989fe1f5822687c718eebd510c8b2c40fd23a1c754e6eb2492cf79c8"
+    }
+  ],
+  "inspectorExportChecks": [
+    {
+      "wave": "free-baseline",
+      "model": "glm-5.3-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 39,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7576,
+        741,
+        null
+      ]
+    },
+    {
+      "wave": "free-baseline",
+      "model": "glm-5.3-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 40,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7576,
+        658,
+        null
+      ]
+    },
+    {
+      "wave": "free-baseline",
+      "model": "glm-5.3-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 41,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7576,
+        695,
+        null
+      ]
+    },
+    {
+      "wave": "free-baseline",
+      "model": "deepseek-v4-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 42,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7726,
+        305,
+        null
+      ]
+    },
+    {
+      "wave": "free-baseline",
+      "model": "deepseek-v4-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 43,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7726,
+        371,
+        null
+      ]
+    },
+    {
+      "wave": "free-baseline",
+      "model": "deepseek-v4-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 44,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7726,
+        192,
+        null
+      ]
+    },
+    {
+      "wave": "free-t13",
+      "model": "glm-5.3-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 45,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7715,
+        683,
+        null
+      ]
+    },
+    {
+      "wave": "free-t13",
+      "model": "glm-5.3-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 46,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7715,
+        697,
+        null
+      ]
+    },
+    {
+      "wave": "free-t13",
+      "model": "glm-5.3-flash",
+      "operation": "inspector-visible-export",
+      "local": true,
+      "sourceSerial": 47,
+      "matchesRetainedText": true,
+      "exactRequest": true,
+      "httpStatus": 200,
+      "finish": "stop",
+      "usage": [
+        7715,
+        321,
+        null
+      ]
+    }
+  ],
+  "offlineReplay": {
+    "phase": "Offline replay",
+    "sourceSerial": 22,
+    "patchSerial": 27,
+    "sourceSha256": "c08f8bb54df035fb8b02794e320b74a1995bca08e3e60b864b703ce17637c92f",
+    "patchSha256": "55b19bc86042d9092d03e1fb6ef9c7279746c7f56e50a38080a7a49502cc3670",
+    "resultSha256": "7c6e51abed21c003ffaba74199521bcce0883cb67f71202824fb9ad5bc5090c9",
+    "structure": "valid",
+    "rewrapped": true,
+    "continuityRecords": 4,
+    "sourceBytesPreserved": true,
+    "inferenceRequests": 0
+  }
+}

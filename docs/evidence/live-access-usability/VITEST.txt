@@ -1,0 +1,11 @@
+
+ RUN  v5.1.2 E:/Obsidian-Tavern
+
+
+ Test Files  31 passed (31)
+      Tests  221 passed (221)
+   Start at  10:35:06
+   Duration  13.56s (tests 86%, import 10%, setup 2%, transform 1%)
+
+    Isolate  31 workers spawned · ~131ms startup each (spawn + environment, per file)
+             at least ~1.22s faster with isolate: false — reuses workers across files instead of one per file

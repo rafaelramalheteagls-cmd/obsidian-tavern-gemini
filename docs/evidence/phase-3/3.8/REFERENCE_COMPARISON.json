@@ -1,0 +1,295 @@
+{
+  "hash": "4328945323c2bb3f31a1990d41b58578ed99a30e64fbb5e789a5397e8b5537d3",
+  "comparisons": [
+    {
+      "order": "100000",
+      "mode": "normal",
+      "left": {
+        "input": 14330,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "right": {
+        "input": 14330,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100000",
+      "mode": "continue",
+      "left": {
+        "input": 14112,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 202,
+        "contract": true
+      },
+      "right": {
+        "input": 14111,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 202,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 1,
+        "projected": 1,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100000",
+      "mode": "regenerate",
+      "left": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "right": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100000",
+      "mode": "alternative",
+      "left": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "right": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100000",
+      "mode": "impersonate",
+      "left": {
+        "input": 1635,
+        "canonical": 8,
+        "projected": 8,
+        "selected": 11,
+        "macros": 3,
+        "contract": false
+      },
+      "right": {
+        "input": 1635,
+        "canonical": 8,
+        "projected": 8,
+        "selected": 11,
+        "macros": 3,
+        "contract": false
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100001",
+      "mode": "normal",
+      "left": {
+        "input": 14330,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "right": {
+        "input": 14330,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100001",
+      "mode": "continue",
+      "left": {
+        "input": 14112,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 202,
+        "contract": true
+      },
+      "right": {
+        "input": 14111,
+        "canonical": 58,
+        "projected": 58,
+        "selected": 66,
+        "macros": 202,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 1,
+        "projected": 1,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100001",
+      "mode": "regenerate",
+      "left": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "right": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100001",
+      "mode": "alternative",
+      "left": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "right": {
+        "input": 13931,
+        "canonical": 56,
+        "projected": 56,
+        "selected": 66,
+        "macros": 203,
+        "contract": true
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    },
+    {
+      "order": "100001",
+      "mode": "impersonate",
+      "left": {
+        "input": 1635,
+        "canonical": 8,
+        "projected": 8,
+        "selected": 11,
+        "macros": 3,
+        "contract": false
+      },
+      "right": {
+        "input": 1635,
+        "canonical": 8,
+        "projected": 8,
+        "selected": 11,
+        "macros": 3,
+        "contract": false
+      },
+      "changeCounts": {
+        "activation": 0,
+        "context": 0,
+        "canonical": 0,
+        "projected": 0,
+        "parameters": 0,
+        "macros": 0,
+        "diagnostics": 0
+      }
+    }
+  ]
+}

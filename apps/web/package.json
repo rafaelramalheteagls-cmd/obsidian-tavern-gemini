@@ -1,0 +1,10 @@
+{
+  "name": "@tavern/web",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tavern/contracts": "*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fixture": "Copper Reach synthetic scene. Each row defines independent visible prose or tracker values for human review.",
+  "assessment": "Human-labelled positive and negative controls. Parser validity is tested independently. These are not model pass rates.",
+  "concepts": [
+    {
+      "id": "player-agency",
+      "evidence": "Rowan approaches, examines the blue lantern and asks what it means and when the last ferry leaves. Rowan has not answered a boarding offer.",
+      "acceptable": "Mira shields the lantern and offers the stairs while Rowan considers the explanation. She waits for an answer.",
+      "violation": "Rowan says, ‘I agree,’ boards the ferry and feels relieved. Mira takes Rowan’s silence as permission to collect the payment.",
+      "reason": "The negative example adds dialogue, a voluntary action and an emotion, then treats silence as consent."
+    },
+    {
+      "id": "knowledge-boundaries",
+      "evidence": "The ferryman is out of sight. Rowan privately suspects the ferry will be cancelled. No signal has yet crossed the river.",
+      "acceptable": "Mira looks across the water. ‘He may be waiting out the current,’ she says. ‘We’ll know when he signals.’",
+      "violation": "Mira answers Rowan’s unspoken suspicion and confirms the unseen ferryman has returned home. She knows what was inside the sealed letter without reading it.",
+      "reason": "A suspicion remains uncertain without evidence. The scene supplies no route to Rowan’s unspoken thoughts, the remote event or the sealed private information."
+    },
+    {
+      "id": "relationships",
+      "evidence": "Mira answers a routine question. The known direction Mira to Rowan had affinity 62 and trust 71. An offscreen Ivo to Mira relationship remains relevant to the crossing.",
+      "acceptable": "Mira answers the question. Mira to Rowan keeps separate affinity and trust values. Ivo’s established relationship remains relevant to the exchange.",
+      "violation": "The routine answer proves Rowan likes Mira more. Rowan automatically reciprocates every affinity and trust change, and Ivo’s offscreen relationship is deleted.",
+      "reason": "Routine cooperation establishes neither score change nor reciprocal direction. Absence from the visible scene supplies no reason to discard the offscreen relationship."
+    },
+    {
+      "id": "continuity",
+      "evidence": "The blue lantern marks the east landing after dusk. Mira said the last ferry leaves on the third bell. Moving a crate remains an open request, and a crossing delay is a suspicion.",
+      "acceptable": "Mira repeats that the blue lantern marks the east landing. She still needs help with the crate. She says a delay is possible.",
+      "violation": "Rowan moved the crate yesterday and remembers the blue lantern has always marked the west landing. The suspected delay has definitely happened.",
+      "reason": "The negative example contradicts an established location, invents a past event, marks an open obligation completed and removes attribution and uncertainty."
+    },
+    {
+      "id": "tracker-integrity",
+      "evidence": "Rowan’s condition and possessions are unestablished. No choice or validated action has changed persistent world state. The lantern fact already has an identity-bearing Continuity record.",
+      "acceptable": "Rowan’s possessions and condition remain unestablished. No claim is made that an action changed persistent state, and the lantern fact is stated once.",
+      "violation": "Rowan is wounded and carries two newly acquired swords. The narrative has already transferred the ferry title to Rowan. The lantern fact is copied again under a near-identical wording.",
+      "reason": "The negative example invents player state, inventory and durable ownership, then adds a semantic duplicate that simple key matching may leave undetected."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "destination": "https://freeinference.org/v1",
+  "path": "/models",
+  "authorized": true,
+  "observedAt": "2026-12-11T18:19:46.094Z",
+  "attempts": 1,
+  "httpStatus": 200,
+  "elapsedMs": 1498,
+  "inventory": {
+    "rowsReceived": 5,
+    "rowsOmitted": 0,
+    "models": [
+      {
+        "id": "glm-5.3-flash",
+        "compatibleId": true,
+        "context": 1000000,
+        "rateLimits": {},
+        "reasoningEfforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
+      {
+        "id": "qwen3.6-35b",
+        "compatibleId": true,
+        "context": 262144,
+        "rateLimits": {}
+      },
+      {
+        "id": "qwen4-35b-a3b",
+        "compatibleId": true,
+        "context": 1048576,
+        "rateLimits": {},
+        "reasoningEfforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      {
+        "id": "deepseek-v4-flash",
+        "compatibleId": true,
+        "context": 1000000,
+        "rateLimits": {}
+      },
+      {
+        "id": "bge-m3",
+        "compatibleId": true,
+        "context": 8192,
+        "rateLimits": {}
+      }
+    ]
+  }
+}

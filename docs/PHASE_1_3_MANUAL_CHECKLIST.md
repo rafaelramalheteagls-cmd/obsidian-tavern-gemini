@@ -1,0 +1,24 @@
+# Owner checklist · Phase 1.3
+
+**Pending owner review. No live steps have been performed for Phase 1.3.** This is an optional personal-use walkthrough for the owner. Do not automate it, use an inference runner or send real chat data. The previous one-request approval is spent. Decide a fresh scope and budget before activation. Stop on any unexpected destination, authentication, eligibility, output limit or cost. Never post credentials or pairing links in a chat.
+
+## Open the practice story
+
+Stop other Tavern servers using Ctrl+C. From the project directory run `.\tavern.cmd start practice`. This opens the same local application as ordinary startup using only `.data\phase-1.3-practice`. Preparation is already complete here. For a different checkout follow [Operations](OPERATIONS.md). Confirm **Lantern crossing · Practice** and **Offline demo**. The greeting is a local scene introduction. The conversation begins without prior turns.
+
+## Manual checks
+
+1. [ ] **Profile.** In API Connections, inspect BeaverNet. Confirm `https://net.beaverai.org/v1`, `blue/DeepSeek-V4.1-Flash`, required bearer, streaming, 4,096 context, 1,024 output and 180,000 ms. Discovery and optional generation parameters start off. The default terminal policy requires `[DONE]`. Reconfirm current availability, personal-use permission, free eligibility, supported limits and absence of paid fallback independently. No current entitlement is implied by the earlier test. Leave unsupported settings unchecked. Set an input ceiling if required by your new scope. Save changes before authorization.
+2. [ ] **Activation.** Save the key in the masked **API Key** field for this practice profile. Verify the URL and check **Encrypted record present**. Open **Advanced Connection Controls** and enable finite request, token and time limits for this checklist. Limit operations to those you approve. The six planned generation actions consume one request each, including cancellation. Leave **Restore connection after restart** off and keep the transient display off under **Generation**. Confirm free use only if verified. Choose **Connect** yourself and check the header status and configured limits.
+3. [ ] **Normal.** Choose Ask about the lantern. Inspect the prompt and ensure it contains only the fictional ferry scenario and the new question. Close the inspector. Click Send once. Check responsiveness, timer, visible narrative and separation of exposed reasoning. Confirm Mira explains the crossing after dusk and the reply survives reload. Record any instruction failure separately.
+4. [ ] **Continue.** Extend the selected reply once. Check the original opening appears once. No extra user turn should appear.
+5. [ ] **Regenerate.** Request a replacement from the same pre-answer context. Confirm the earlier answer remains selectable and is excluded from the replacement prompt.
+6. [ ] **Alternative.** Choose New alternative. Confirm the current answer stays selected until you inspect and accept the proposal. A discarded candidate must not enter history.
+7. [ ] **Swipe.** Use Previous reply and Next reply. Check the fraction, narrative and unchanged request budget. No generation should begin.
+8. [ ] **Impersonate.** With an empty composer, choose Draft as Rowan. Edit the draft, then clear it without sending. Confirm the turn count and story are unchanged.
+9. [ ] **Cancellation.** Send a short fictional question and press Stop while waiting. The submitted question remains. A cancelled assistant response must not appear after reload. If it already completed, record the timing limitation and do not retry. On a genuine interruption inspect the private candidate. Discard it unless you deliberately want to accept it. Resume partial spends another request and requires separate budget. Never force a provider failure.
+10. [ ] **Persistence.** Stop with Ctrl+C and reopen `.\tavern.cmd start practice`. Verify accepted history and selected reply. The connection should stay disconnected unless you opted into **Restore connection after restart**. To test restoration separately, use small limits, restart, pair and verify the same remaining limits and expiry. Startup should make no provider request.
+11. [ ] **Revocation.** Open **API Connections** and choose **Disconnect**. Verify the connection indicator and confirm Send is unavailable while disconnected. Use the advanced per-message review control only for a separate diagnostic.
+12. [ ] **Demo.** Choose Offline demo → Select profile and return to chat. Verify the demo label. Remove the practice credential with **Delete credential** in API Connections if desired. Stop the service. Use only the practice reset procedure in Operations.
+
+Record the date, actions, visible statuses, counters, persistence and anomalies without secrets. On failure stop, preserve sanitized observations, revoke access and return to demo. Never automatically retry, change models or switch providers.

@@ -1,0 +1,23 @@
+{
+  "purpose": "Offline reference workflow and browser evidence",
+  "provider": "In-process mock only",
+  "model": "reference-offline",
+  "context": 32000,
+  "output": 4096,
+  "campaign": "Copper Reach",
+  "character": "Mira Vale",
+  "persona": "Rowan Reed",
+  "prompts": [
+    "Where does the blue lantern mark the crossing?",
+    "And what should I watch for at the east landing?"
+  ],
+  "visibleNarrative": "Rain threaded down the quay’s copper rails. Mira held up the blue lantern. “Wait for the third bell.”",
+  "mockContract": {
+    "world": "Opening and closing World State in the fixture",
+    "nexus": ["T02", "T03", "T13"],
+    "diegetic": ["D02"],
+    "additionalRendererFixture": "D01–D17 and T01–T16 in test/fixtures/omp.ts"
+  },
+  "expectedMockInvocations": 7,
+  "expectedExternalRequests": 0
+}

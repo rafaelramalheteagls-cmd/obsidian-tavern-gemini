@@ -1,0 +1,1841 @@
+{
+  "upstream": "82b64a45c34facbc98ff4b9f33c067d3ccab6a17",
+  "liveRequests": 0,
+  "results": [
+    {
+      "scenario": "E",
+      "fixture": "valid",
+      "parameters": {
+        "model": "synthetic-copper",
+        "temperature": 0.8,
+        "max_tokens": 4096,
+        "stream": true,
+        "top_p": 0.95
+      },
+      "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+      "messages": [
+        {
+          "role": "system",
+          "bytes": 175,
+          "sha256": "28c57b80e49d0db838cf4bd09148028df7e7db3971d52453876c6d5cb35c043c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 37,
+          "sha256": "b1cdad926a347936cea819e62a5a2e9c5ce3d1a1c052f9546ecba6e0ee7aa747",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 45,
+          "sha256": "a3644167c3c6146b56db1b721be3229c36954a44e1b3d3f6bc79f6895c4c3270",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 24,
+          "sha256": "76a19a5a8b5a1732f9829832b22ae26d5c68edb1b199d350bea230e86d310ef1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 77,
+          "sha256": "33d7f84d0ebabdf9eaf79824491c94dcdd6c6dac7194e5ea0fbe80a82fff3ec3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 805,
+          "sha256": "d5497e424ea95ca4ef1431c174667ee73dd4b0fa49e4bd21adafb8152c5c5e87",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 925,
+          "sha256": "e7d739700bf187087af7826f15872a922032edb4b1eb0396b73f862e2d831552",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 744,
+          "sha256": "1a6a266e93fdd207db26ebc2cdc56e6c0536d9260fd9a82779e169821fd845e5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 431,
+          "sha256": "4d3e879fb8673f5e9d7752569fa11c2e53951e6a3769252c4336296d25b29bb3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 646,
+          "sha256": "91e077f3bc334e92342cc4914240c4df494a027778d7ab0deb3066e55c13574c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 954,
+          "sha256": "e1972b47cc32ec82dfcfb638baa8dbcfa57a1d238e3ba13867cdc59d592217c8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1181,
+          "sha256": "e0f04e146727964b84ba23b06b322eb26e9304385148add540a5fa3158358a2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "49a0358efed72a265bcfe05c52f9dd9d9be11aa45d1f83088db546247ed57dd1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 858,
+          "sha256": "389c3f804c2c7ba8c4aa5fa9376dda6dfbfd14587dbf5c863e0f1c13ce3a1e7f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1393,
+          "sha256": "6036ae4d714dac93643cef1b112adfe01f1795b0a20a8f43b639066dff3be6c6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "6a8c0e249705d4953ad044930b7953a6d53aa6fa109eaf229bda9670ffe9a2e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 873,
+          "sha256": "be5db6bb1b95f03573b51b0f2cec096c146edea460282e6d387ec69a5d4c9a4a",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1679,
+          "sha256": "04759a7a81899f95e2088e3e3614d705dd9d488fb8cff977fa5947ff90b4e2cd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 379,
+          "sha256": "54f2cb8d8aee57e358b7026d1a4479453776bcc0b6e06ef74ce9a93b1df9254d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1494,
+          "sha256": "5ba66a5b16668d20344b6d1361a87540cad4b524e7c8d8a873e4ec22ae15d832",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 851,
+          "sha256": "197a78720fb4ddc8815dba849acb2d11ae67d9e1d9d2f5eb4751419a2b4ffb39",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1048,
+          "sha256": "e8bf63f4f9ac984502338c094ea923230afd1f7be5a63b30f571fa82543e8bc2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 801,
+          "sha256": "1595f218b2d624b6b812b6776d9627a34693a236e06df4a6bc7db49a0302b22f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 830,
+          "sha256": "220008c6ae924bc6094214ba60b5419de7f711e527f349075b103f820659c919",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 370,
+          "sha256": "6917be62a2c99f31c952d60836fd2cdc9ad2307a54302394d017d9b26f258b65",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 223,
+          "sha256": "a1cbf6d5491bdb6ddf5e4736dd17c76fff0f824c97daa9ddf2fb79e68ea51d6d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 447,
+          "sha256": "6ecc1081c78369cce4b7c7a46de3641ad379be15330c618354f534a849e72c37",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 337,
+          "sha256": "f6f4ad6ae65cb70ed72abbcfbb2d83fe3c58c4234dc2c9962c6956b415e477f4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 188,
+          "sha256": "d2bb36849bb2bc3a8a0182240ba1e4d5182a0389c281d41773adbd81da054561",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 200,
+          "sha256": "8eeb5a05b3aa305c08a31b5d9d063988ff8c24b3f5a894ccd18f68b0e5cb8bb8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 678,
+          "sha256": "b640015036a15c9d17837c243ba60f0ba3ee08d2bf01d1181bc1df1f21038812",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 5665,
+          "sha256": "1cc8c844eaf3ed383297d45748370d0629ea295ba129c9f9f2160574928406e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 116,
+          "sha256": "3dab85416ae24a46d642b07cb111b8b74641c2a075ce979188178aed7da5c787",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 243,
+          "sha256": "1b5293b1150eccbf1d99be07c2ee165e7be3d1a591cd6a0091efe1e085948ccd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 404,
+          "sha256": "951c7b8db3cf8326e9cc180794d1a79174464d8591d3cbc67b9ce2ad369755d5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 210,
+          "sha256": "88ef14c058b9e392060a4866ce812bcef21a4f21a538710ea06eead4d2f2142e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 507,
+          "sha256": "aed86d9b44b426dce446742ca7bb643e733b5bdd3b236aefe89d2ebfea461772",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 346,
+          "sha256": "12e3f02551fc67a5b231750242cab223303fa435bf3840ce99851292d5943187",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 344,
+          "sha256": "15edbbf893fb53744b2fab89cc662808927a45d21e790d9bd1dc8d2e228c17a3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "2e01b7f3626156dfb50f4946f7e1f397cc510872bc99436dc4ae1b53c98fccc6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 343,
+          "sha256": "a9d943f1bf07f0250a97e2c94c590ad10bd0724da766b13f51d6e53aa47ff1ab",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 333,
+          "sha256": "d350260ccef5b769d86406caf47508a55730c7a4d65454e8ed3cba4257171e16",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "f3bf06623f537643b47701b2167f70d34ad84704952f6d3f2daaa4d4335e63b1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 332,
+          "sha256": "d982187bfc33c4e226bfed1d244b206356f8817e1e56c76ca38f62deb49d0a81",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 354,
+          "sha256": "32d2ac72d2cb765c64409a3c2c7b6ebbd4704b837ad49f7c0594ead65c2d0c8c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 203,
+          "sha256": "6f3a5c22aaa4e8871b726b7e289dab448f6c887c8e403b6f813c1d96972d20fb",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 331,
+          "sha256": "da92abd1d4165736b3cd8c2eb0d6ad4ebf78198048b7271103500ce630592001",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 335,
+          "sha256": "9cf5bc91c1641ce06c2c061ab57ff76fd5ae913b78783fabdff376cbdd16aef4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 304,
+          "sha256": "b87d63a24cba34e9fc1c2d9aa087b7b407c69b91f8614b980862f43078e2bc83",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 292,
+          "sha256": "7a8667eaeb5d37bead355ff6b790da2a4757c1fee860d798a6e9973028988c29",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 285,
+          "sha256": "137f2be6aef28b4f5930341f85cae283c3bcb53557c5ac634be8701f94c73d78",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 316,
+          "sha256": "09872ab3c6447379a4e4bb4772eb3697b0b7879ae2b951be26313bc311ec45be",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 412,
+          "sha256": "a27ded03b6f841397aa5c0b542c378238d69c621558b91d8cd9dc3b333d2f1f2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 18,
+          "sha256": "94fa07df7a1608c2b5cd607071a304e4d1cb00e355561fd57aeb39bf391b6f2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "assistant",
+          "bytes": 76,
+          "sha256": "a945e18867f1bf86febd95d5b4e2d6165b502ac7632386965abab38371b3fd9f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "user",
+          "bytes": 108,
+          "sha256": "c2af1ed31e767363703bfc5442ec6299b4458bf7f859ba9bad90ccbe908d7eed",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 367,
+          "sha256": "88b9e0aabb3dbdff006d7a4d87bf3942294ee0bad895896f2157565da5ea59ad",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 8144,
+          "sha256": "239cf1addbafdc11251247f583a35842133403aa22037c656d236401135ff619",
+          "nexusBlocks": [
+            "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+          ]
+        }
+      ],
+      "outboundCalls": 1,
+      "mockHttpStatus": 200,
+      "mockFinish": "stop"
+    },
+    {
+      "scenario": "E",
+      "fixture": "absent",
+      "parameters": {
+        "model": "synthetic-copper",
+        "temperature": 0.8,
+        "max_tokens": 4096,
+        "stream": true,
+        "top_p": 0.95
+      },
+      "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+      "messages": [
+        {
+          "role": "system",
+          "bytes": 175,
+          "sha256": "28c57b80e49d0db838cf4bd09148028df7e7db3971d52453876c6d5cb35c043c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 37,
+          "sha256": "b1cdad926a347936cea819e62a5a2e9c5ce3d1a1c052f9546ecba6e0ee7aa747",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 45,
+          "sha256": "a3644167c3c6146b56db1b721be3229c36954a44e1b3d3f6bc79f6895c4c3270",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 24,
+          "sha256": "76a19a5a8b5a1732f9829832b22ae26d5c68edb1b199d350bea230e86d310ef1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 77,
+          "sha256": "33d7f84d0ebabdf9eaf79824491c94dcdd6c6dac7194e5ea0fbe80a82fff3ec3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 805,
+          "sha256": "d5497e424ea95ca4ef1431c174667ee73dd4b0fa49e4bd21adafb8152c5c5e87",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 925,
+          "sha256": "e7d739700bf187087af7826f15872a922032edb4b1eb0396b73f862e2d831552",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 744,
+          "sha256": "1a6a266e93fdd207db26ebc2cdc56e6c0536d9260fd9a82779e169821fd845e5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 431,
+          "sha256": "4d3e879fb8673f5e9d7752569fa11c2e53951e6a3769252c4336296d25b29bb3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 646,
+          "sha256": "91e077f3bc334e92342cc4914240c4df494a027778d7ab0deb3066e55c13574c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 954,
+          "sha256": "e1972b47cc32ec82dfcfb638baa8dbcfa57a1d238e3ba13867cdc59d592217c8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1181,
+          "sha256": "e0f04e146727964b84ba23b06b322eb26e9304385148add540a5fa3158358a2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "49a0358efed72a265bcfe05c52f9dd9d9be11aa45d1f83088db546247ed57dd1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 858,
+          "sha256": "389c3f804c2c7ba8c4aa5fa9376dda6dfbfd14587dbf5c863e0f1c13ce3a1e7f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1393,
+          "sha256": "6036ae4d714dac93643cef1b112adfe01f1795b0a20a8f43b639066dff3be6c6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "6a8c0e249705d4953ad044930b7953a6d53aa6fa109eaf229bda9670ffe9a2e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 873,
+          "sha256": "be5db6bb1b95f03573b51b0f2cec096c146edea460282e6d387ec69a5d4c9a4a",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1679,
+          "sha256": "04759a7a81899f95e2088e3e3614d705dd9d488fb8cff977fa5947ff90b4e2cd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 379,
+          "sha256": "54f2cb8d8aee57e358b7026d1a4479453776bcc0b6e06ef74ce9a93b1df9254d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1494,
+          "sha256": "5ba66a5b16668d20344b6d1361a87540cad4b524e7c8d8a873e4ec22ae15d832",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 851,
+          "sha256": "197a78720fb4ddc8815dba849acb2d11ae67d9e1d9d2f5eb4751419a2b4ffb39",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1048,
+          "sha256": "e8bf63f4f9ac984502338c094ea923230afd1f7be5a63b30f571fa82543e8bc2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 801,
+          "sha256": "1595f218b2d624b6b812b6776d9627a34693a236e06df4a6bc7db49a0302b22f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 830,
+          "sha256": "220008c6ae924bc6094214ba60b5419de7f711e527f349075b103f820659c919",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 370,
+          "sha256": "6917be62a2c99f31c952d60836fd2cdc9ad2307a54302394d017d9b26f258b65",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 223,
+          "sha256": "a1cbf6d5491bdb6ddf5e4736dd17c76fff0f824c97daa9ddf2fb79e68ea51d6d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 447,
+          "sha256": "6ecc1081c78369cce4b7c7a46de3641ad379be15330c618354f534a849e72c37",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 337,
+          "sha256": "f6f4ad6ae65cb70ed72abbcfbb2d83fe3c58c4234dc2c9962c6956b415e477f4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 188,
+          "sha256": "d2bb36849bb2bc3a8a0182240ba1e4d5182a0389c281d41773adbd81da054561",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 200,
+          "sha256": "8eeb5a05b3aa305c08a31b5d9d063988ff8c24b3f5a894ccd18f68b0e5cb8bb8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 678,
+          "sha256": "b640015036a15c9d17837c243ba60f0ba3ee08d2bf01d1181bc1df1f21038812",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 5665,
+          "sha256": "1cc8c844eaf3ed383297d45748370d0629ea295ba129c9f9f2160574928406e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 116,
+          "sha256": "3dab85416ae24a46d642b07cb111b8b74641c2a075ce979188178aed7da5c787",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 243,
+          "sha256": "1b5293b1150eccbf1d99be07c2ee165e7be3d1a591cd6a0091efe1e085948ccd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 404,
+          "sha256": "951c7b8db3cf8326e9cc180794d1a79174464d8591d3cbc67b9ce2ad369755d5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 210,
+          "sha256": "88ef14c058b9e392060a4866ce812bcef21a4f21a538710ea06eead4d2f2142e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 507,
+          "sha256": "aed86d9b44b426dce446742ca7bb643e733b5bdd3b236aefe89d2ebfea461772",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 346,
+          "sha256": "12e3f02551fc67a5b231750242cab223303fa435bf3840ce99851292d5943187",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 344,
+          "sha256": "15edbbf893fb53744b2fab89cc662808927a45d21e790d9bd1dc8d2e228c17a3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "2e01b7f3626156dfb50f4946f7e1f397cc510872bc99436dc4ae1b53c98fccc6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 343,
+          "sha256": "a9d943f1bf07f0250a97e2c94c590ad10bd0724da766b13f51d6e53aa47ff1ab",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 333,
+          "sha256": "d350260ccef5b769d86406caf47508a55730c7a4d65454e8ed3cba4257171e16",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "f3bf06623f537643b47701b2167f70d34ad84704952f6d3f2daaa4d4335e63b1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 332,
+          "sha256": "d982187bfc33c4e226bfed1d244b206356f8817e1e56c76ca38f62deb49d0a81",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 354,
+          "sha256": "32d2ac72d2cb765c64409a3c2c7b6ebbd4704b837ad49f7c0594ead65c2d0c8c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 203,
+          "sha256": "6f3a5c22aaa4e8871b726b7e289dab448f6c887c8e403b6f813c1d96972d20fb",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 331,
+          "sha256": "da92abd1d4165736b3cd8c2eb0d6ad4ebf78198048b7271103500ce630592001",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 335,
+          "sha256": "9cf5bc91c1641ce06c2c061ab57ff76fd5ae913b78783fabdff376cbdd16aef4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 304,
+          "sha256": "b87d63a24cba34e9fc1c2d9aa087b7b407c69b91f8614b980862f43078e2bc83",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 292,
+          "sha256": "7a8667eaeb5d37bead355ff6b790da2a4757c1fee860d798a6e9973028988c29",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 285,
+          "sha256": "137f2be6aef28b4f5930341f85cae283c3bcb53557c5ac634be8701f94c73d78",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 316,
+          "sha256": "09872ab3c6447379a4e4bb4772eb3697b0b7879ae2b951be26313bc311ec45be",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 412,
+          "sha256": "a27ded03b6f841397aa5c0b542c378238d69c621558b91d8cd9dc3b333d2f1f2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 18,
+          "sha256": "94fa07df7a1608c2b5cd607071a304e4d1cb00e355561fd57aeb39bf391b6f2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "assistant",
+          "bytes": 76,
+          "sha256": "a945e18867f1bf86febd95d5b4e2d6165b502ac7632386965abab38371b3fd9f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "user",
+          "bytes": 108,
+          "sha256": "c2af1ed31e767363703bfc5442ec6299b4458bf7f859ba9bad90ccbe908d7eed",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 367,
+          "sha256": "88b9e0aabb3dbdff006d7a4d87bf3942294ee0bad895896f2157565da5ea59ad",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 8144,
+          "sha256": "239cf1addbafdc11251247f583a35842133403aa22037c656d236401135ff619",
+          "nexusBlocks": [
+            "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+          ]
+        }
+      ],
+      "outboundCalls": 1,
+      "mockHttpStatus": 200,
+      "mockFinish": "stop"
+    },
+    {
+      "scenario": "E",
+      "fixture": "length",
+      "parameters": {
+        "model": "synthetic-copper",
+        "temperature": 0.8,
+        "max_tokens": 4096,
+        "stream": true,
+        "top_p": 0.95
+      },
+      "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+      "messages": [
+        {
+          "role": "system",
+          "bytes": 175,
+          "sha256": "28c57b80e49d0db838cf4bd09148028df7e7db3971d52453876c6d5cb35c043c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 37,
+          "sha256": "b1cdad926a347936cea819e62a5a2e9c5ce3d1a1c052f9546ecba6e0ee7aa747",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 45,
+          "sha256": "a3644167c3c6146b56db1b721be3229c36954a44e1b3d3f6bc79f6895c4c3270",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 24,
+          "sha256": "76a19a5a8b5a1732f9829832b22ae26d5c68edb1b199d350bea230e86d310ef1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 77,
+          "sha256": "33d7f84d0ebabdf9eaf79824491c94dcdd6c6dac7194e5ea0fbe80a82fff3ec3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 805,
+          "sha256": "d5497e424ea95ca4ef1431c174667ee73dd4b0fa49e4bd21adafb8152c5c5e87",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 925,
+          "sha256": "e7d739700bf187087af7826f15872a922032edb4b1eb0396b73f862e2d831552",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 744,
+          "sha256": "1a6a266e93fdd207db26ebc2cdc56e6c0536d9260fd9a82779e169821fd845e5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 431,
+          "sha256": "4d3e879fb8673f5e9d7752569fa11c2e53951e6a3769252c4336296d25b29bb3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 646,
+          "sha256": "91e077f3bc334e92342cc4914240c4df494a027778d7ab0deb3066e55c13574c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 954,
+          "sha256": "e1972b47cc32ec82dfcfb638baa8dbcfa57a1d238e3ba13867cdc59d592217c8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1181,
+          "sha256": "e0f04e146727964b84ba23b06b322eb26e9304385148add540a5fa3158358a2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "49a0358efed72a265bcfe05c52f9dd9d9be11aa45d1f83088db546247ed57dd1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 858,
+          "sha256": "389c3f804c2c7ba8c4aa5fa9376dda6dfbfd14587dbf5c863e0f1c13ce3a1e7f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1393,
+          "sha256": "6036ae4d714dac93643cef1b112adfe01f1795b0a20a8f43b639066dff3be6c6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "6a8c0e249705d4953ad044930b7953a6d53aa6fa109eaf229bda9670ffe9a2e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 873,
+          "sha256": "be5db6bb1b95f03573b51b0f2cec096c146edea460282e6d387ec69a5d4c9a4a",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1679,
+          "sha256": "04759a7a81899f95e2088e3e3614d705dd9d488fb8cff977fa5947ff90b4e2cd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 379,
+          "sha256": "54f2cb8d8aee57e358b7026d1a4479453776bcc0b6e06ef74ce9a93b1df9254d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1494,
+          "sha256": "5ba66a5b16668d20344b6d1361a87540cad4b524e7c8d8a873e4ec22ae15d832",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 851,
+          "sha256": "197a78720fb4ddc8815dba849acb2d11ae67d9e1d9d2f5eb4751419a2b4ffb39",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1048,
+          "sha256": "e8bf63f4f9ac984502338c094ea923230afd1f7be5a63b30f571fa82543e8bc2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 801,
+          "sha256": "1595f218b2d624b6b812b6776d9627a34693a236e06df4a6bc7db49a0302b22f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 830,
+          "sha256": "220008c6ae924bc6094214ba60b5419de7f711e527f349075b103f820659c919",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 370,
+          "sha256": "6917be62a2c99f31c952d60836fd2cdc9ad2307a54302394d017d9b26f258b65",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 223,
+          "sha256": "a1cbf6d5491bdb6ddf5e4736dd17c76fff0f824c97daa9ddf2fb79e68ea51d6d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 447,
+          "sha256": "6ecc1081c78369cce4b7c7a46de3641ad379be15330c618354f534a849e72c37",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 337,
+          "sha256": "f6f4ad6ae65cb70ed72abbcfbb2d83fe3c58c4234dc2c9962c6956b415e477f4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 188,
+          "sha256": "d2bb36849bb2bc3a8a0182240ba1e4d5182a0389c281d41773adbd81da054561",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 200,
+          "sha256": "8eeb5a05b3aa305c08a31b5d9d063988ff8c24b3f5a894ccd18f68b0e5cb8bb8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 678,
+          "sha256": "b640015036a15c9d17837c243ba60f0ba3ee08d2bf01d1181bc1df1f21038812",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 5665,
+          "sha256": "1cc8c844eaf3ed383297d45748370d0629ea295ba129c9f9f2160574928406e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 116,
+          "sha256": "3dab85416ae24a46d642b07cb111b8b74641c2a075ce979188178aed7da5c787",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 243,
+          "sha256": "1b5293b1150eccbf1d99be07c2ee165e7be3d1a591cd6a0091efe1e085948ccd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 404,
+          "sha256": "951c7b8db3cf8326e9cc180794d1a79174464d8591d3cbc67b9ce2ad369755d5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 210,
+          "sha256": "88ef14c058b9e392060a4866ce812bcef21a4f21a538710ea06eead4d2f2142e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 507,
+          "sha256": "aed86d9b44b426dce446742ca7bb643e733b5bdd3b236aefe89d2ebfea461772",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 346,
+          "sha256": "12e3f02551fc67a5b231750242cab223303fa435bf3840ce99851292d5943187",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 344,
+          "sha256": "15edbbf893fb53744b2fab89cc662808927a45d21e790d9bd1dc8d2e228c17a3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "2e01b7f3626156dfb50f4946f7e1f397cc510872bc99436dc4ae1b53c98fccc6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 343,
+          "sha256": "a9d943f1bf07f0250a97e2c94c590ad10bd0724da766b13f51d6e53aa47ff1ab",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 333,
+          "sha256": "d350260ccef5b769d86406caf47508a55730c7a4d65454e8ed3cba4257171e16",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "f3bf06623f537643b47701b2167f70d34ad84704952f6d3f2daaa4d4335e63b1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 332,
+          "sha256": "d982187bfc33c4e226bfed1d244b206356f8817e1e56c76ca38f62deb49d0a81",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 354,
+          "sha256": "32d2ac72d2cb765c64409a3c2c7b6ebbd4704b837ad49f7c0594ead65c2d0c8c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 203,
+          "sha256": "6f3a5c22aaa4e8871b726b7e289dab448f6c887c8e403b6f813c1d96972d20fb",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 331,
+          "sha256": "da92abd1d4165736b3cd8c2eb0d6ad4ebf78198048b7271103500ce630592001",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 335,
+          "sha256": "9cf5bc91c1641ce06c2c061ab57ff76fd5ae913b78783fabdff376cbdd16aef4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 304,
+          "sha256": "b87d63a24cba34e9fc1c2d9aa087b7b407c69b91f8614b980862f43078e2bc83",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 292,
+          "sha256": "7a8667eaeb5d37bead355ff6b790da2a4757c1fee860d798a6e9973028988c29",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 285,
+          "sha256": "137f2be6aef28b4f5930341f85cae283c3bcb53557c5ac634be8701f94c73d78",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 316,
+          "sha256": "09872ab3c6447379a4e4bb4772eb3697b0b7879ae2b951be26313bc311ec45be",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 412,
+          "sha256": "a27ded03b6f841397aa5c0b542c378238d69c621558b91d8cd9dc3b333d2f1f2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 18,
+          "sha256": "94fa07df7a1608c2b5cd607071a304e4d1cb00e355561fd57aeb39bf391b6f2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "assistant",
+          "bytes": 76,
+          "sha256": "a945e18867f1bf86febd95d5b4e2d6165b502ac7632386965abab38371b3fd9f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "user",
+          "bytes": 108,
+          "sha256": "c2af1ed31e767363703bfc5442ec6299b4458bf7f859ba9bad90ccbe908d7eed",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 367,
+          "sha256": "88b9e0aabb3dbdff006d7a4d87bf3942294ee0bad895896f2157565da5ea59ad",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 8144,
+          "sha256": "239cf1addbafdc11251247f583a35842133403aa22037c656d236401135ff619",
+          "nexusBlocks": [
+            "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+          ]
+        }
+      ],
+      "outboundCalls": 1,
+      "mockHttpStatus": 200,
+      "mockFinish": "length"
+    },
+    {
+      "scenario": "E",
+      "fixture": "malformed",
+      "parameters": {
+        "model": "synthetic-copper",
+        "temperature": 0.8,
+        "max_tokens": 4096,
+        "stream": true,
+        "top_p": 0.95
+      },
+      "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+      "messages": [
+        {
+          "role": "system",
+          "bytes": 175,
+          "sha256": "28c57b80e49d0db838cf4bd09148028df7e7db3971d52453876c6d5cb35c043c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 37,
+          "sha256": "b1cdad926a347936cea819e62a5a2e9c5ce3d1a1c052f9546ecba6e0ee7aa747",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 45,
+          "sha256": "a3644167c3c6146b56db1b721be3229c36954a44e1b3d3f6bc79f6895c4c3270",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 24,
+          "sha256": "76a19a5a8b5a1732f9829832b22ae26d5c68edb1b199d350bea230e86d310ef1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 77,
+          "sha256": "33d7f84d0ebabdf9eaf79824491c94dcdd6c6dac7194e5ea0fbe80a82fff3ec3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 805,
+          "sha256": "d5497e424ea95ca4ef1431c174667ee73dd4b0fa49e4bd21adafb8152c5c5e87",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 925,
+          "sha256": "e7d739700bf187087af7826f15872a922032edb4b1eb0396b73f862e2d831552",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 744,
+          "sha256": "1a6a266e93fdd207db26ebc2cdc56e6c0536d9260fd9a82779e169821fd845e5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 431,
+          "sha256": "4d3e879fb8673f5e9d7752569fa11c2e53951e6a3769252c4336296d25b29bb3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 646,
+          "sha256": "91e077f3bc334e92342cc4914240c4df494a027778d7ab0deb3066e55c13574c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 954,
+          "sha256": "e1972b47cc32ec82dfcfb638baa8dbcfa57a1d238e3ba13867cdc59d592217c8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1181,
+          "sha256": "e0f04e146727964b84ba23b06b322eb26e9304385148add540a5fa3158358a2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "49a0358efed72a265bcfe05c52f9dd9d9be11aa45d1f83088db546247ed57dd1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 858,
+          "sha256": "389c3f804c2c7ba8c4aa5fa9376dda6dfbfd14587dbf5c863e0f1c13ce3a1e7f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1393,
+          "sha256": "6036ae4d714dac93643cef1b112adfe01f1795b0a20a8f43b639066dff3be6c6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "6a8c0e249705d4953ad044930b7953a6d53aa6fa109eaf229bda9670ffe9a2e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 873,
+          "sha256": "be5db6bb1b95f03573b51b0f2cec096c146edea460282e6d387ec69a5d4c9a4a",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1679,
+          "sha256": "04759a7a81899f95e2088e3e3614d705dd9d488fb8cff977fa5947ff90b4e2cd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 379,
+          "sha256": "54f2cb8d8aee57e358b7026d1a4479453776bcc0b6e06ef74ce9a93b1df9254d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1494,
+          "sha256": "5ba66a5b16668d20344b6d1361a87540cad4b524e7c8d8a873e4ec22ae15d832",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 851,
+          "sha256": "197a78720fb4ddc8815dba849acb2d11ae67d9e1d9d2f5eb4751419a2b4ffb39",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1048,
+          "sha256": "e8bf63f4f9ac984502338c094ea923230afd1f7be5a63b30f571fa82543e8bc2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 801,
+          "sha256": "1595f218b2d624b6b812b6776d9627a34693a236e06df4a6bc7db49a0302b22f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 830,
+          "sha256": "220008c6ae924bc6094214ba60b5419de7f711e527f349075b103f820659c919",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 370,
+          "sha256": "6917be62a2c99f31c952d60836fd2cdc9ad2307a54302394d017d9b26f258b65",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 223,
+          "sha256": "a1cbf6d5491bdb6ddf5e4736dd17c76fff0f824c97daa9ddf2fb79e68ea51d6d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 447,
+          "sha256": "6ecc1081c78369cce4b7c7a46de3641ad379be15330c618354f534a849e72c37",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 337,
+          "sha256": "f6f4ad6ae65cb70ed72abbcfbb2d83fe3c58c4234dc2c9962c6956b415e477f4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 188,
+          "sha256": "d2bb36849bb2bc3a8a0182240ba1e4d5182a0389c281d41773adbd81da054561",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 200,
+          "sha256": "8eeb5a05b3aa305c08a31b5d9d063988ff8c24b3f5a894ccd18f68b0e5cb8bb8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 678,
+          "sha256": "b640015036a15c9d17837c243ba60f0ba3ee08d2bf01d1181bc1df1f21038812",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 5665,
+          "sha256": "1cc8c844eaf3ed383297d45748370d0629ea295ba129c9f9f2160574928406e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 116,
+          "sha256": "3dab85416ae24a46d642b07cb111b8b74641c2a075ce979188178aed7da5c787",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 243,
+          "sha256": "1b5293b1150eccbf1d99be07c2ee165e7be3d1a591cd6a0091efe1e085948ccd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 404,
+          "sha256": "951c7b8db3cf8326e9cc180794d1a79174464d8591d3cbc67b9ce2ad369755d5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 210,
+          "sha256": "88ef14c058b9e392060a4866ce812bcef21a4f21a538710ea06eead4d2f2142e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 507,
+          "sha256": "aed86d9b44b426dce446742ca7bb643e733b5bdd3b236aefe89d2ebfea461772",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 346,
+          "sha256": "12e3f02551fc67a5b231750242cab223303fa435bf3840ce99851292d5943187",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 344,
+          "sha256": "15edbbf893fb53744b2fab89cc662808927a45d21e790d9bd1dc8d2e228c17a3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "2e01b7f3626156dfb50f4946f7e1f397cc510872bc99436dc4ae1b53c98fccc6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 343,
+          "sha256": "a9d943f1bf07f0250a97e2c94c590ad10bd0724da766b13f51d6e53aa47ff1ab",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 333,
+          "sha256": "d350260ccef5b769d86406caf47508a55730c7a4d65454e8ed3cba4257171e16",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "f3bf06623f537643b47701b2167f70d34ad84704952f6d3f2daaa4d4335e63b1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 332,
+          "sha256": "d982187bfc33c4e226bfed1d244b206356f8817e1e56c76ca38f62deb49d0a81",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 354,
+          "sha256": "32d2ac72d2cb765c64409a3c2c7b6ebbd4704b837ad49f7c0594ead65c2d0c8c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 203,
+          "sha256": "6f3a5c22aaa4e8871b726b7e289dab448f6c887c8e403b6f813c1d96972d20fb",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 331,
+          "sha256": "da92abd1d4165736b3cd8c2eb0d6ad4ebf78198048b7271103500ce630592001",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 335,
+          "sha256": "9cf5bc91c1641ce06c2c061ab57ff76fd5ae913b78783fabdff376cbdd16aef4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 304,
+          "sha256": "b87d63a24cba34e9fc1c2d9aa087b7b407c69b91f8614b980862f43078e2bc83",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 292,
+          "sha256": "7a8667eaeb5d37bead355ff6b790da2a4757c1fee860d798a6e9973028988c29",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 285,
+          "sha256": "137f2be6aef28b4f5930341f85cae283c3bcb53557c5ac634be8701f94c73d78",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 316,
+          "sha256": "09872ab3c6447379a4e4bb4772eb3697b0b7879ae2b951be26313bc311ec45be",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 412,
+          "sha256": "a27ded03b6f841397aa5c0b542c378238d69c621558b91d8cd9dc3b333d2f1f2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 18,
+          "sha256": "94fa07df7a1608c2b5cd607071a304e4d1cb00e355561fd57aeb39bf391b6f2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "assistant",
+          "bytes": 76,
+          "sha256": "a945e18867f1bf86febd95d5b4e2d6165b502ac7632386965abab38371b3fd9f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "user",
+          "bytes": 108,
+          "sha256": "c2af1ed31e767363703bfc5442ec6299b4458bf7f859ba9bad90ccbe908d7eed",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 367,
+          "sha256": "88b9e0aabb3dbdff006d7a4d87bf3942294ee0bad895896f2157565da5ea59ad",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 8144,
+          "sha256": "239cf1addbafdc11251247f583a35842133403aa22037c656d236401135ff619",
+          "nexusBlocks": [
+            "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+          ]
+        }
+      ],
+      "outboundCalls": 1,
+      "mockHttpStatus": 200,
+      "mockFinish": "stop"
+    },
+    {
+      "scenario": "E",
+      "fixture": "http-422",
+      "parameters": {
+        "model": "synthetic-copper",
+        "temperature": 0.8,
+        "max_tokens": 4096,
+        "stream": true,
+        "top_p": 0.95
+      },
+      "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+      "messages": [
+        {
+          "role": "system",
+          "bytes": 175,
+          "sha256": "28c57b80e49d0db838cf4bd09148028df7e7db3971d52453876c6d5cb35c043c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 37,
+          "sha256": "b1cdad926a347936cea819e62a5a2e9c5ce3d1a1c052f9546ecba6e0ee7aa747",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 45,
+          "sha256": "a3644167c3c6146b56db1b721be3229c36954a44e1b3d3f6bc79f6895c4c3270",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 24,
+          "sha256": "76a19a5a8b5a1732f9829832b22ae26d5c68edb1b199d350bea230e86d310ef1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 77,
+          "sha256": "33d7f84d0ebabdf9eaf79824491c94dcdd6c6dac7194e5ea0fbe80a82fff3ec3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 805,
+          "sha256": "d5497e424ea95ca4ef1431c174667ee73dd4b0fa49e4bd21adafb8152c5c5e87",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 925,
+          "sha256": "e7d739700bf187087af7826f15872a922032edb4b1eb0396b73f862e2d831552",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 744,
+          "sha256": "1a6a266e93fdd207db26ebc2cdc56e6c0536d9260fd9a82779e169821fd845e5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 431,
+          "sha256": "4d3e879fb8673f5e9d7752569fa11c2e53951e6a3769252c4336296d25b29bb3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 646,
+          "sha256": "91e077f3bc334e92342cc4914240c4df494a027778d7ab0deb3066e55c13574c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 954,
+          "sha256": "e1972b47cc32ec82dfcfb638baa8dbcfa57a1d238e3ba13867cdc59d592217c8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1181,
+          "sha256": "e0f04e146727964b84ba23b06b322eb26e9304385148add540a5fa3158358a2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "49a0358efed72a265bcfe05c52f9dd9d9be11aa45d1f83088db546247ed57dd1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 858,
+          "sha256": "389c3f804c2c7ba8c4aa5fa9376dda6dfbfd14587dbf5c863e0f1c13ce3a1e7f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1393,
+          "sha256": "6036ae4d714dac93643cef1b112adfe01f1795b0a20a8f43b639066dff3be6c6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 246,
+          "sha256": "6a8c0e249705d4953ad044930b7953a6d53aa6fa109eaf229bda9670ffe9a2e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 873,
+          "sha256": "be5db6bb1b95f03573b51b0f2cec096c146edea460282e6d387ec69a5d4c9a4a",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1679,
+          "sha256": "04759a7a81899f95e2088e3e3614d705dd9d488fb8cff977fa5947ff90b4e2cd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 379,
+          "sha256": "54f2cb8d8aee57e358b7026d1a4479453776bcc0b6e06ef74ce9a93b1df9254d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1494,
+          "sha256": "5ba66a5b16668d20344b6d1361a87540cad4b524e7c8d8a873e4ec22ae15d832",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 851,
+          "sha256": "197a78720fb4ddc8815dba849acb2d11ae67d9e1d9d2f5eb4751419a2b4ffb39",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 1048,
+          "sha256": "e8bf63f4f9ac984502338c094ea923230afd1f7be5a63b30f571fa82543e8bc2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 801,
+          "sha256": "1595f218b2d624b6b812b6776d9627a34693a236e06df4a6bc7db49a0302b22f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 830,
+          "sha256": "220008c6ae924bc6094214ba60b5419de7f711e527f349075b103f820659c919",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 370,
+          "sha256": "6917be62a2c99f31c952d60836fd2cdc9ad2307a54302394d017d9b26f258b65",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 223,
+          "sha256": "a1cbf6d5491bdb6ddf5e4736dd17c76fff0f824c97daa9ddf2fb79e68ea51d6d",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 447,
+          "sha256": "6ecc1081c78369cce4b7c7a46de3641ad379be15330c618354f534a849e72c37",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 337,
+          "sha256": "f6f4ad6ae65cb70ed72abbcfbb2d83fe3c58c4234dc2c9962c6956b415e477f4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 188,
+          "sha256": "d2bb36849bb2bc3a8a0182240ba1e4d5182a0389c281d41773adbd81da054561",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 200,
+          "sha256": "8eeb5a05b3aa305c08a31b5d9d063988ff8c24b3f5a894ccd18f68b0e5cb8bb8",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 678,
+          "sha256": "b640015036a15c9d17837c243ba60f0ba3ee08d2bf01d1181bc1df1f21038812",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 5665,
+          "sha256": "1cc8c844eaf3ed383297d45748370d0629ea295ba129c9f9f2160574928406e9",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 116,
+          "sha256": "3dab85416ae24a46d642b07cb111b8b74641c2a075ce979188178aed7da5c787",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 243,
+          "sha256": "1b5293b1150eccbf1d99be07c2ee165e7be3d1a591cd6a0091efe1e085948ccd",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 404,
+          "sha256": "951c7b8db3cf8326e9cc180794d1a79174464d8591d3cbc67b9ce2ad369755d5",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 210,
+          "sha256": "88ef14c058b9e392060a4866ce812bcef21a4f21a538710ea06eead4d2f2142e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 507,
+          "sha256": "aed86d9b44b426dce446742ca7bb643e733b5bdd3b236aefe89d2ebfea461772",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 346,
+          "sha256": "12e3f02551fc67a5b231750242cab223303fa435bf3840ce99851292d5943187",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 344,
+          "sha256": "15edbbf893fb53744b2fab89cc662808927a45d21e790d9bd1dc8d2e228c17a3",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "2e01b7f3626156dfb50f4946f7e1f397cc510872bc99436dc4ae1b53c98fccc6",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 343,
+          "sha256": "a9d943f1bf07f0250a97e2c94c590ad10bd0724da766b13f51d6e53aa47ff1ab",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 333,
+          "sha256": "d350260ccef5b769d86406caf47508a55730c7a4d65454e8ed3cba4257171e16",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 201,
+          "sha256": "f3bf06623f537643b47701b2167f70d34ad84704952f6d3f2daaa4d4335e63b1",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 332,
+          "sha256": "d982187bfc33c4e226bfed1d244b206356f8817e1e56c76ca38f62deb49d0a81",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 354,
+          "sha256": "32d2ac72d2cb765c64409a3c2c7b6ebbd4704b837ad49f7c0594ead65c2d0c8c",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 203,
+          "sha256": "6f3a5c22aaa4e8871b726b7e289dab448f6c887c8e403b6f813c1d96972d20fb",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 331,
+          "sha256": "da92abd1d4165736b3cd8c2eb0d6ad4ebf78198048b7271103500ce630592001",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 335,
+          "sha256": "9cf5bc91c1641ce06c2c061ab57ff76fd5ae913b78783fabdff376cbdd16aef4",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 304,
+          "sha256": "b87d63a24cba34e9fc1c2d9aa087b7b407c69b91f8614b980862f43078e2bc83",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 292,
+          "sha256": "7a8667eaeb5d37bead355ff6b790da2a4757c1fee860d798a6e9973028988c29",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 285,
+          "sha256": "137f2be6aef28b4f5930341f85cae283c3bcb53557c5ac634be8701f94c73d78",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 316,
+          "sha256": "09872ab3c6447379a4e4bb4772eb3697b0b7879ae2b951be26313bc311ec45be",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 412,
+          "sha256": "a27ded03b6f841397aa5c0b542c378238d69c621558b91d8cd9dc3b333d2f1f2",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 18,
+          "sha256": "94fa07df7a1608c2b5cd607071a304e4d1cb00e355561fd57aeb39bf391b6f2e",
+          "nexusBlocks": []
+        },
+        {
+          "role": "assistant",
+          "bytes": 76,
+          "sha256": "a945e18867f1bf86febd95d5b4e2d6165b502ac7632386965abab38371b3fd9f",
+          "nexusBlocks": []
+        },
+        {
+          "role": "user",
+          "bytes": 108,
+          "sha256": "c2af1ed31e767363703bfc5442ec6299b4458bf7f859ba9bad90ccbe908d7eed",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 367,
+          "sha256": "88b9e0aabb3dbdff006d7a4d87bf3942294ee0bad895896f2157565da5ea59ad",
+          "nexusBlocks": []
+        },
+        {
+          "role": "system",
+          "bytes": 8144,
+          "sha256": "239cf1addbafdc11251247f583a35842133403aa22037c656d236401135ff619",
+          "nexusBlocks": [
+            "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+          ]
+        }
+      ],
+      "outboundCalls": 1,
+      "mockHttpStatus": 422,
+      "mockFinish": null
+    }
+  ]
+}

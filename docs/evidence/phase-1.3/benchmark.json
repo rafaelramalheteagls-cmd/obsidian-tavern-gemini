@@ -1,0 +1,139 @@
+{
+  "node": "v24.24.0",
+  "platform": "win32",
+  "arch": "x64",
+  "results": [
+    {
+      "messages": 100,
+      "medianMs": {
+        "load": 0.53,
+        "plan": 0.59,
+        "publish": 4.19,
+        "select": 3.76
+      },
+      "databaseBytes": 167936,
+      "rssBytes": 86040576,
+      "samplesMs": {
+        "load": [
+          0.92,
+          0.53,
+          0.5
+        ],
+        "plan": [
+          0.96,
+          0.59,
+          0.34
+        ],
+        "publish": [
+          5.32,
+          3.9,
+          4.19
+        ],
+        "select": [
+          3.6,
+          3.8,
+          3.76
+        ]
+      }
+    },
+    {
+      "messages": 1000,
+      "medianMs": {
+        "load": 5.12,
+        "plan": 1.81,
+        "publish": 17.73,
+        "select": 17.35
+      },
+      "databaseBytes": 958464,
+      "rssBytes": 122241024,
+      "samplesMs": {
+        "load": [
+          21.15,
+          5.12,
+          4.24
+        ],
+        "plan": [
+          2.06,
+          1.81,
+          1.76
+        ],
+        "publish": [
+          19.14,
+          17.73,
+          17.65
+        ],
+        "select": [
+          20.55,
+          17.35,
+          17.13
+        ]
+      }
+    },
+    {
+      "messages": 5000,
+      "medianMs": {
+        "load": 29.39,
+        "plan": 10.23,
+        "publish": 105.15,
+        "select": 93.73
+      },
+      "databaseBytes": 4554752,
+      "rssBytes": 326971392,
+      "samplesMs": {
+        "load": [
+          70.15,
+          24.55,
+          29.39
+        ],
+        "plan": [
+          10.38,
+          10.23,
+          7.27
+        ],
+        "publish": [
+          114.02,
+          105.15,
+          98.61
+        ],
+        "select": [
+          93.73,
+          97.43,
+          92.93
+        ]
+      }
+    },
+    {
+      "messages": 10000,
+      "medianMs": {
+        "load": 57.86,
+        "plan": 17.15,
+        "publish": 218.16,
+        "select": 204.34
+      },
+      "databaseBytes": 9019392,
+      "rssBytes": 438992896,
+      "samplesMs": {
+        "load": [
+          149.25,
+          48.25,
+          57.86
+        ],
+        "plan": [
+          24.82,
+          17.15,
+          15.93
+        ],
+        "publish": [
+          206.69,
+          223.31,
+          218.16
+        ],
+        "select": [
+          204.34,
+          193.72,
+          206.37
+        ]
+      }
+    }
+  ]
+}

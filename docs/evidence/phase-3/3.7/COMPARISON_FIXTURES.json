@@ -1,0 +1,327 @@
+[
+  {
+    "schemaVersion": 1,
+    "fixture": "synthetic",
+    "externalRequests": 0,
+    "results": [
+      {
+        "order": "main",
+        "left": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 156,
+          "count": 12,
+          "digest": "636a3d27c82fef657c5d90e599fc6da57eddd36494b48595a54bf2cc463458b5",
+          "diagnostics": [
+            {
+              "code": "compatibility-depth-ties",
+              "severity": "limited"
+            }
+          ]
+        },
+        "right": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 144,
+          "count": 11,
+          "digest": "e6373fee6f1fd8c81e8b6ead9b576059ad4de60cf103d5119309487313e79958",
+          "diagnostics": []
+        },
+        "messageChanges": 9,
+        "activation": [
+          {
+            "id": "wide",
+            "left": "included",
+            "right": "conflict"
+          }
+        ],
+        "context": [],
+        "parameters": [],
+        "diagnostics": [
+          {
+            "id": "compatibility-depth-ties",
+            "left": "limited",
+            "right": null
+          }
+        ],
+        "messages": [
+          {
+            "state": "removed",
+            "identity": "wide #1",
+            "from": 3,
+            "previousRole": "system",
+            "previousExcerptHash": "9a1a61fc4c3365958a7ecdcca3e9c47966b50d273d4f8ddd307fe340af6b391d"
+          },
+          {
+            "state": "moved",
+            "identity": "compact #1",
+            "from": 4,
+            "to": 3,
+            "previousRole": "system",
+            "previousExcerptHash": "1371ff913e8dd49c04cba508ddb028142e5827c38f065e0f74d6cde452631bbd",
+            "nextRole": "system",
+            "nextExcerptHash": "1371ff913e8dd49c04cba508ddb028142e5827c38f065e0f74d6cde452631bbd"
+          },
+          {
+            "state": "moved",
+            "identity": "first #1",
+            "from": 5,
+            "to": 4,
+            "previousRole": "assistant",
+            "previousExcerptHash": "97482a4dd34e010239de267f06c4ea613f1a4e4053cde5f6af7099118e27b6e0",
+            "nextRole": "assistant",
+            "nextExcerptHash": "97482a4dd34e010239de267f06c4ea613f1a4e4053cde5f6af7099118e27b6e0"
+          },
+          {
+            "state": "moved",
+            "identity": "depth-b #1",
+            "from": 6,
+            "to": 5,
+            "previousRole": "user",
+            "previousExcerptHash": "98780222fab0523fc06eaa643b57d1b6c32256b13187e68a96bc5d9b38a963a6",
+            "nextRole": "user",
+            "nextExcerptHash": "98780222fab0523fc06eaa643b57d1b6c32256b13187e68a96bc5d9b38a963a6"
+          },
+          {
+            "state": "moved",
+            "identity": "depth-a #1",
+            "from": 7,
+            "to": 6,
+            "previousRole": "system",
+            "previousExcerptHash": "b42eee117459748663368469151fa2c347a19742e67b56077f672c2976090796",
+            "nextRole": "system",
+            "nextExcerptHash": "b42eee117459748663368469151fa2c347a19742e67b56077f672c2976090796"
+          },
+          {
+            "state": "moved",
+            "identity": "clamp #1",
+            "from": 8,
+            "to": 7,
+            "previousRole": "system",
+            "previousExcerptHash": "3a1c9a06699f59254442098b5aa244be0997faaa0dfc5c2f5af8f841e724290b",
+            "nextRole": "system",
+            "nextExcerptHash": "3a1c9a06699f59254442098b5aa244be0997faaa0dfc5c2f5af8f841e724290b"
+          },
+          {
+            "state": "moved",
+            "identity": "u-op-91355e08-1331-47f7-a73f-c27d73c240aa #1",
+            "from": 9,
+            "to": 8,
+            "previousRole": "user",
+            "previousExcerptHash": "8be24e37a9c9c664e2f5ad3522e530ea6d89d78bd3f67e427c4541c7b77ebbb8",
+            "nextRole": "user",
+            "nextExcerptHash": "8be24e37a9c9c664e2f5ad3522e530ea6d89d78bd3f67e427c4541c7b77ebbb8"
+          },
+          {
+            "state": "moved",
+            "identity": "zero #1",
+            "from": 10,
+            "to": 9,
+            "previousRole": "system",
+            "previousExcerptHash": "f9fc79180a6a14aa5614e9b628d8a3b1a385fa641b264b0d57197801c118d857",
+            "nextRole": "system",
+            "nextExcerptHash": "f9fc79180a6a14aa5614e9b628d8a3b1a385fa641b264b0d57197801c118d857"
+          },
+          {
+            "state": "moved",
+            "identity": "tail #1",
+            "from": 11,
+            "to": 10,
+            "previousRole": "system",
+            "previousExcerptHash": "54f36f064435f4b400ee1b60b146525f9a929336bbd1a366cd4760f1db5d4c8e",
+            "nextRole": "system",
+            "nextExcerptHash": "54f36f064435f4b400ee1b60b146525f9a929336bbd1a366cd4760f1db5d4c8e"
+          }
+        ]
+      },
+      {
+        "order": "alternate",
+        "left": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 143,
+          "count": 11,
+          "digest": "7f05f57ae2b6c281ec306741c717f8cb1f4e591c04dcbc5ebd7c1f25a793dc1a",
+          "diagnostics": [
+            {
+              "code": "compatibility-depth-ties",
+              "severity": "limited"
+            }
+          ]
+        },
+        "right": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 131,
+          "count": 10,
+          "digest": "9a83869bd75285a97b5c555d93139a8783d5a28333704375232c066c505dd4f7",
+          "diagnostics": []
+        },
+        "messageChanges": 9,
+        "activation": [
+          {
+            "id": "wide",
+            "left": "included",
+            "right": "conflict"
+          }
+        ],
+        "context": [],
+        "parameters": [],
+        "diagnostics": [
+          {
+            "id": "compatibility-depth-ties",
+            "left": "limited",
+            "right": null
+          }
+        ],
+        "messages": [
+          {
+            "state": "removed",
+            "identity": "wide #1",
+            "from": 2,
+            "previousRole": "system",
+            "previousExcerptHash": "9a1a61fc4c3365958a7ecdcca3e9c47966b50d273d4f8ddd307fe340af6b391d"
+          },
+          {
+            "state": "moved",
+            "identity": "compact #1",
+            "from": 3,
+            "to": 2,
+            "previousRole": "system",
+            "previousExcerptHash": "1371ff913e8dd49c04cba508ddb028142e5827c38f065e0f74d6cde452631bbd",
+            "nextRole": "system",
+            "nextExcerptHash": "1371ff913e8dd49c04cba508ddb028142e5827c38f065e0f74d6cde452631bbd"
+          },
+          {
+            "state": "moved",
+            "identity": "first #1",
+            "from": 4,
+            "to": 3,
+            "previousRole": "assistant",
+            "previousExcerptHash": "97482a4dd34e010239de267f06c4ea613f1a4e4053cde5f6af7099118e27b6e0",
+            "nextRole": "assistant",
+            "nextExcerptHash": "97482a4dd34e010239de267f06c4ea613f1a4e4053cde5f6af7099118e27b6e0"
+          },
+          {
+            "state": "moved",
+            "identity": "depth-b #1",
+            "from": 5,
+            "to": 4,
+            "previousRole": "user",
+            "previousExcerptHash": "98780222fab0523fc06eaa643b57d1b6c32256b13187e68a96bc5d9b38a963a6",
+            "nextRole": "user",
+            "nextExcerptHash": "98780222fab0523fc06eaa643b57d1b6c32256b13187e68a96bc5d9b38a963a6"
+          },
+          {
+            "state": "moved",
+            "identity": "depth-a #1",
+            "from": 6,
+            "to": 5,
+            "previousRole": "system",
+            "previousExcerptHash": "b42eee117459748663368469151fa2c347a19742e67b56077f672c2976090796",
+            "nextRole": "system",
+            "nextExcerptHash": "b42eee117459748663368469151fa2c347a19742e67b56077f672c2976090796"
+          },
+          {
+            "state": "moved",
+            "identity": "clamp #1",
+            "from": 7,
+            "to": 6,
+            "previousRole": "system",
+            "previousExcerptHash": "3a1c9a06699f59254442098b5aa244be0997faaa0dfc5c2f5af8f841e724290b",
+            "nextRole": "system",
+            "nextExcerptHash": "3a1c9a06699f59254442098b5aa244be0997faaa0dfc5c2f5af8f841e724290b"
+          },
+          {
+            "state": "moved",
+            "identity": "u-op-91355e08-1331-47f7-a73f-c27d73c240aa #1",
+            "from": 8,
+            "to": 7,
+            "previousRole": "user",
+            "previousExcerptHash": "8be24e37a9c9c664e2f5ad3522e530ea6d89d78bd3f67e427c4541c7b77ebbb8",
+            "nextRole": "user",
+            "nextExcerptHash": "8be24e37a9c9c664e2f5ad3522e530ea6d89d78bd3f67e427c4541c7b77ebbb8"
+          },
+          {
+            "state": "moved",
+            "identity": "zero #1",
+            "from": 9,
+            "to": 8,
+            "previousRole": "system",
+            "previousExcerptHash": "f9fc79180a6a14aa5614e9b628d8a3b1a385fa641b264b0d57197801c118d857",
+            "nextRole": "system",
+            "nextExcerptHash": "f9fc79180a6a14aa5614e9b628d8a3b1a385fa641b264b0d57197801c118d857"
+          },
+          {
+            "state": "moved",
+            "identity": "tail #1",
+            "from": 10,
+            "to": 9,
+            "previousRole": "system",
+            "previousExcerptHash": "54f36f064435f4b400ee1b60b146525f9a929336bbd1a366cd4760f1db5d4c8e",
+            "nextRole": "system",
+            "nextExcerptHash": "54f36f064435f4b400ee1b60b146525f9a929336bbd1a366cd4760f1db5d4c8e"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "fixture": "pinned-source",
+    "sourceHash": "4328945323c2bb3f31a1990d41b58578ed99a30e64fbb5e789a5397e8b5537d3",
+    "externalRequests": 0,
+    "results": [
+      {
+        "order": "100000",
+        "left": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 13474,
+          "count": 54,
+          "digest": "edf4335c2bf9f7e764c88797477246244537bad834269397dbb027fa00439a96",
+          "diagnostics": []
+        },
+        "right": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 13474,
+          "count": 54,
+          "digest": "ee7da01b2af8805c39b745171cae502054fef916f5b5e011c7449ab86ab53eff",
+          "diagnostics": []
+        },
+        "messageChanges": 0,
+        "activation": [],
+        "context": [],
+        "parameters": [],
+        "diagnostics": [],
+        "messages": []
+      },
+      {
+        "order": "100001",
+        "left": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 13474,
+          "count": 54,
+          "digest": "a6299422f9d5f33ecbd661025984d37712fd2618942186704d64a4a2e68cfce1",
+          "diagnostics": []
+        },
+        "right": {
+          "mode": "normal",
+          "status": "compiled",
+          "input": 13474,
+          "count": 54,
+          "digest": "ff902b3b47737fda54e1311f7b7512185de8a8a926b0bb4a3b53c5d4c557736e",
+          "diagnostics": []
+        },
+        "messageChanges": 0,
+        "activation": [],
+        "context": [],
+        "parameters": [],
+        "diagnostics": [],
+        "messages": []
+      }
+    ]
+  }
+]

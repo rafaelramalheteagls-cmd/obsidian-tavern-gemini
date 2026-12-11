@@ -1,0 +1,36 @@
+{
+  "name": "obsidian-tavern",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "npm run build && node --import tsx apps/server/src/main.ts",
+    "lint": "npm run check",
+    "check": "tsc --noEmit && node scripts/boundaries.mjs",
+    "test": "vitest run",
+    "browser": "playwright test",
+    "benchmark": "node --import tsx --import ./test/child-guard.ts scripts/benchmark.mts",
+    "licenses": "node scripts/licenses.mjs",
+    "build": "vite build apps/web",
+    "start": "node --import tsx apps/server/src/main.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "oxc-parser": "0.162.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2",
+    "tsx": "4.23.15",
+    "vite": "8.4.2",
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

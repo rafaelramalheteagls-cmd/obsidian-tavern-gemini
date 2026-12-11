@@ -1,0 +1,1872 @@
+{
+  "evidence": "Original synthetic chat, marker and literal module fixtures; reference output contains IDs, structural traces and diagnostics only.",
+  "legacy": {
+    "policy": "native-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write as Mira. Mira: A ferrymaster who knows the hidden crossings. Rowan: A traveler mapping the river towns."
+      },
+      {
+        "role": "system",
+        "content": "Purse before this turn: 10 coins."
+      },
+      {
+        "role": "system",
+        "content": "A blue lantern marks the ferry crossing after dusk."
+      },
+      {
+        "role": "system",
+        "content": "Keep the scene grounded in the river valley."
+      },
+      {
+        "role": "user",
+        "content": "What marks the lantern crossing?"
+      }
+    ],
+    "budget": {
+      "input": 114,
+      "contextLimit": 8192,
+      "output": 128,
+      "margin": 128,
+      "counter": "utf8-estimate-v1"
+    },
+    "fingerprint": "9e77b08b5897a667c49e3b6484c42223b57c36dc6d647ea845103bfab27d5ebd"
+  },
+  "compatibility": {
+    "policy": "preset-3.3",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Speak as the harbor keeper."
+      },
+      {
+        "role": "system",
+        "content": "A blue lantern marks the ferry crossing after dusk."
+      },
+      {
+        "role": "system",
+        "content": "Rowan: A traveler mapping the river towns."
+      },
+      {
+        "role": "system",
+        "content": "Mira: A ferrymaster who knows the hidden crossings."
+      },
+      {
+        "role": "system",
+        "content": "Write a detailed scene."
+      },
+      {
+        "role": "system",
+        "content": "Write a short scene."
+      },
+      {
+        "role": "assistant",
+        "content": "Watch the tide."
+      },
+      {
+        "role": "user",
+        "content": "One marked buoy."
+      },
+      {
+        "role": "system",
+        "content": "Stay near the bank."
+      },
+      {
+        "role": "system",
+        "content": "The tide table is posted."
+      },
+      {
+        "role": "user",
+        "content": "What marks the lantern crossing?"
+      },
+      {
+        "role": "system",
+        "content": "Listen for the bell."
+      },
+      {
+        "role": "system",
+        "content": "The end marker."
+      }
+    ],
+    "budget": {
+      "input": 177,
+      "output": 128,
+      "margin": 128,
+      "contextLimit": 8192,
+      "counter": "utf8-estimate-v1"
+    },
+    "fingerprint": "3ae628af805f69e4fd31ad851660e0aceed2dd837c3e8d2bf4d43e46c50948bb",
+    "trace": [
+      {
+        "id": "separator",
+        "module": "separator",
+        "reason": "separator",
+        "cost": 0,
+        "sourceIndex": 0,
+        "definitionIndex": 1,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "separator",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "voice",
+        "module": "voice",
+        "reason": "included",
+        "cost": 13,
+        "sourceIndex": 1,
+        "definitionIndex": 5,
+        "position": 0,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": "system",
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          0
+        ]
+      },
+      {
+        "id": "worldInfoBefore",
+        "module": "worldInfoBefore",
+        "reason": "included",
+        "cost": 21,
+        "sourceIndex": 2,
+        "definitionIndex": 11,
+        "position": 1,
+        "depth": null,
+        "placement": "relative",
+        "source": "worldInfoBefore",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          1
+        ]
+      },
+      {
+        "id": "personaDescription",
+        "module": "personaDescription",
+        "reason": "included",
+        "cost": 18,
+        "sourceIndex": 3,
+        "definitionIndex": 12,
+        "position": 2,
+        "depth": null,
+        "placement": "relative",
+        "source": "personaDescription",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          2
+        ]
+      },
+      {
+        "id": "charDescription",
+        "module": "charDescription",
+        "reason": "included",
+        "cost": 21,
+        "sourceIndex": 4,
+        "definitionIndex": 13,
+        "position": 3,
+        "depth": null,
+        "placement": "relative",
+        "source": "charDescription",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          3
+        ]
+      },
+      {
+        "id": "charPersonality",
+        "module": "charPersonality",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 5,
+        "definitionIndex": 14,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "charPersonality",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "scenario",
+        "module": "scenario",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 6,
+        "definitionIndex": 15,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "scenario",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "worldInfoAfter",
+        "module": "worldInfoAfter",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 7,
+        "definitionIndex": 16,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "worldInfoAfter",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "dialogueExamples",
+        "module": "dialogueExamples",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 8,
+        "definitionIndex": 17,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "dialogueExamples",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "wide",
+        "module": "wide",
+        "reason": "included",
+        "cost": 12,
+        "sourceIndex": 9,
+        "definitionIndex": 3,
+        "position": 4,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          4
+        ]
+      },
+      {
+        "id": "compact",
+        "module": "compact",
+        "reason": "included",
+        "cost": 11,
+        "sourceIndex": 10,
+        "definitionIndex": 4,
+        "position": 5,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          5
+        ]
+      },
+      {
+        "id": "depth-b",
+        "module": "depth-b",
+        "reason": "included",
+        "cost": 10,
+        "sourceIndex": 11,
+        "definitionIndex": 6,
+        "position": 7,
+        "depth": 1,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": "user",
+        "effectiveRole": "user",
+        "injectionOrder": 20,
+        "boundary": 0,
+        "positions": [
+          7
+        ]
+      },
+      {
+        "id": "depth-a",
+        "module": "depth-a",
+        "reason": "included",
+        "cost": 11,
+        "sourceIndex": 12,
+        "definitionIndex": 7,
+        "position": 8,
+        "depth": 1,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": "system",
+        "effectiveRole": "system",
+        "injectionOrder": 20,
+        "boundary": 0,
+        "positions": [
+          8
+        ]
+      },
+      {
+        "id": "first",
+        "module": "first",
+        "reason": "included",
+        "cost": 9,
+        "sourceIndex": 13,
+        "definitionIndex": 8,
+        "position": 6,
+        "depth": 1,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": "assistant",
+        "effectiveRole": "assistant",
+        "injectionOrder": 10,
+        "boundary": 0,
+        "positions": [
+          6
+        ]
+      },
+      {
+        "id": "clamp",
+        "module": "clamp",
+        "reason": "clamped",
+        "cost": 13,
+        "sourceIndex": 14,
+        "definitionIndex": 9,
+        "position": 9,
+        "depth": 99,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "forbidOverrides": true,
+        "boundary": 0,
+        "positions": [
+          9
+        ]
+      },
+      {
+        "id": "zero",
+        "module": "zero",
+        "reason": "included",
+        "cost": 11,
+        "sourceIndex": 15,
+        "definitionIndex": 10,
+        "position": 11,
+        "depth": 0,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 30,
+        "boundary": 1,
+        "positions": [
+          11
+        ]
+      },
+      {
+        "id": "chatHistory",
+        "module": "chatHistory",
+        "reason": "included",
+        "cost": 15,
+        "sourceIndex": 16,
+        "definitionIndex": 2,
+        "position": 10,
+        "depth": null,
+        "placement": "relative",
+        "source": "chatHistory",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100,
+        "positions": [
+          10
+        ]
+      },
+      {
+        "id": "swipe-only",
+        "module": "swipe-only",
+        "reason": "mode",
+        "cost": 0,
+        "sourceIndex": 17,
+        "definitionIndex": 18,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "group-only",
+        "module": "group-only",
+        "reason": "mode",
+        "cost": 0,
+        "sourceIndex": 18,
+        "definitionIndex": 19,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "tail",
+        "module": "tail",
+        "reason": "included",
+        "cost": 9,
+        "sourceIndex": 19,
+        "definitionIndex": 0,
+        "position": 12,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          12
+        ]
+      }
+    ],
+    "diagnostics": [
+      {
+        "code": "compatibility-depth-ties",
+        "severity": "limited"
+      }
+    ]
+  },
+  "native": {
+    "policy": "preset-3.3",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Speak as the harbor keeper."
+      },
+      {
+        "role": "system",
+        "content": "A blue lantern marks the ferry crossing after dusk."
+      },
+      {
+        "role": "system",
+        "content": "Rowan: A traveler mapping the river towns."
+      },
+      {
+        "role": "system",
+        "content": "Mira: A ferrymaster who knows the hidden crossings."
+      },
+      {
+        "role": "system",
+        "content": "Write a short scene."
+      },
+      {
+        "role": "assistant",
+        "content": "Watch the tide."
+      },
+      {
+        "role": "user",
+        "content": "One marked buoy."
+      },
+      {
+        "role": "system",
+        "content": "Stay near the bank."
+      },
+      {
+        "role": "system",
+        "content": "The tide table is posted."
+      },
+      {
+        "role": "user",
+        "content": "What marks the lantern crossing?"
+      },
+      {
+        "role": "system",
+        "content": "Listen for the bell."
+      },
+      {
+        "role": "system",
+        "content": "The end marker."
+      }
+    ],
+    "budget": {
+      "input": 165,
+      "output": 128,
+      "margin": 128,
+      "contextLimit": 8192,
+      "counter": "utf8-estimate-v1"
+    },
+    "fingerprint": "8f9fd662726b750f5123d7c3dfef9c390b94a46e737f124a10a5cbdefee5868a",
+    "trace": [
+      {
+        "id": "separator",
+        "module": "separator",
+        "reason": "separator",
+        "cost": 0,
+        "sourceIndex": 0,
+        "definitionIndex": 1,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "separator",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "voice",
+        "module": "voice",
+        "reason": "included",
+        "cost": 13,
+        "sourceIndex": 1,
+        "definitionIndex": 5,
+        "position": 0,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": "system",
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          0
+        ]
+      },
+      {
+        "id": "worldInfoBefore",
+        "module": "worldInfoBefore",
+        "reason": "included",
+        "cost": 21,
+        "sourceIndex": 2,
+        "definitionIndex": 11,
+        "position": 1,
+        "depth": null,
+        "placement": "relative",
+        "source": "worldInfoBefore",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          1
+        ]
+      },
+      {
+        "id": "personaDescription",
+        "module": "personaDescription",
+        "reason": "included",
+        "cost": 18,
+        "sourceIndex": 3,
+        "definitionIndex": 12,
+        "position": 2,
+        "depth": null,
+        "placement": "relative",
+        "source": "personaDescription",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          2
+        ]
+      },
+      {
+        "id": "charDescription",
+        "module": "charDescription",
+        "reason": "included",
+        "cost": 21,
+        "sourceIndex": 4,
+        "definitionIndex": 13,
+        "position": 3,
+        "depth": null,
+        "placement": "relative",
+        "source": "charDescription",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          3
+        ]
+      },
+      {
+        "id": "charPersonality",
+        "module": "charPersonality",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 5,
+        "definitionIndex": 14,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "charPersonality",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "scenario",
+        "module": "scenario",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 6,
+        "definitionIndex": 15,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "scenario",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "worldInfoAfter",
+        "module": "worldInfoAfter",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 7,
+        "definitionIndex": 16,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "worldInfoAfter",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "dialogueExamples",
+        "module": "dialogueExamples",
+        "reason": "unavailable",
+        "cost": 0,
+        "sourceIndex": 8,
+        "definitionIndex": 17,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "dialogueExamples",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "wide",
+        "module": "wide",
+        "reason": "conflict",
+        "cost": 0,
+        "sourceIndex": 9,
+        "definitionIndex": 3,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100,
+        "rule": "shortest"
+      },
+      {
+        "id": "compact",
+        "module": "compact",
+        "reason": "included",
+        "cost": 11,
+        "sourceIndex": 10,
+        "definitionIndex": 4,
+        "position": 4,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          4
+        ]
+      },
+      {
+        "id": "depth-b",
+        "module": "depth-b",
+        "reason": "included",
+        "cost": 10,
+        "sourceIndex": 11,
+        "definitionIndex": 6,
+        "position": 6,
+        "depth": 1,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": "user",
+        "effectiveRole": "user",
+        "injectionOrder": 20,
+        "boundary": 0,
+        "positions": [
+          6
+        ]
+      },
+      {
+        "id": "depth-a",
+        "module": "depth-a",
+        "reason": "included",
+        "cost": 11,
+        "sourceIndex": 12,
+        "definitionIndex": 7,
+        "position": 7,
+        "depth": 1,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": "system",
+        "effectiveRole": "system",
+        "injectionOrder": 20,
+        "boundary": 0,
+        "positions": [
+          7
+        ]
+      },
+      {
+        "id": "first",
+        "module": "first",
+        "reason": "included",
+        "cost": 9,
+        "sourceIndex": 13,
+        "definitionIndex": 8,
+        "position": 5,
+        "depth": 1,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": "assistant",
+        "effectiveRole": "assistant",
+        "injectionOrder": 10,
+        "boundary": 0,
+        "positions": [
+          5
+        ]
+      },
+      {
+        "id": "clamp",
+        "module": "clamp",
+        "reason": "clamped",
+        "cost": 13,
+        "sourceIndex": 14,
+        "definitionIndex": 9,
+        "position": 8,
+        "depth": 99,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "forbidOverrides": true,
+        "boundary": 0,
+        "positions": [
+          8
+        ]
+      },
+      {
+        "id": "zero",
+        "module": "zero",
+        "reason": "included",
+        "cost": 11,
+        "sourceIndex": 15,
+        "definitionIndex": 10,
+        "position": 10,
+        "depth": 0,
+        "placement": "depth",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 30,
+        "boundary": 1,
+        "positions": [
+          10
+        ]
+      },
+      {
+        "id": "chatHistory",
+        "module": "chatHistory",
+        "reason": "included",
+        "cost": 15,
+        "sourceIndex": 16,
+        "definitionIndex": 2,
+        "position": 9,
+        "depth": null,
+        "placement": "relative",
+        "source": "chatHistory",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100,
+        "positions": [
+          9
+        ]
+      },
+      {
+        "id": "swipe-only",
+        "module": "swipe-only",
+        "reason": "mode",
+        "cost": 0,
+        "sourceIndex": 17,
+        "definitionIndex": 18,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "group-only",
+        "module": "group-only",
+        "reason": "mode",
+        "cost": 0,
+        "sourceIndex": 18,
+        "definitionIndex": 19,
+        "position": null,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": null,
+        "injectionOrder": 100
+      },
+      {
+        "id": "tail",
+        "module": "tail",
+        "reason": "included",
+        "cost": 9,
+        "sourceIndex": 19,
+        "definitionIndex": 0,
+        "position": 11,
+        "depth": null,
+        "placement": "relative",
+        "source": "preset-template",
+        "sourceRole": null,
+        "effectiveRole": "system",
+        "injectionOrder": 100,
+        "positions": [
+          11
+        ]
+      }
+    ]
+  },
+  "equivalence": {
+    "previewMessagesHash": "d5170ad77c16e79e3f8bb9cf8946edd191c80151314c609f2fbcd969c0a7a695",
+    "dispatchMessagesHash": "d5170ad77c16e79e3f8bb9cf8946edd191c80151314c609f2fbcd969c0a7a695",
+    "previewFingerprint": "8f9fd662726b750f5123d7c3dfef9c390b94a46e737f124a10a5cbdefee5868a",
+    "dispatchFingerprint": "8f9fd662726b750f5123d7c3dfef9c390b94a46e737f124a10a5cbdefee5868a",
+    "mockDispatches": 1
+  },
+  "reference": {
+    "sourceSha256": "4328945323c2bb3f31a1990d41b58578ed99a30e64fbb5e789a5397e8b5537d3",
+    "definitions": 160,
+    "scopes": [
+      {
+        "scope": "100000",
+        "byMode": [
+          {
+            "mode": "normal",
+            "trigger": "normal",
+            "active": 66,
+            "contracts": [
+              "obs-O01",
+              "obs-O02",
+              "obs-O04"
+            ]
+          },
+          {
+            "mode": "continue",
+            "trigger": "continue",
+            "active": 66,
+            "contracts": [
+              "obs-O02",
+              "obs-O04",
+              "obs-S01"
+            ]
+          },
+          {
+            "mode": "regenerate",
+            "trigger": "regenerate",
+            "active": 66,
+            "contracts": [
+              "obs-O01",
+              "obs-O02",
+              "obs-O04"
+            ]
+          },
+          {
+            "mode": "alternative",
+            "trigger": "swipe",
+            "active": 66,
+            "contracts": [
+              "obs-O01",
+              "obs-O02",
+              "obs-O04"
+            ]
+          },
+          {
+            "mode": "impersonate",
+            "trigger": "impersonate",
+            "active": 11,
+            "contracts": []
+          }
+        ],
+        "plans": [
+          {
+            "strategy": "native",
+            "status": "blocked",
+            "dispatchEligible": false,
+            "fingerprint": "142d619417a9b2706166d64b7c9cd2643e7fb190d996fab47fd77c805e7a723d",
+            "diagnostics": [
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-profile-reset"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-C02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "f2553595-4146-5082-b803-51583b4a8bbf"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-P06"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-S00"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T01"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T03"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T13"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-O01"
+              },
+              {
+                "code": "context-overflow",
+                "severity": "blocked"
+              }
+            ],
+            "placements": [
+              {
+                "id": "worldInfoBefore",
+                "module": "worldInfoBefore",
+                "reason": "included",
+                "cost": 21,
+                "sourceIndex": 2,
+                "definitionIndex": 2,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "worldInfoBefore",
+                "sourceRole": null,
+                "effectiveRole": "system",
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O02",
+                "module": "obs-O02",
+                "reason": "included",
+                "cost": 230,
+                "sourceIndex": 92,
+                "definitionIndex": 91,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-O04",
+                "module": "obs-O04",
+                "reason": "included",
+                "cost": 1893,
+                "sourceIndex": 93,
+                "definitionIndex": 92,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R01",
+                "module": "obs-R01",
+                "reason": "disabled",
+                "cost": 0,
+                "sourceIndex": 95,
+                "definitionIndex": 94,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 980,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R02",
+                "module": "obs-R02",
+                "reason": "included",
+                "cost": 127,
+                "sourceIndex": 96,
+                "definitionIndex": 95,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 980,
+                "forbidOverrides": false,
+                "boundary": 1
+              },
+              {
+                "id": "obs-X01",
+                "module": "obs-X01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 149,
+                "definitionIndex": 148,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-X02",
+                "module": "obs-X02",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 150,
+                "definitionIndex": 149,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "chatHistory",
+                "module": "chatHistory",
+                "reason": "included",
+                "cost": 15,
+                "sourceIndex": 153,
+                "definitionIndex": 152,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "chatHistory",
+                "sourceRole": null,
+                "effectiveRole": null,
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O01",
+                "module": "obs-O01",
+                "reason": "unsupported-macro",
+                "cost": 0,
+                "sourceIndex": 158,
+                "definitionIndex": 157,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-S01",
+                "module": "obs-S01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 159,
+                "definitionIndex": 158,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              }
+            ]
+          },
+          {
+            "strategy": "compatibility",
+            "status": "blocked",
+            "dispatchEligible": false,
+            "fingerprint": "6a57043f98dada90be046ce8e4a129d1cec9fbeeafd580bbbd956e111958e905",
+            "diagnostics": [
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-profile-reset"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-C02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "f2553595-4146-5082-b803-51583b4a8bbf"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-P06"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-S00"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T01"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T03"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T13"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-O01"
+              },
+              {
+                "code": "context-overflow",
+                "severity": "blocked"
+              }
+            ],
+            "placements": [
+              {
+                "id": "worldInfoBefore",
+                "module": "worldInfoBefore",
+                "reason": "included",
+                "cost": 21,
+                "sourceIndex": 2,
+                "definitionIndex": 2,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "worldInfoBefore",
+                "sourceRole": null,
+                "effectiveRole": "system",
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O02",
+                "module": "obs-O02",
+                "reason": "included",
+                "cost": 230,
+                "sourceIndex": 92,
+                "definitionIndex": 91,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-O04",
+                "module": "obs-O04",
+                "reason": "included",
+                "cost": 1893,
+                "sourceIndex": 93,
+                "definitionIndex": 92,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R01",
+                "module": "obs-R01",
+                "reason": "disabled",
+                "cost": 0,
+                "sourceIndex": 95,
+                "definitionIndex": 94,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 980,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R02",
+                "module": "obs-R02",
+                "reason": "included",
+                "cost": 127,
+                "sourceIndex": 96,
+                "definitionIndex": 95,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 980,
+                "forbidOverrides": false,
+                "boundary": 1
+              },
+              {
+                "id": "obs-X01",
+                "module": "obs-X01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 149,
+                "definitionIndex": 148,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-X02",
+                "module": "obs-X02",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 150,
+                "definitionIndex": 149,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "chatHistory",
+                "module": "chatHistory",
+                "reason": "included",
+                "cost": 15,
+                "sourceIndex": 153,
+                "definitionIndex": 152,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "chatHistory",
+                "sourceRole": null,
+                "effectiveRole": null,
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O01",
+                "module": "obs-O01",
+                "reason": "unsupported-macro",
+                "cost": 0,
+                "sourceIndex": 158,
+                "definitionIndex": 157,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-S01",
+                "module": "obs-S01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 159,
+                "definitionIndex": 158,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "scope": "100001",
+        "byMode": [
+          {
+            "mode": "normal",
+            "trigger": "normal",
+            "active": 66,
+            "contracts": [
+              "obs-O01",
+              "obs-O02",
+              "obs-O04"
+            ]
+          },
+          {
+            "mode": "continue",
+            "trigger": "continue",
+            "active": 66,
+            "contracts": [
+              "obs-O02",
+              "obs-O04",
+              "obs-S01"
+            ]
+          },
+          {
+            "mode": "regenerate",
+            "trigger": "regenerate",
+            "active": 66,
+            "contracts": [
+              "obs-O01",
+              "obs-O02",
+              "obs-O04"
+            ]
+          },
+          {
+            "mode": "alternative",
+            "trigger": "swipe",
+            "active": 66,
+            "contracts": [
+              "obs-O01",
+              "obs-O02",
+              "obs-O04"
+            ]
+          },
+          {
+            "mode": "impersonate",
+            "trigger": "impersonate",
+            "active": 11,
+            "contracts": []
+          }
+        ],
+        "plans": [
+          {
+            "strategy": "native",
+            "status": "blocked",
+            "dispatchEligible": false,
+            "fingerprint": "a5032dbd6aa1d2512af7c2c0ed7d06ae55cb09eb025e74bb1c8c573272096b99",
+            "diagnostics": [
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-profile-reset"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-C02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "f2553595-4146-5082-b803-51583b4a8bbf"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-P06"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-S00"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T01"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T03"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T13"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-O01"
+              },
+              {
+                "code": "context-overflow",
+                "severity": "blocked"
+              }
+            ],
+            "placements": [
+              {
+                "id": "worldInfoBefore",
+                "module": "worldInfoBefore",
+                "reason": "included",
+                "cost": 21,
+                "sourceIndex": 2,
+                "definitionIndex": 2,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "worldInfoBefore",
+                "sourceRole": null,
+                "effectiveRole": "system",
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O02",
+                "module": "obs-O02",
+                "reason": "included",
+                "cost": 230,
+                "sourceIndex": 92,
+                "definitionIndex": 91,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-O04",
+                "module": "obs-O04",
+                "reason": "included",
+                "cost": 1893,
+                "sourceIndex": 93,
+                "definitionIndex": 92,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R01",
+                "module": "obs-R01",
+                "reason": "disabled",
+                "cost": 0,
+                "sourceIndex": 95,
+                "definitionIndex": 94,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 980,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R02",
+                "module": "obs-R02",
+                "reason": "included",
+                "cost": 127,
+                "sourceIndex": 96,
+                "definitionIndex": 95,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 980,
+                "forbidOverrides": false,
+                "boundary": 1
+              },
+              {
+                "id": "obs-X01",
+                "module": "obs-X01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 149,
+                "definitionIndex": 148,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-X02",
+                "module": "obs-X02",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 150,
+                "definitionIndex": 149,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "chatHistory",
+                "module": "chatHistory",
+                "reason": "included",
+                "cost": 15,
+                "sourceIndex": 153,
+                "definitionIndex": 152,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "chatHistory",
+                "sourceRole": null,
+                "effectiveRole": null,
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O01",
+                "module": "obs-O01",
+                "reason": "unsupported-macro",
+                "cost": 0,
+                "sourceIndex": 158,
+                "definitionIndex": 157,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-S01",
+                "module": "obs-S01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 159,
+                "definitionIndex": 158,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              }
+            ]
+          },
+          {
+            "strategy": "compatibility",
+            "status": "blocked",
+            "dispatchEligible": false,
+            "fingerprint": "f9227e0b45ec32be0240e7661b851a049176b027aca86a3dd57f0a73f4c68eca",
+            "diagnostics": [
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-profile-reset"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-C02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "f2553595-4146-5082-b803-51583b4a8bbf"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-P06"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-S00"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T01"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T02"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T03"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-T13"
+              },
+              {
+                "code": "unsupported-macro",
+                "severity": "blocked",
+                "module": "obs-O01"
+              },
+              {
+                "code": "context-overflow",
+                "severity": "blocked"
+              }
+            ],
+            "placements": [
+              {
+                "id": "worldInfoBefore",
+                "module": "worldInfoBefore",
+                "reason": "included",
+                "cost": 21,
+                "sourceIndex": 2,
+                "definitionIndex": 2,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "worldInfoBefore",
+                "sourceRole": null,
+                "effectiveRole": "system",
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O02",
+                "module": "obs-O02",
+                "reason": "included",
+                "cost": 230,
+                "sourceIndex": 92,
+                "definitionIndex": 91,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-O04",
+                "module": "obs-O04",
+                "reason": "included",
+                "cost": 1893,
+                "sourceIndex": 93,
+                "definitionIndex": 92,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R01",
+                "module": "obs-R01",
+                "reason": "disabled",
+                "cost": 0,
+                "sourceIndex": 95,
+                "definitionIndex": 94,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 980,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-R02",
+                "module": "obs-R02",
+                "reason": "included",
+                "cost": 127,
+                "sourceIndex": 96,
+                "definitionIndex": 95,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 980,
+                "forbidOverrides": false,
+                "boundary": 1
+              },
+              {
+                "id": "obs-X01",
+                "module": "obs-X01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 149,
+                "definitionIndex": 148,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-X02",
+                "module": "obs-X02",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 150,
+                "definitionIndex": 149,
+                "position": null,
+                "depth": 0,
+                "placement": "depth",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 999,
+                "forbidOverrides": false
+              },
+              {
+                "id": "chatHistory",
+                "module": "chatHistory",
+                "reason": "included",
+                "cost": 15,
+                "sourceIndex": 153,
+                "definitionIndex": 152,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "chatHistory",
+                "sourceRole": null,
+                "effectiveRole": null,
+                "injectionOrder": 100
+              },
+              {
+                "id": "obs-O01",
+                "module": "obs-O01",
+                "reason": "unsupported-macro",
+                "cost": 0,
+                "sourceIndex": 158,
+                "definitionIndex": 157,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": "system",
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              },
+              {
+                "id": "obs-S01",
+                "module": "obs-S01",
+                "reason": "mode",
+                "cost": 0,
+                "sourceIndex": 159,
+                "definitionIndex": 158,
+                "position": null,
+                "depth": null,
+                "placement": "relative",
+                "source": "preset-template",
+                "sourceRole": "system",
+                "effectiveRole": null,
+                "injectionOrder": 100,
+                "forbidOverrides": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "dispatches": 0
+  }
+}

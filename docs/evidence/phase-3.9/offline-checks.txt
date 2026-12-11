@@ -1,0 +1,69 @@
+Windows Node 24.24.0. Original reference supplied; browser restricted to loopback.
+TypeScript command: node node_modules/typescript/bin/tsc --noEmit
+Runner typecheck command: node node_modules/typescript/bin/tsc --ignoreConfig --target ES2023 --lib ESNext,DOM --module ESNext --moduleResolution Bundler --strict --noUncheckedIndexedAccess --exactOptionalPropertyTypes --allowImportingTsExtensions --noEmit --skipLibCheck --jsx react-jsx --types node,react,react-dom scripts/beavernet-live-matrix.mts scripts/beavernet-discovery.mts scripts/beavernet-matrix-results.mts scripts/beavernet-upstream-parity.mts
+Boundaries command: node scripts/boundaries.mjs
+Package boundaries checked
+Build command: node node_modules/vite/bin/vite.js build apps/web
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 145 modules transformed.
+rendering chunks...
+computing gzip size...
+apps/web/dist/index.html                             0.43 kB │ gzip:   0.28 kB
+apps/web/dist/assets/scene-BoOEE3SI.svg              4.50 kB │ gzip:   1.79 kB
+apps/web/dist/assets/ModelProfiles--X1C1p-Z.css      0.82 kB │ gzip:   0.44 kB
+apps/web/dist/assets/InspectorPro-CZ4_5G5v.css       6.93 kB │ gzip:   2.20 kB
+apps/web/dist/assets/OmpResponse-C7SrLR59.css        6.93 kB │ gzip:   2.06 kB
+apps/web/dist/assets/index-EISpsXbw.css             48.57 kB │ gzip:  11.83 kB
+apps/web/dist/assets/inspector-export-BcKwWxUc.js    6.09 kB │ gzip:   2.29 kB
+apps/web/dist/assets/OmpResponse-Bi3bk765.js         9.26 kB │ gzip:   3.27 kB
+apps/web/dist/assets/ModelProfiles-DBINM27p.js      15.39 kB │ gzip:   5.16 kB
+apps/web/dist/assets/Connections-B5_jH8d3.js        27.33 kB │ gzip:   8.82 kB
+apps/web/dist/assets/EngineWorkspace-CeCy1qXf.js    44.96 kB │ gzip:  12.70 kB
+apps/web/dist/assets/InspectorPro-DZ8GHTBG.js       62.80 kB │ gzip:  18.77 kB
+apps/web/dist/assets/index-B-1LtRlu.js             481.38 kB │ gzip: 144.22 kB
+
+✓ built in 309ms
+Vitest command: node node_modules/vitest/vitest.mjs run --no-color
+
+ RUN  v5.1.2 E:/Obsidian-Tavern
+
+
+ Test Files  35 passed (35)
+      Tests  259 passed (259)
+   Start at  14:50:08
+   Duration  16.95s (tests 87%, import 10%, setup 2%, transform 1%)
+
+    Isolate  35 workers spawned · ~146ms startup each (spawn + environment, per file)
+             at least ~1.55s faster with isolate: false — reuses workers across files instead of one per file
+
+Playwright command: node node_modules/@playwright/test/cli.js test --reporter=list
+
+Running 22 tests using 1 worker
+
+(node:30984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 test\browser\appearance.spec.ts:17:1 › previews appearance, restores legacy layout and exercises all workspace routes on mobile (5.5s)
+  ok  2 test\browser\card-transfer.spec.ts:13:1 › previews and confirms PNG imports, handles duplicates and reviews a lossy export on loopback (1.6s)
+  ok  3 test\browser\characters.spec.ts:14:1 › character library, editor, historical revisions and pinned chronicles in two layouts (3.4s)
+  ok  4 test\browser\chronicles.spec.ts:16:1 › Chronicles creates and resumes independent sessions and shows historical configurations (3.8s)
+  ok  5 test\browser\client.spec.ts:26:1 › T07 T08 paired local desktop, streaming, persistence, edit, branch and cancel (4.7s)
+  ok  6 test\browser\client.spec.ts:77:1 › T08 narrow layout, PT-BR, Unicode, keyboard and inert HTML (2.5s)
+  ok  7 test\browser\client.spec.ts:102:1 › Connections persist, renew, select and keep discovery and live actions gated (2.5s)
+  ok  8 test\browser\client.spec.ts:153:1 › BeaverNet synthetic review matches the proposed hash and cannot send without credentials (1.6s)
+  ok  9 test\browser\client.spec.ts:192:1 › workspace routes, resize, focus and mobile drawers preserve an accepted chronicle (3.0s)
+  ok 10 test\browser\compilation.spec.ts:17:1 › shows complete and blocked compilations, dispatches the exact reviewed fixture and blocks stale or unresolved sends (1.8s)
+  ok 11 test\browser\consolidation.spec.ts:17:1 › imports the reviewed reference and exercises its five operations through the offline workspace (9.3s)
+  ok 12 test\browser\credentials.spec.ts:19:1 › manages a Windows key in the paired UI, keeps it across restart and probes only the loopback fixture (8.2s)
+  ok 13 test\browser\engine.spec.ts:15:1 › reviews a preset, edits scoped modules, previews activation and pins saved revisions in both layouts (3.3s)
+  ok 14 test\browser\generation-reliability.spec.ts:20:1 › shows intact and missing Nexus and exports evidence for the exact failed attempt (13.1s)
+  ok 15 test\browser\inspector.spec.ts:18:1 › inspects exact artifacts, compares locally, and exports bounded evidence in both layouts (7.9s)
+  ok 16 test\browser\interactive.spec.ts:14:1 › paired web review, explicit send, reload and mobile pre-header stop on loopback (9.3s)
+  ok 17 test\browser\live-access.spec.ts:18:1 › connects with unlimited local limits, restores on restart and explicitly dispatches each chat operation (12.3s)
+  ok 18 test\browser\model-budget.spec.ts:16:1 › configures pinned model revisions and inspects strict, history and unsupported budgets on desktop and mobile (7.8s)
+  ok 19 test\browser\omp.spec.ts:19:1 › renders all OMP schemas and recovers, inspects and swipes from the real offline workspace (7.5s)
+  ok 20 test\browser\personas.spec.ts:12:1 › personas manage defaults and revisions without changing an existing chronicle (3.4s)
+  ok 21 test\browser\phase13.spec.ts:42:1 › owner chat, local swipes, interrupted recovery, revocation and bilingual evidence (6.4s)
+  ok 22 test\browser\protocols.spec.ts:16:1 › inspects expanded modes, malformed nested syntax and expanded budget limits on desktop and mobile (1.7s)
+
+  22 passed (2.1m)

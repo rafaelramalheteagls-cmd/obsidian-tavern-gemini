@@ -1,0 +1,336 @@
+{
+  "destination": "https://net.beaverai.org/v1",
+  "path": "/models",
+  "authorized": true,
+  "attempts": 1,
+  "httpStatus": 200,
+  "elapsedMs": 1970,
+  "inventory": {
+    "rowsReceived": 32,
+    "rowsOmitted": 7,
+    "models": [
+      {
+        "id": "Cgg507/qwen4-35b-a3b",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 200000,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 1000,
+          "per_hour": 100000,
+          "per_day": 1000000
+        }
+      },
+      {
+        "id": "Cgg507/cydonia-24b",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 32000,
+        "maxOutput": 8000,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 19999,
+          "per_hour": 9999,
+          "per_day": 99999
+        }
+      },
+      {
+        "id": "Cgg507/ornith-1.5-35b-a3b-reap20-v3",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Cgg507/inkling-2-mini-uncensored",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 10000,
+          "per_hour": 100000,
+          "per_day": 1000000
+        }
+      },
+      {
+        "id": "MaoTiger/orion-26b-a4b-v1.1",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 32768,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 9999999,
+          "per_hour": 99999999,
+          "per_day": 99999999
+        }
+      },
+      {
+        "id": "FrenzyBiscuit/Gemma-4-31B-IT-EXL25-8U-HAD-AWQ-HB16",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 128000,
+        "maxOutput": 8096,
+        "rateLimits": {
+          "per_minute": 30,
+          "per_hour": 1000,
+          "per_day": 24000
+        }
+      },
+      {
+        "id": "blue/DeepSeek-V4.1-Flash",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 1048576,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 75,
+          "per_hour": 3600,
+          "per_day": 7200
+        }
+      },
+      {
+        "id": "Sheer/Qwen4-35B-A3B-Unbound-Q8",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 304128,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Sheer/Qwen4-35B-A3B-TurboBrilliance2-Q8",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 304128,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Sheer/Spectre-37B-v1-Q8",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 196608,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Sheer/Qwen4-35B-A3B-AblitUnslopV3-Tenet-Q8",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 304128,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "iamroot/vllm8000-reasoning/GLM-Steam-320B-A18B-v2",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 400000,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 4,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "kay/wicked-stuff-26b-a4b-v3.0",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 262144,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "kay/orion-26b-a4b-v1.1",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 262144,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "kay/scarletkc-35b-a3b-v3.0-flash",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 262144,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "zeroxjason/TheDrummer/Orion-26B-A4B-v1.1",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 65536,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Meus Artis/koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
+        "compatibleId": false,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 25600,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {}
+      },
+      {
+        "id": "Meus Artis/Gemma 4 E4B it Ultra Uncensored Heretic",
+        "compatibleId": false,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 32768,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {}
+      },
+      {
+        "id": "pixel.dust/Qwen3.5-0.8B-Weight-Space-Programming",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 65536,
+        "maxOutput": 65536,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 30,
+          "per_hour": 1800,
+          "per_day": 43200
+        }
+      },
+      {
+        "id": "iamroot/vllm8002-vision/Qwen4-35B-A3B-Unbound",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 1048576,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Shizukani/koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 16384,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Davizig10jojo/mradermacher/S5-nano-uncensored-GGUF:IQ4_XS",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 8192,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Sheer/Artemis-31B-1.2-Q8",
+        "compatibleId": true,
+        "unstable": false,
+        "allowAnonymous": false,
+        "context": 118784,
+        "maxOutput": null,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_day": 1000
+        }
+      },
+      {
+        "id": "Maya Eary/koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+        "compatibleId": false,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 65536,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 10000
+        }
+      },
+      {
+        "id": "Maya Eary/koboldcpp/Qwen4-35B-A3B",
+        "compatibleId": false,
+        "unstable": false,
+        "allowAnonymous": true,
+        "context": 160000,
+        "maxOutput": null,
+        "anonymousMaxOutput": 512,
+        "rateLimits": {
+          "per_minute": 10,
+          "per_hour": 100,
+          "per_day": 10000
+        }
+      }
+    ]
+  }
+}

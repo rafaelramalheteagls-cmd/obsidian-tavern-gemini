@@ -1,0 +1,3071 @@
+{
+  "study": "Phase 3 Final Recovery Validation",
+  "route": "https://net.beaverai.org/v1",
+  "sourceFixture": 22,
+  "publicCatalogCheckedUtc": "2026-12-11T17:05:49.649Z",
+  "dispatchedUtc": "2026-12-11T17:07:20.6660000+00:00",
+  "completedUtc": "2026-12-11T17:07:22.8590000+00:00",
+  "recoveryRequests": 1,
+  "successful": 0,
+  "unsuccessful": 1,
+  "retries": 0,
+  "authenticatedDiscoveries": 0,
+  "attempt": {
+    "serial": 26,
+    "wave": "complete",
+    "operation": "complete-trackers",
+    "model": "iamroot/Qwen4-35B-A3B-Unbound-FP8",
+    "branch": "op-d885ec4f-64ab-4c5f-aef0-af880184e889",
+    "attempt": "op-c4682019-31e2-47e5-b13e-d6ae53de18ae",
+    "terminal": "permission",
+    "transport": {
+      "gateway": true,
+      "elapsedMs": 2118,
+      "status": "permission",
+      "attempts": 1,
+      "httpStatus": 403,
+      "termination": null,
+      "timeoutStage": null,
+      "streaming": true,
+      "requestFingerprint": "cdf84ccaa1442cc23761650cdcf29949d0b09b613f4f5a37f9884eeb1addbbdf",
+      "settings": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "model": "iamroot/Qwen4-35B-A3B-Unbound-FP8",
+        "stream": true,
+        "max_tokens": 4096
+      },
+      "compilationFingerprint": "110152ee9d82f45728e8d4f8b50d330b3afba662a8863ff1f34c1bf794e1f859",
+      "canonicalFingerprint": "78682ef84c34419d3d1c1cc2b386a66ef914e71de362606828b326867b460544",
+      "finishReason": null,
+      "visible": false,
+      "partial": false,
+      "completed": false,
+      "reasoning": false
+    },
+    "durationMs": 2355,
+    "sourceSerial": 22,
+    "sourceSha": "c08f8bb54df035fb8b02794e320b74a1995bca08e3e60b864b703ce17637c92f",
+    "sourceRevision": "a-op-310d2b08-a7f6-455f-b2b8-8c25cebba453",
+    "success": false,
+    "proof": {
+      "originalIntact": true,
+      "originalSelectable": true,
+      "exactRequest": true,
+      "wireMatchesExtracted": false,
+      "existingBytesPreserved": true,
+      "validated": false,
+      "published": false,
+      "lineage": false,
+      "worldUnchanged": true
+    },
+    "replySha": "c08f8bb54df035fb8b02794e320b74a1995bca08e3e60b864b703ce17637c92f",
+    "visibleResponse": "",
+    "Inspector": {
+      "schemaVersion": 1,
+      "status": "failed",
+      "evidence": "historical",
+      "fingerprint": "110152ee9d82f45728e8d4f8b50d330b3afba662a8863ff1f34c1bf794e1f859",
+      "requestFingerprint": "cdf84ccaa1442cc23761650cdcf29949d0b09b613f4f5a37f9884eeb1addbbdf",
+      "messageFingerprint": "78682ef84c34419d3d1c1cc2b386a66ef914e71de362606828b326867b460544",
+      "operation": "continue",
+      "responseAvailability": "no-visible-response",
+      "ids": {
+        "session": "op-d885ec4f-64ab-4c5f-aef0-af880184e889",
+        "branch": "op-d885ec4f-64ab-4c5f-aef0-af880184e889",
+        "configuration": "331eba41-fd9a-46c9-b914-dff49209a8db",
+        "character": "d4f719b1-4f9c-464a-ab33-12e9bcd418d2",
+        "persona": "91ff8275-db9b-4703-a6c1-e142f8255088",
+        "provider": "dc06061a-cebc-4799-b5e1-ff70182294f9",
+        "attempt": "op-c4682019-31e2-47e5-b13e-d6ae53de18ae"
+      },
+      "preset": {
+        "id": "cfc273a4-c2ed-4941-9371-51b45ff46b9b",
+        "revision": "b0b24af9-2354-4ef5-b24b-81a39dff39b5",
+        "order": "100000",
+        "strategy": "native"
+      },
+      "model": {
+        "id": "09c4002b-d0f9-4803-af0e-3e50e77d25c1",
+        "revision": "9fe749ad-c4b3-4560-9c0c-89eb222e5184",
+        "evidence": "configured",
+        "contextCapacity": 32000,
+        "reasoningAccounting": "unknown",
+        "counter": "utf8-estimate-v1",
+        "warnings": [
+          "configured-capabilities"
+        ],
+        "projection": {
+          "roles": [
+            "system",
+            "assistant",
+            "user"
+          ],
+          "normalization": "exact",
+          "consecutive": "allow",
+          "system": "allow",
+          "continuation": "allow"
+        }
+      },
+      "budget": {
+        "policy": "strict",
+        "input": 14406,
+        "output": 4096,
+        "contextLimit": 32000,
+        "inputLimit": 27776,
+        "remaining": 13370,
+        "margin": 128,
+        "reasoning": 0,
+        "compiled": 14406,
+        "projected": 14406,
+        "counter": "utf8-estimate-v1",
+        "overflow": false,
+        "costs": {
+          "protocol": 6490,
+          "modules": 6574,
+          "character": 53,
+          "persona": 16,
+          "lorebook": 0,
+          "state": 0,
+          "history": 1034,
+          "overhead": 239
+        },
+        "removed": [],
+        "removedCount": 0,
+        "excludedCount": 104
+      },
+      "activation": [
+        {
+          "id": "5fe55c47-1a13-5a82-af8b-a5c2883d22c7",
+          "category": "context",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "main",
+          "category": "context",
+          "reason": "included",
+          "cost": 63,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "worldInfoBefore",
+          "category": "context",
+          "reason": "unavailable",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "personaDescription",
+          "category": "context",
+          "reason": "included",
+          "cost": 20,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "charDescription",
+          "category": "context",
+          "reason": "included",
+          "cost": 23,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "charPersonality",
+          "category": "context",
+          "reason": "included",
+          "cost": 12,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "scenario",
+          "category": "context",
+          "reason": "included",
+          "cost": 30,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "worldInfoAfter",
+          "category": "context",
+          "reason": "unavailable",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "5c4a332c-1c4a-5ffa-b3f9-a930c0835b38",
+          "category": "foundation",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-profile-reset",
+          "category": "protocol",
+          "reason": "macro-only",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C01",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 273,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C02",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 313,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C03",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 252,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C04",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 148,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C05",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 220,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C06",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 322,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-C07",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 398,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "f2553595-4146-5082-b803-51583b4a8bbf",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 86,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "9679025c-0037-5b6a-9878-b167fcbb3a82",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 290,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "5deb5fed-95a8-56ed-8d2c-3b30ad360c57",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 469,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "b49a2273-efd9-5d33-87f7-3e9397981ce8",
+          "category": "foundation",
+          "reason": "included",
+          "cost": 86,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "d40be877-2af2-5f0e-8772-4075e99c3599",
+          "category": "style",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "46f7308e-3f90-51b9-92be-1cb8917c0333",
+          "category": "style",
+          "reason": "included",
+          "cost": 295,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "5ed6c8bc-defd-52fb-abb1-6b5a80005a89",
+          "category": "style",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "513cbe13-7edc-5a1e-ae34-e4b62c130f46",
+          "category": "style",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "322758d0-e6fc-5029-8211-713f80c9f9eb",
+          "category": "style",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "36f032a1-44f4-504d-921a-036e00366818",
+          "category": "style",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "46735cfb-aa08-597d-9a9b-a4c421803fab",
+          "category": "style",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "07fd6762-c186-5477-8ae9-018c90b327fe",
+          "category": "style",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "622da2b5-3e36-5c6b-b75c-158b8f456793",
+          "category": "length",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "9b137ab9-2a64-5288-8448-78d0cfe9777b",
+          "category": "length",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "802632fd-e285-5a1a-b68d-1e49efe0be39",
+          "category": "length",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "f21e1e05-0a38-5d70-81e5-410517bdaae4",
+          "category": "length",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "ec2a6881-4970-5ba8-aa0d-ac3f5000858b",
+          "category": "length",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "5fd876f7-775d-54f1-9db8-3bde7d960bc6",
+          "category": "character",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "7effff6f-aaa3-5e7e-ad27-b5f3b84f6cfa",
+          "category": "character",
+          "reason": "included",
+          "cost": 564,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "5c230296-864c-57d6-8d32-5423d0a766be",
+          "category": "character",
+          "reason": "included",
+          "cost": 131,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "c7a3ffa9-84df-5b8a-b920-54c93bd3b677",
+          "category": "character",
+          "reason": "included",
+          "cost": 502,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "cb9f8693-f085-55d2-a40b-0134e0be394d",
+          "category": "character",
+          "reason": "included",
+          "cost": 288,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "ec4d4144-a5b6-54a2-bdab-2ad2c5b3695f",
+          "category": "character",
+          "reason": "included",
+          "cost": 354,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "108dad7a-e30f-52d4-b989-49fb0836952c",
+          "category": "character",
+          "reason": "included",
+          "cost": 271,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "f6a10ae0-15bc-5507-bca4-77d8849f7b94",
+          "category": "character",
+          "reason": "included",
+          "cost": 281,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "3970ed1e-5d4b-5bfa-9b35-0b5a9a59eb19",
+          "category": "character",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "fbf5e9d0-a8e7-5e0e-aa20-d75df282828b",
+          "category": "character",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "cff7a4c4-7db5-5954-8d27-ba168b4af34a",
+          "category": "world",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "f48a73f7-d79b-5b88-8d20-1a679417bc8f",
+          "category": "world",
+          "reason": "included",
+          "cost": 128,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "5c1bd594-bb56-5765-84bf-25e9ef5eee81",
+          "category": "world",
+          "reason": "included",
+          "cost": 79,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "b8f5d4c2-6055-5be7-af7f-9236c2cfbcd7",
+          "category": "world",
+          "reason": "included",
+          "cost": 153,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "2eebdb62-6f0b-55df-a1c2-5d48abf527a8",
+          "category": "world",
+          "reason": "included",
+          "cost": 117,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "64e22c14-f613-50dc-9626-11275069fbac",
+          "category": "world",
+          "reason": "included",
+          "cost": 67,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "e5f39343-5862-5995-a082-2efe65aac6aa",
+          "category": "world",
+          "reason": "included",
+          "cost": 71,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "a6642d28-1dc6-5811-8671-0e6eb5c53429",
+          "category": "world",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "db069001-a2d6-548e-b1c4-5ec52366feb3",
+          "category": "world",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "9f9abc8c-bc9e-57a8-a73d-82913ff574c9",
+          "category": "world",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "6c648175-6fae-5149-9b30-5b1cbb871eb6",
+          "category": "genre",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "631cc87c-2f84-59f8-ab49-c519dec535d0",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "d851808a-7133-58f0-a754-c2d7ec305ac1",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "6dc90b82-2b96-5685-b969-3a3335ef3ee7",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "e6c6df57-4088-59d7-b37d-c2a36404e447",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "fb8a7f46-293b-54f0-bcfc-5601c9af69b3",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "46043ed5-7629-5a25-9d4a-6948f3f9b388",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "c6b00472-3732-57d3-bec6-916024d5e0ab",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "58976995-7efc-5c19-8f5c-f1c2d6fd787d",
+          "category": "genre",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-sep-mature",
+          "category": "mature",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "0f973e46-35a3-56d4-b1de-5709879117da",
+          "category": "mature",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-M02",
+          "category": "mature",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-M03",
+          "category": "mature",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-M04",
+          "category": "mature",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-M05",
+          "category": "mature",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "9e532d7c-7f8d-5fe4-9e54-53b024fd864a",
+          "category": "gameplay",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-G01",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-G02",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-G03",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-G04",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-G05",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-G06",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "25de4404-8fba-5fc9-9036-66d9c3418b7b",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "0bd9ddb1-76aa-5a6f-8f53-3be2aad1abf5",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "33f51e88-004c-582e-a4d6-25ed4a15e065",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "41ed55fc-b711-5f98-81c2-1965ab2c9d49",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "dc2c1d03-1364-59b1-b505-8a0bfd207040",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "a96d4eaf-0dd1-5aca-b647-b7019e819142",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "578c374c-30a1-58d4-a6e7-a58f30d57272",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "7a616808-a202-5bf7-81af-e6d39720b1f9",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "d52e2ffc-240d-5037-899b-1960f1f53cd8",
+          "category": "gameplay",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "e6cf8c51-7a49-5554-aefb-13d1a93c0fa6",
+          "category": "special-mode",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "a8b611d4-a89c-58b7-8774-e78d97a7b317",
+          "category": "special-mode",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "e7622f5c-effe-505e-af62-4016d3443be9",
+          "category": "special-mode",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "93d0bcf5-c033-51d9-8edb-6505b37be81a",
+          "category": "special-mode",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "e9ad262c-8665-5f7c-abaa-fe326e82391a",
+          "category": "special-mode",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "b9942cf7-ebc9-58dd-a52b-f8ecd8151afa",
+          "category": "special-mode",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "bff9cb6f-e0de-5458-b31b-13fe6557c051",
+          "category": "protocol",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-O02",
+          "category": "protocol",
+          "reason": "included",
+          "cost": 230,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-O04",
+          "category": "protocol",
+          "reason": "included",
+          "cost": 1893,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "1f9883fd-26f7-5833-aa8b-98d23c9dc153",
+          "category": "reasoning",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-R01",
+          "category": "reasoning",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-R02",
+          "category": "reasoning",
+          "reason": "mode",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "e55abd8a-6b59-5aea-b71b-bb541e78d510",
+          "category": "compatibility",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-P04",
+          "category": "compatibility",
+          "reason": "included",
+          "cost": 43,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "ccf19a74-8814-5a4e-b0f3-d9281f55b217",
+          "category": "creativity",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-P05",
+          "category": "creativity",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-P06",
+          "category": "creativity",
+          "reason": "included",
+          "cost": 85,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-P07",
+          "category": "creativity",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-P08",
+          "category": "creativity",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-P09",
+          "category": "creativity",
+          "reason": "included",
+          "cost": 139,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-P10",
+          "category": "creativity",
+          "reason": "included",
+          "cost": 74,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-P11",
+          "category": "creativity",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-P12",
+          "category": "creativity",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-P13",
+          "category": "creativity",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "82d98d2c-b086-52e9-ac61-2b6277224bee",
+          "category": "tracker",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-S00",
+          "category": "tracker",
+          "reason": "macro-only",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-T01",
+          "category": "tracker",
+          "reason": "macro-only",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-W-opening",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-W-both",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "a5eb6f37-8d30-5b3f-9fda-8f9cd2678675",
+          "category": "tracker",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-T02",
+          "category": "tracker",
+          "reason": "macro-only",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-T03",
+          "category": "tracker",
+          "reason": "macro-only",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-T04",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T05",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T06",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T07",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T08",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T09",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T10",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T11",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T12",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T13",
+          "category": "tracker",
+          "reason": "macro-only",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-T14",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T15",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "obs-T16",
+          "category": "tracker",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "7596dcac-9017-502a-96a4-68502278e57e",
+          "category": "diegetic",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-D01",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 173,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D02",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 120,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D03",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 119,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D04",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 71,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D05",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 119,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D06",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 115,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D07",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 71,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D08",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 115,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D09",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 122,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D10",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 72,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D11",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 115,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D12",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 116,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D13",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 106,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D14",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 102,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D15",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 99,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D16",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 110,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "obs-D17",
+          "category": "diegetic",
+          "reason": "included",
+          "cost": 142,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "88e87682-c17f-5edc-83fe-9c08cfb1c77b",
+          "category": "generation-mode",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-X01",
+          "category": "generation-mode",
+          "reason": "mode",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-X02",
+          "category": "generation-mode",
+          "reason": "included",
+          "cost": 89,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "8cec82ac-1bcc-57e2-b807-c9dfc4c88868",
+          "category": "context",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "dialogueExamples",
+          "category": "context",
+          "reason": "empty",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "chatHistory",
+          "category": "context",
+          "reason": "included",
+          "cost": 70,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "nsfw",
+          "category": "context",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "enhanceDefinitions",
+          "category": "context",
+          "reason": "disabled",
+          "cost": 0,
+          "enabled": false,
+          "selected": false
+        },
+        {
+          "id": "jailbreak",
+          "category": "context",
+          "reason": "empty",
+          "cost": 0,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "61d264a4-d2f5-5c87-b0f0-4f0df42c900e",
+          "category": "protocol",
+          "reason": "separator",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-O01",
+          "category": "protocol",
+          "reason": "mode",
+          "cost": 0,
+          "enabled": true,
+          "selected": false
+        },
+        {
+          "id": "obs-S01",
+          "category": "protocol",
+          "reason": "included",
+          "cost": 2475,
+          "enabled": true,
+          "selected": true
+        },
+        {
+          "id": "locked-prefix",
+          "reason": "included",
+          "cost": 976
+        },
+        {
+          "id": "context/mode-control",
+          "reason": "included",
+          "cost": 136
+        }
+      ],
+      "macros": [
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 1,
+          "offset": 0,
+          "variable": "obs_profile_style_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 2,
+          "offset": 33,
+          "variable": "obs_profile_style_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 3,
+          "offset": 66,
+          "variable": "obs_profile_style_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 4,
+          "offset": 99,
+          "variable": "obs_profile_style_3"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 5,
+          "offset": 132,
+          "variable": "obs_profile_style_4"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 6,
+          "offset": 165,
+          "variable": "obs_profile_style_5"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 7,
+          "offset": 198,
+          "variable": "obs_profile_genre_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 8,
+          "offset": 231,
+          "variable": "obs_profile_genre_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 9,
+          "offset": 264,
+          "variable": "obs_profile_genre_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 10,
+          "offset": 297,
+          "variable": "obs_profile_genre_3"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 11,
+          "offset": 330,
+          "variable": "obs_profile_genre_4"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 12,
+          "offset": 363,
+          "variable": "obs_profile_genre_5"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 13,
+          "offset": 396,
+          "variable": "obs_profile_genre_6"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 14,
+          "offset": 429,
+          "variable": "obs_profile_genre_7"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 15,
+          "offset": 462,
+          "variable": "obs_profile_creativity_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 16,
+          "offset": 500,
+          "variable": "obs_profile_creativity_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 17,
+          "offset": 538,
+          "variable": "obs_profile_creativity_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 18,
+          "offset": 576,
+          "variable": "obs_profile_creativity_3"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 19,
+          "offset": 614,
+          "variable": "obs_profile_focus_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 20,
+          "offset": 647,
+          "variable": "obs_profile_focus_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 21,
+          "offset": 680,
+          "variable": "obs_profile_focus_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 22,
+          "offset": 713,
+          "variable": "obs_profile_special_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 23,
+          "offset": 748,
+          "variable": "obs_profile_special_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 24,
+          "offset": 783,
+          "variable": "obs_profile_special_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 25,
+          "offset": 818,
+          "variable": "obs_profile_special_3"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 26,
+          "offset": 853,
+          "variable": "obs_profile_combat_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 27,
+          "offset": 887,
+          "variable": "obs_profile_combat_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 28,
+          "offset": 921,
+          "variable": "obs_profile_mature_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 29,
+          "offset": 955,
+          "variable": "obs_profile_mature_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 30,
+          "offset": 989,
+          "variable": "obs_profile_mature_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 31,
+          "offset": 1023,
+          "variable": "obs_profile_length_0"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 32,
+          "offset": 1057,
+          "variable": "obs_profile_length_1"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 33,
+          "offset": 1091,
+          "variable": "obs_profile_length_2"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 34,
+          "offset": 1125,
+          "variable": "obs_profile_length_3"
+        },
+        {
+          "module": "obs-profile-reset",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 35,
+          "offset": 1159
+        },
+        {
+          "module": "obs-C02",
+          "type": "user",
+          "effect": "substitute",
+          "sequence": 36,
+          "offset": 16
+        },
+        {
+          "module": "f2553595-4146-5082-b803-51583b4a8bbf",
+          "type": "char",
+          "effect": "substitute",
+          "sequence": 37,
+          "offset": 8
+        },
+        {
+          "module": "obs-P06",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 38,
+          "offset": 244,
+          "variable": "obs_profile_creativity_1"
+        },
+        {
+          "module": "obs-P06",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 39,
+          "offset": 303
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 40,
+          "offset": 0,
+          "variable": "obs_t_world"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 41,
+          "offset": 25,
+          "variable": "obs_f_world"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 42,
+          "offset": 50,
+          "variable": "obs_a_world"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 43,
+          "offset": 75,
+          "variable": "obs_t_internal"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 44,
+          "offset": 103,
+          "variable": "obs_f_internal"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 45,
+          "offset": 131,
+          "variable": "obs_a_internal"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 46,
+          "offset": 159,
+          "variable": "obs_t_relations"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 47,
+          "offset": 188,
+          "variable": "obs_f_relations"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 48,
+          "offset": 217,
+          "variable": "obs_a_relations"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 49,
+          "offset": 246,
+          "variable": "obs_t_status"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 50,
+          "offset": 272,
+          "variable": "obs_f_status"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 51,
+          "offset": 298,
+          "variable": "obs_a_status"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 52,
+          "offset": 324,
+          "variable": "obs_t_inventory"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 53,
+          "offset": 353,
+          "variable": "obs_f_inventory"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 54,
+          "offset": 382,
+          "variable": "obs_a_inventory"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 55,
+          "offset": 411,
+          "variable": "obs_t_quests"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 56,
+          "offset": 437,
+          "variable": "obs_f_quests"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 57,
+          "offset": 463,
+          "variable": "obs_a_quests"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 58,
+          "offset": 489,
+          "variable": "obs_t_combat"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 59,
+          "offset": 515,
+          "variable": "obs_f_combat"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 60,
+          "offset": 541,
+          "variable": "obs_a_combat"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 61,
+          "offset": 567,
+          "variable": "obs_t_skills"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 62,
+          "offset": 593,
+          "variable": "obs_f_skills"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 63,
+          "offset": 619,
+          "variable": "obs_a_skills"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 64,
+          "offset": 645,
+          "variable": "obs_t_reputation"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 65,
+          "offset": 675,
+          "variable": "obs_f_reputation"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 66,
+          "offset": 705,
+          "variable": "obs_a_reputation"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 67,
+          "offset": 735,
+          "variable": "obs_t_economy"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 68,
+          "offset": 762,
+          "variable": "obs_f_economy"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 69,
+          "offset": 789,
+          "variable": "obs_a_economy"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 70,
+          "offset": 816,
+          "variable": "obs_t_timeline"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 71,
+          "offset": 844,
+          "variable": "obs_f_timeline"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 72,
+          "offset": 872,
+          "variable": "obs_a_timeline"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 73,
+          "offset": 900,
+          "variable": "obs_t_party"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 74,
+          "offset": 925,
+          "variable": "obs_f_party"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 75,
+          "offset": 950,
+          "variable": "obs_a_party"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 76,
+          "offset": 975,
+          "variable": "obs_t_continuity"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 77,
+          "offset": 1005,
+          "variable": "obs_f_continuity"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 78,
+          "offset": 1035,
+          "variable": "obs_a_continuity"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 79,
+          "offset": 1065,
+          "variable": "obs_t_factions"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 80,
+          "offset": 1093,
+          "variable": "obs_f_factions"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 81,
+          "offset": 1121,
+          "variable": "obs_a_factions"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 82,
+          "offset": 1149,
+          "variable": "obs_t_npcs"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 83,
+          "offset": 1173,
+          "variable": "obs_f_npcs"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 84,
+          "offset": 1197,
+          "variable": "obs_a_npcs"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 85,
+          "offset": 1221,
+          "variable": "obs_t_events"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 86,
+          "offset": 1247,
+          "variable": "obs_f_events"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 87,
+          "offset": 1273,
+          "variable": "obs_a_events"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 88,
+          "offset": 1299,
+          "variable": "obs_w_opening"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 89,
+          "offset": 1326,
+          "variable": "obs_w_both"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 90,
+          "offset": 1350,
+          "variable": "obs_nexus_open"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 91,
+          "offset": 1378,
+          "variable": "obs_nexus_close"
+        },
+        {
+          "module": "obs-S00",
+          "type": "setvar",
+          "effect": "initialize",
+          "sequence": 92,
+          "offset": 1407,
+          "variable": "obs_f_end"
+        },
+        {
+          "module": "obs-S00",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 93,
+          "offset": 1430
+        },
+        {
+          "module": "obs-T01",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 94,
+          "offset": 0,
+          "variable": "obs_t_world"
+        },
+        {
+          "module": "obs-T01",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 95,
+          "offset": 581,
+          "variable": "obs_f_world"
+        },
+        {
+          "module": "obs-T01",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 96,
+          "offset": 730,
+          "variable": "obs_a_world"
+        },
+        {
+          "module": "obs-T01",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 97,
+          "offset": 772,
+          "variable": "obs_f_end"
+        },
+        {
+          "module": "obs-T01",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 98,
+          "offset": 927
+        },
+        {
+          "module": "obs-T02",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 99,
+          "offset": 0,
+          "variable": "obs_t_internal"
+        },
+        {
+          "module": "obs-T02",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 100,
+          "offset": 1837,
+          "variable": "obs_f_internal"
+        },
+        {
+          "module": "obs-T02",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 101,
+          "offset": 2002,
+          "variable": "obs_a_internal"
+        },
+        {
+          "module": "obs-T02",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 102,
+          "offset": 2051,
+          "variable": "obs_nexus_open"
+        },
+        {
+          "module": "obs-T02",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 103,
+          "offset": 2090,
+          "variable": "obs_nexus_close"
+        },
+        {
+          "module": "obs-T02",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 104,
+          "offset": 2131
+        },
+        {
+          "module": "obs-T03",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 105,
+          "offset": 0,
+          "variable": "obs_t_relations"
+        },
+        {
+          "module": "obs-T03",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 106,
+          "offset": 991,
+          "variable": "obs_f_relations"
+        },
+        {
+          "module": "obs-T03",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 107,
+          "offset": 1201,
+          "variable": "obs_a_relations"
+        },
+        {
+          "module": "obs-T03",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 108,
+          "offset": 1249,
+          "variable": "obs_nexus_open"
+        },
+        {
+          "module": "obs-T03",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 109,
+          "offset": 1288,
+          "variable": "obs_nexus_close"
+        },
+        {
+          "module": "obs-T03",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 110,
+          "offset": 1329
+        },
+        {
+          "module": "obs-T13",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 111,
+          "offset": 0,
+          "variable": "obs_t_continuity"
+        },
+        {
+          "module": "obs-T13",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 112,
+          "offset": 1339,
+          "variable": "obs_f_continuity"
+        },
+        {
+          "module": "obs-T13",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 113,
+          "offset": 1444,
+          "variable": "obs_a_continuity"
+        },
+        {
+          "module": "obs-T13",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 114,
+          "offset": 1490,
+          "variable": "obs_nexus_open"
+        },
+        {
+          "module": "obs-T13",
+          "type": "setvar",
+          "effect": "replace",
+          "sequence": 115,
+          "offset": 1529,
+          "variable": "obs_nexus_close"
+        },
+        {
+          "module": "obs-T13",
+          "type": "trim",
+          "effect": "trim",
+          "sequence": 116,
+          "offset": 1570
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 117,
+          "offset": 1138,
+          "variable": "obs_profile_style_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 118,
+          "offset": 1169,
+          "variable": "obs_profile_style_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 119,
+          "offset": 1200,
+          "variable": "obs_profile_style_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 120,
+          "offset": 1231,
+          "variable": "obs_profile_style_3"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 121,
+          "offset": 1262,
+          "variable": "obs_profile_style_4"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 122,
+          "offset": 1293,
+          "variable": "obs_profile_style_5"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 123,
+          "offset": 1333,
+          "variable": "obs_profile_length_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 124,
+          "offset": 1365,
+          "variable": "obs_profile_length_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 125,
+          "offset": 1397,
+          "variable": "obs_profile_length_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 126,
+          "offset": 1429,
+          "variable": "obs_profile_length_3"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 127,
+          "offset": 1469,
+          "variable": "obs_profile_genre_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 128,
+          "offset": 1500,
+          "variable": "obs_profile_genre_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 129,
+          "offset": 1531,
+          "variable": "obs_profile_genre_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 130,
+          "offset": 1562,
+          "variable": "obs_profile_genre_3"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 131,
+          "offset": 1593,
+          "variable": "obs_profile_genre_4"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 132,
+          "offset": 1624,
+          "variable": "obs_profile_genre_5"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 133,
+          "offset": 1655,
+          "variable": "obs_profile_genre_6"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 134,
+          "offset": 1686,
+          "variable": "obs_profile_genre_7"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 135,
+          "offset": 1730,
+          "variable": "obs_profile_creativity_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 136,
+          "offset": 1766,
+          "variable": "obs_profile_creativity_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 137,
+          "offset": 1802,
+          "variable": "obs_profile_creativity_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 138,
+          "offset": 1838,
+          "variable": "obs_profile_creativity_3"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 139,
+          "offset": 1882,
+          "variable": "obs_profile_focus_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 140,
+          "offset": 1913,
+          "variable": "obs_profile_focus_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 141,
+          "offset": 1944,
+          "variable": "obs_profile_focus_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 142,
+          "offset": 1991,
+          "variable": "obs_profile_special_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 143,
+          "offset": 2024,
+          "variable": "obs_profile_special_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 144,
+          "offset": 2057,
+          "variable": "obs_profile_special_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 145,
+          "offset": 2090,
+          "variable": "obs_profile_special_3"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 146,
+          "offset": 2132,
+          "variable": "obs_profile_combat_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 147,
+          "offset": 2164,
+          "variable": "obs_profile_combat_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 148,
+          "offset": 2217,
+          "variable": "obs_profile_mature_0"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 149,
+          "offset": 2249,
+          "variable": "obs_profile_mature_1"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 150,
+          "offset": 2281,
+          "variable": "obs_profile_mature_2"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 151,
+          "offset": 3063,
+          "variable": "obs_a_world"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 152,
+          "offset": 3086,
+          "variable": "obs_a_internal"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 153,
+          "offset": 3112,
+          "variable": "obs_a_relations"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 154,
+          "offset": 3139,
+          "variable": "obs_a_status"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 155,
+          "offset": 3163,
+          "variable": "obs_a_inventory"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 156,
+          "offset": 3190,
+          "variable": "obs_a_quests"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 157,
+          "offset": 3214,
+          "variable": "obs_a_combat"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 158,
+          "offset": 3238,
+          "variable": "obs_a_skills"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 159,
+          "offset": 3262,
+          "variable": "obs_a_reputation"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 160,
+          "offset": 3290,
+          "variable": "obs_a_economy"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 161,
+          "offset": 3315,
+          "variable": "obs_a_timeline"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 162,
+          "offset": 3341,
+          "variable": "obs_a_party"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 163,
+          "offset": 3364,
+          "variable": "obs_a_continuity"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 164,
+          "offset": 3392,
+          "variable": "obs_a_factions"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 165,
+          "offset": 3418,
+          "variable": "obs_a_npcs"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 166,
+          "offset": 3440,
+          "variable": "obs_a_events"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 167,
+          "offset": 3465,
+          "variable": "obs_t_world"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 168,
+          "offset": 3489,
+          "variable": "obs_t_internal"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 169,
+          "offset": 3516,
+          "variable": "obs_t_relations"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 170,
+          "offset": 3544,
+          "variable": "obs_t_status"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 171,
+          "offset": 3569,
+          "variable": "obs_t_inventory"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 172,
+          "offset": 3597,
+          "variable": "obs_t_quests"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 173,
+          "offset": 3622,
+          "variable": "obs_t_combat"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 174,
+          "offset": 3647,
+          "variable": "obs_t_skills"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 175,
+          "offset": 3672,
+          "variable": "obs_t_reputation"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 176,
+          "offset": 3701,
+          "variable": "obs_t_economy"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 177,
+          "offset": 3727,
+          "variable": "obs_t_timeline"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 178,
+          "offset": 3754,
+          "variable": "obs_t_party"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 179,
+          "offset": 3778,
+          "variable": "obs_t_continuity"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 180,
+          "offset": 3807,
+          "variable": "obs_t_factions"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 181,
+          "offset": 3834,
+          "variable": "obs_t_npcs"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 182,
+          "offset": 3857,
+          "variable": "obs_t_events"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 183,
+          "offset": 3882,
+          "variable": "obs_w_opening"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 184,
+          "offset": 3908,
+          "variable": "obs_w_both"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 185,
+          "offset": 3997,
+          "variable": "obs_nexus_open"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 186,
+          "offset": 4024,
+          "variable": "obs_f_internal"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 187,
+          "offset": 4052,
+          "variable": "obs_f_relations"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 188,
+          "offset": 4081,
+          "variable": "obs_f_status"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 189,
+          "offset": 4107,
+          "variable": "obs_f_inventory"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 190,
+          "offset": 4136,
+          "variable": "obs_f_quests"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 191,
+          "offset": 4162,
+          "variable": "obs_f_combat"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 192,
+          "offset": 4188,
+          "variable": "obs_f_skills"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 193,
+          "offset": 4214,
+          "variable": "obs_f_reputation"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 194,
+          "offset": 4244,
+          "variable": "obs_f_economy"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 195,
+          "offset": 4271,
+          "variable": "obs_f_timeline"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 196,
+          "offset": 4299,
+          "variable": "obs_f_party"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 197,
+          "offset": 4324,
+          "variable": "obs_f_continuity"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 198,
+          "offset": 4354,
+          "variable": "obs_f_factions"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 199,
+          "offset": 4382,
+          "variable": "obs_f_npcs"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 200,
+          "offset": 4406,
+          "variable": "obs_f_events"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 201,
+          "offset": 4431,
+          "variable": "obs_nexus_close"
+        },
+        {
+          "module": "obs-S01",
+          "type": "getvar",
+          "effect": "read",
+          "sequence": 202,
+          "offset": 4484,
+          "variable": "obs_f_end"
+        }
+      ],
+      "macroCount": 202,
+      "diagnostics": [],
+      "transport": {
+        "gateway": true,
+        "attempts": 1,
+        "httpStatus": 403,
+        "elapsedMs": 2118,
+        "status": "permission",
+        "streaming": true,
+        "visible": false,
+        "partial": false,
+        "reasoning": false,
+        "completed": false,
+        "canonicalFingerprint": "78682ef84c34419d3d1c1cc2b386a66ef914e71de362606828b326867b460544",
+        "settings": {
+          "model": "iamroot/Qwen4-35B-A3B-Unbound-FP8",
+          "stream": true,
+          "max_tokens": 4096,
+          "temperature": 0.8,
+          "top_p": 0.95
+        },
+        "termination": null,
+        "finishReason": null,
+        "timeoutStage": null,
+        "compilationFingerprint": "110152ee9d82f45728e8d4f8b50d330b3afba662a8863ff1f34c1bf794e1f859",
+        "requestFingerprint": "cdf84ccaa1442cc23761650cdcf29949d0b09b613f4f5a37f9884eeb1addbbdf",
+        "reportedInput": null,
+        "reportedOutput": null,
+        "reportedReasoning": null
+      }
+    }
+  },
+  "finalAccess": "offline-demo"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@tavern/core",
+  "private": true,
+  "type": "module",
+  "exports": {".":"./src/index.ts","./omp":"./src/omp.ts","./models":"./src/models.ts"},
+  "dependencies": {}
+}

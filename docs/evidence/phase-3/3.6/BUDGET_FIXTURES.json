@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "scenario": "Original synthetic harbor continuation",
+  "limits": {
+    "contextLimit": 520,
+    "output": 128,
+    "margin": 128
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "Preserve the opening and closing protocol."
+    },
+    {
+      "role": "system",
+      "content": "A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. A posted notice lists old tide marks. "
+    },
+    {
+      "role": "user",
+      "content": "Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. Old quay question. "
+    },
+    {
+      "role": "assistant",
+      "content": "The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. The north bell rings. "
+    },
+    {
+      "role": "user",
+      "content": "Which bell signals the crossing?"
+    },
+    {
+      "role": "assistant",
+      "content": "When the third bell rings, cross from the lower steps."
+    },
+    {
+      "role": "user",
+      "content": "Mira, is the lower stair clear?"
+    },
+    {
+      "role": "assistant",
+      "content": "Mira raised the lantern and"
+    }
+  ],
+  "units": [
+    {
+      "id": "required-protocol",
+      "category": "protocol"
+    },
+    {
+      "id": "optional-notice",
+      "category": "lorebook",
+      "optional": "lorebook"
+    },
+    {
+      "id": "old-question",
+      "category": "history",
+      "optional": "history",
+      "group": "old-question"
+    },
+    {
+      "id": "old-answer",
+      "category": "history",
+      "optional": "history",
+      "group": "old-question"
+    },
+    {
+      "id": "recent-question",
+      "category": "history",
+      "optional": "history",
+      "group": "recent-question"
+    },
+    {
+      "id": "recent-answer",
+      "category": "history",
+      "optional": "history",
+      "group": "recent-question"
+    },
+    {
+      "id": "current-turn",
+      "category": "history",
+      "optional": "history",
+      "group": "current-turn",
+      "locked": true
+    },
+    {
+      "id": "locked-prefix",
+      "category": "history",
+      "locked": true
+    }
+  ],
+  "cases": [
+    {
+      "policy": {
+        "kind": "strict",
+        "protect": 2,
+        "priorities": [
+          "lorebook",
+          "history"
+        ]
+      },
+      "ledger": {
+        "policy": "strict",
+        "contextLimit": 520,
+        "output": 128,
+        "margin": 128,
+        "reasoning": 0,
+        "input": 562,
+        "remaining": -298,
+        "inputLimit": 264,
+        "compiled": 562,
+        "projected": 562,
+        "counter": "utf8-estimate-v1",
+        "uncertainty": "estimated",
+        "costs": {
+          "protocol": 14,
+          "modules": 0,
+          "character": 0,
+          "persona": 0,
+          "lorebook": 190,
+          "state": 0,
+          "history": 323,
+          "overhead": 35
+        },
+        "removed": [],
+        "excluded": [],
+        "transformations": [],
+        "overflow": true,
+        "outputReserved": true
+      },
+      "selectedPositions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "policy": {
+        "kind": "history-priority",
+        "protect": 2,
+        "priorities": [
+          "lorebook",
+          "history"
+        ]
+      },
+      "ledger": {
+        "policy": "history-priority",
+        "contextLimit": 520,
+        "output": 128,
+        "margin": 128,
+        "reasoning": 0,
+        "input": 280,
+        "remaining": -16,
+        "inputLimit": 264,
+        "compiled": 562,
+        "projected": 280,
+        "counter": "utf8-estimate-v1",
+        "uncertainty": "estimated",
+        "costs": {
+          "protocol": 14,
+          "modules": 0,
+          "character": 0,
+          "persona": 0,
+          "lorebook": 190,
+          "state": 0,
+          "history": 49,
+          "overhead": 27
+        },
+        "removed": [
+          {
+            "id": "old-question",
+            "reason": "oldest-eligible-turn",
+            "cost": 131,
+            "policy": "history-priority"
+          },
+          {
+            "id": "old-answer",
+            "reason": "oldest-eligible-turn",
+            "cost": 151,
+            "policy": "history-priority"
+          }
+        ],
+        "excluded": [],
+        "transformations": [],
+        "overflow": true,
+        "outputReserved": true
+      },
+      "selectedPositions": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "policy": {
+        "kind": "adaptive",
+        "protect": 2,
+        "priorities": [
+          "lorebook",
+          "history"
+        ]
+      },
+      "ledger": {
+        "policy": "adaptive",
+        "contextLimit": 520,
+        "output": 128,
+        "margin": 128,
+        "reasoning": 0,
+        "input": 86,
+        "remaining": 178,
+        "inputLimit": 264,
+        "compiled": 562,
+        "projected": 86,
+        "counter": "utf8-estimate-v1",
+        "uncertainty": "estimated",
+        "costs": {
+          "protocol": 14,
+          "modules": 0,
+          "character": 0,
+          "persona": 0,
+          "lorebook": 0,
+          "state": 0,
+          "history": 49,
+          "overhead": 23
+        },
+        "removed": [
+          {
+            "id": "optional-notice",
+            "reason": "optional-lorebook",
+            "cost": 194,
+            "policy": "adaptive"
+          },
+          {
+            "id": "old-question",
+            "reason": "oldest-eligible-turn",
+            "cost": 131,
+            "policy": "adaptive"
+          },
+          {
+            "id": "old-answer",
+            "reason": "oldest-eligible-turn",
+            "cost": 151,
+            "policy": "adaptive"
+          }
+        ],
+        "excluded": [],
+        "transformations": [],
+        "overflow": false,
+        "outputReserved": true
+      },
+      "selectedPositions": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "mockUsage": {
+    "input": 356,
+    "output": 14,
+    "reasoning": 2,
+    "total": 370
+  }
+}

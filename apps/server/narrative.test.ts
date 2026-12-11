@@ -1,0 +1,128 @@
+import { expect, test, describe } from 'vitest'
+import { join } from 'node:path'
+import { randomUUID } from 'node:crypto'
+import { MemoryRepository, SqliteRepository } from '@tavern/database'
+import { retrieve } from '@tavern/memory-engine'
+import { Narrative } from './src/index.ts'
+import type { Mode } from '@tavern/core'
+
+function scenario(disk=false,retain=true) {
+  const file = join(process.env.TAVERN_TEST_ROOT!,randomUUID())
+  const repo = disk ? new SqliteRepository(file) : new MemoryRepository()
+  const app = new Narrative(repo,()=>1,retain)
+  const branch = app.execute('me',{key:'story',op:'create',title:'The Passage'})
+  const view = () => app.view(branch)
+  const guard = () => view().guard
+  const begin = (key:string,mode:Mode='normal',text='') => app.execute('me',{key,op:'begin',mode,text,guard:guard()})
+  const accept = (attempt:string,partial=false) => app.execute('me',{key:'ok-'+attempt,op:partial?'acceptPartial':'accept',attempt})
+  return {app,branch,repo,file,view,guard,begin,accept}
+}
+for (const disk of [false,true]) describe(disk?'SQLite':'in memory',()=>{
+  test('T02 T11 purse, siblings, delayed memory, return to same head, recovery branch',()=>{
+    const {app,branch,repo,file,guard,view,begin,accept}=scenario(disk)
+    const first = begin('first','normal','Open the gate')
+    const u = guard().head
+    app.finish('me',first,'A-SENTINEL [spend 3]','stop')
+    const a = accept(first)
+    expect(view().coins).toBe(7)
+    const job = branch+':'+guard().epoch
+    expect(app.evidence(job,'SECRET-A','guide',[a])).toBe('published')
+    expect(retrieve(repo.read(),a,'guide')[0]?.text).toBe('SECRET-A')
+    expect(retrieve(repo.read(),a,'traveler')).toEqual([])
+    const alt = begin('other','alternative')
+    expect(JSON.stringify(app.context('me',alt))).not.toMatch(/SECRET-A|A-SENTINEL/)
+    app.finish('me',alt,'B [spend 2]','stop')
+    expect(view().coins).toBe(7)
+    const b = accept(alt)
+    expect(view().coins).toBe(8)
+    const old = begin('race','regenerate')
+    const staleJob = branch+':'+guard().epoch
+    for (const target of [a,b]) app.execute('me',{op:'select',key:'swipe-'+target,target,guard:guard()})
+    expect(app.finish('me',old,'STALE','stop')).toBe('stale')
+    expect(app.evidence(staleJob,'STALE','guide',[b])).toBe('stale')
+    const next = begin('more','continue')
+    expect(app.context('me',next).prefix).toBe('B [spend 2]')
+    app.finish('me',next,' [spend 1]','stop')
+    accept(next)
+    expect(view().coins).toBe(7)
+    const recovered = app.execute('me',{op:'rollback',key:'back',guard:guard(),target:u})
+    expect(view().coins).toBe(10)
+    expect(app.view(recovered).coins).toBe(7)
+    const current = begin('fresh')
+    expect(JSON.stringify(app.context('me',current))).not.toMatch(/SECRET-A|STALE|SENTINEL|spend/)
+    repo.close()
+    if (disk) {
+      const reopened = new SqliteRepository(file)
+      expect(retrieve(reopened.read(),u,'guide')).toEqual([])
+      expect(retrieve(reopened.read(),a,'guide')).toHaveLength(1)
+      reopened.close()
+    }
+  })
+  test('T04 same command, two windows, cancelled result, discard and late terminal',()=>{
+    const {app,repo,guard,view,begin,accept} = scenario(disk)
+    const before = guard()
+    const request = {op:'begin',key:'same',mode:'normal',guard:before,text:'sent'} as const
+    const id = app.execute('me',request)
+    expect(app.execute('me',request)).toBe(id)
+    expect(()=>app.execute('me',{...request,text:'changed'})).toThrow('key-conflict')
+    expect(()=>app.execute('me',{...request,key:'conflict'})).toThrow('stale')
+    expect(()=>app.cancel('other',id)).toThrow('unknown-attempt')
+    expect(app.cancel('me',id)).toBe('cancelled')
+    expect(app.finish('me',id,'BAD','stop')).toBe('cancelled')
+    const x = begin('x'), y = begin('y')
+    app.finish('me',x,'only','stop')
+    app.finish('me',x,'duplicate','stop')
+    app.finish('me',y,'BAD','stop')
+    accept(x)
+    expect(app.cancel('me',x)).toBe('accepted')
+    expect(()=>accept(y)).toThrow('stale')
+    app.execute('me',{op:'discard',attempt:y,key:'discard'})
+    expect(view().history.map(r=>r.text)).toEqual(['sent','only'])
+    repo.close()
+  })
+  test.each(['length','interrupted'] as const)('T02 %s edit, explicit accept, private continuation and single reduction',end=>{
+    const {app,repo,begin,view,accept} = scenario(disk)
+    const id = begin('initial')
+    expect(app.finish('me',id,'partial [spend 20]',end)).toBe('partial')
+    expect(view().history).toEqual([])
+    expect(()=>accept(id)).toThrow('invalid-accept')
+    expect(()=>accept(id,true)).toThrow('invalid-balance')
+    app.execute('me',{op:'editPartial',attempt:id,key:'edit',text:'[spend 2]'})
+    accept(id,true)
+    expect(view().coins).toBe(8)
+    const cont = begin('cont','continue')
+    app.finish('me',cont,' [spend 1]',end)
+    const next = app.execute('me',{op:'resume',attempt:cont,key:'more'})
+    expect(app.context('me',next).prefix).toBe('[spend 2] [spend 1]')
+    app.finish('me',next,' done','stop')
+    expect(view().coins).toBe(8)
+    accept(next)
+    expect(view().coins).toBe(7)
+    expect(view().history[0]?.text).toBe('[spend 2] [spend 1] done')
+    expect(()=>accept(cont,true)).toThrow('stale')
+    repo.close()
+  })
+})
+test('T02 no retention, draft, regeneration, explicit fork and earlier edit',()=>{
+  const {app,begin,accept,view,repo,guard}=scenario(false,false)
+  const x = begin('partial')
+  app.finish('me',x,'PRIVATE','length')
+  expect(JSON.stringify(repo.read())).not.toContain('PRIVATE')
+  const draft = begin('draft','impersonate')
+  expect(app.finish('me',draft,'DRAFT','stop')).toBe('draft')
+  expect(()=>accept(draft)).toThrow()
+  const normal = begin('n','normal','Hello')
+  const u = guard().head
+  app.finish('me',normal,'First','stop')
+  accept(normal)
+  const alt = begin('regen','regenerate')
+  app.finish('me',alt,'Second','stop')
+  accept(alt)
+  expect(view().alternatives).toHaveLength(2)
+  const fork = app.execute('me',{op:'fork',guard:guard(),target:u,key:'fork'})
+  expect(app.view(fork).history).toHaveLength(1)
+  const edited = app.execute('me',{op:'edit',guard:guard(),target:u,text:'Welcome',key:'edit'})
+  expect(app.view(edited).history.map(m=>m.text)).toEqual(['Welcome'])
+  expect(view().history.map(m=>m.text)).toEqual(['Hello','Second'])
+  repo.close()
+})

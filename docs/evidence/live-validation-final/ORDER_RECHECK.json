@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "source": "docs/evidence/autonomous-live-reliability/EXPERIMENTS.json",
+  "sourceSha256": "91d222ca2caf81d45a1660a22cbd868d2685b1201d3feea1cf0bc7b0b7add15d",
+  "referenceCommit": "82b64a45c34facbc98ff4b9f33c067d3ccab6a17",
+  "clientPositionBase": 0,
+  "comparison": {
+    "tavern": {
+      "requestFingerprint": "e82c26d0237de50a98d75de45523b1becc93996233976543981e13ec7794fe5a",
+      "messageCount": 57,
+      "systemCount": 55,
+      "greeting": 53,
+      "user": 54,
+      "r02": 55,
+      "o01": 56,
+      "startMarker": -1,
+      "nexusBlockFingerprint": "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+    },
+    "upstream": [
+      {
+        "fixture": "valid",
+        "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+        "messageCount": 58,
+        "systemCount": 56,
+        "greeting": 54,
+        "user": 55,
+        "r02": 56,
+        "o01": 57,
+        "startMarker": 53,
+        "nexusBlockFingerprint": "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+      },
+      {
+        "fixture": "absent",
+        "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+        "messageCount": 58,
+        "systemCount": 56,
+        "greeting": 54,
+        "user": 55,
+        "r02": 56,
+        "o01": 57,
+        "startMarker": 53,
+        "nexusBlockFingerprint": "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+      },
+      {
+        "fixture": "length",
+        "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+        "messageCount": 58,
+        "systemCount": 56,
+        "greeting": 54,
+        "user": 55,
+        "r02": 56,
+        "o01": 57,
+        "startMarker": 53,
+        "nexusBlockFingerprint": "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+      },
+      {
+        "fixture": "malformed",
+        "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+        "messageCount": 58,
+        "systemCount": 56,
+        "greeting": 54,
+        "user": 55,
+        "r02": 56,
+        "o01": 57,
+        "startMarker": 53,
+        "nexusBlockFingerprint": "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+      },
+      {
+        "fixture": "http-422",
+        "requestFingerprint": "582e37825feb94213f4d3cc48a0e17b8206214bc31db911e87293c53169f9309",
+        "messageCount": 58,
+        "systemCount": 56,
+        "greeting": 54,
+        "user": 55,
+        "r02": 56,
+        "o01": 57,
+        "startMarker": 53,
+        "nexusBlockFingerprint": "f36c9259a28e22d85aa5bac76c90c97c67aa19f5b0c4e5fb8f1a0ed559c843aa"
+      }
+    ],
+    "evidenceKind": "retained-synthetic-dispatch",
+    "sameRelativeOrder": true,
+    "upstreamStartMarkerSha256": "94fa07df7a1608c2b5cd607071a304e4d1cb00e355561fd57aeb39bf391b6f2e"
+  },
+  "live": {
+    "provider": "BeaverNet",
+    "route": "blue/DeepSeek-V4.1-Flash",
+    "policy": "automation-prohibited",
+    "policySource": "https://net.beaverai.org/models",
+    "scenarios": [
+      {
+        "id": "A",
+        "variant": "native-separate",
+        "planned": 5,
+        "attempted": 0
+      },
+      {
+        "id": "B",
+        "variant": "native-grouped",
+        "planned": 5,
+        "attempted": 0
+      },
+      {
+        "id": "C",
+        "variant": "pinned-sillytavern",
+        "planned": 5,
+        "attempted": 0
+      }
+    ],
+    "attempts": [],
+    "inferenceRequests": 0,
+    "authenticatedDiscoveryRequests": 0,
+    "measuredStructuralSuccessRate": null,
+    "measuredFirstPassNexusRate": null,
+    "providerUsage": null
+  },
+  "alternate": {
+    "base": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "documentedDeployment": "DeepSeek-V4.1-Flash-1017",
+    "status": "awaiting-owner-destination-and-budget-approval"
+  }
+}

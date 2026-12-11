@@ -1,0 +1,36 @@
+export const en = {
+  newChat:'New chat', chats:'Conversations', local:'Local only', language:'Language', open:'Open conversations',
+  title:'The last ferry', prompt:'Prompt', inspect:'Inspect prompt', close:'Close', name:'Chat name', create:'Create chat',
+  scene:'Riverlands  /  Dusk', intro:'A blue lantern glows across the water. Mira waits at the dock, one hand on the ferry rope.',
+  greet:'“You made it just in time. The river changes after dark.”', ask:'Ask about the lantern', board:'Step onto the ferry',
+  lantern:'What does the blue lantern mean?', step:'I step onto the ferry and look across the water.',
+  input:'Write a message…', send:'Send', stop:'Stop', more:'Continue', alt:'New alternative', edit:'Edit', fork:'Branch here',
+  next:'Next reply', prev:'Previous reply', save:'Save edit', cancel:'Cancel', online:'Offline demo', me:'You',
+  working:'Writing…', stopped:'Stopped. Your sent message is saved.', stale:'This chat changed in another window. The latest version is shown.',
+  fail:'The action could not finish. Refresh and try again.', blocked:'Open the private link from the local server to start a session.',
+  retry:'Refresh', budget:'Estimated input', tokens:'tokens', output:'Output reserve', margin:'Safety margin', order:'Message order',
+  trace:'Module trace', last:'Last request', preview:'Next prompt preview', copy:'Local estimate · UTF-8', empty:'No messages yet',
+  undo:'Roll back here', main:'Main', branch:'Branch', recovery:'Recovery', edited:'Edit', limit:'This input exceeds the context limit.',
+  hint:'Enter to send · Shift + Enter for a new line', draft:'Draft as Rowan', role:'Ferrymaster', discard:'Dismiss',
+  included:'Included', disabled:'Disabled', clamped:'Adjusted depth', mode:'Mode', omitted:'Over budget',
+  one:'message', many:'messages', openChat:'Choose a conversation', offline:'Scripted replies · No external requests',
+  character:'Character', system:'System', user:'User', assistant:'Assistant', actions:'Message actions'
+}
+export const pt:typeof en = {
+  newChat:'Nova conversa', chats:'Conversas', local:'Somente local', language:'Idioma', open:'Abrir conversas',
+  title:'A última balsa', prompt:'Prompt', inspect:'Inspecionar prompt', close:'Fechar', name:'Nome da conversa', create:'Criar conversa',
+  scene:'Terras do rio  /  Entardecer', intro:'Uma lanterna azul brilha do outro lado do rio. Mira espera no cais, com uma mão na corda da balsa.',
+  greet:'“Você chegou bem a tempo. O rio muda depois que escurece.”', ask:'Perguntar sobre a lanterna', board:'Embarcar na balsa',
+  lantern:'O que significa a lanterna azul?', step:'Entro na balsa e olho para a outra margem.',
+  input:'Escreva uma mensagem…', send:'Enviar', stop:'Parar', more:'Continuar', alt:'Nova alternativa', edit:'Editar', fork:'Criar ramificação',
+  next:'Próxima resposta', prev:'Resposta anterior', save:'Salvar edição', cancel:'Cancelar', online:'Demonstração offline', me:'Você',
+  working:'Escrevendo…', stopped:'Geração interrompida. Sua mensagem foi salva.', stale:'Outra janela alterou a conversa. A versão mais recente está visível.',
+  fail:'Não foi possível concluir a ação. Atualize e tente de novo.', blocked:'Abra o link privado do servidor local para iniciar uma sessão.',
+  retry:'Atualizar', budget:'Entrada estimada', tokens:'tokens', output:'Reserva de saída', margin:'Margem de segurança', order:'Ordem das mensagens',
+  trace:'Módulos', last:'Última solicitação', preview:'Prévia do próximo prompt', copy:'Estimativa local · UTF-8', empty:'Nenhuma mensagem',
+  undo:'Voltar até aqui', main:'Principal', branch:'Ramificação', recovery:'Recuperação', edited:'Edição', limit:'A entrada excede o limite de contexto.',
+  hint:'Enter para enviar · Shift + Enter para nova linha', draft:'Rascunho como Rowan', role:'Barqueira', discard:'Dispensar',
+  included:'Incluído', disabled:'Desativado', clamped:'Profundidade ajustada', mode:'Modo', omitted:'Acima do limite',
+  one:'mensagem', many:'mensagens', openChat:'Escolha uma conversa', offline:'Respostas pré-escritas · Sem solicitações externas',
+  character:'Personagem', system:'Sistema', user:'Usuário', assistant:'Assistente', actions:'Ações da mensagem'
+}

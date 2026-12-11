@@ -1,0 +1,10 @@
+{
+  "name": "@tavern/contracts",
+  "private": true,
+  "type": "module",
+  "exports": {".":"./src/index.ts","./omp":"./src/omp.ts"},
+  "dependencies": {
+    "@tavern/core": "*",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@tavern/server",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@fastify/static": "11.0.0",
+    "@tavern/character-engine": "*",
+    "@tavern/chat-engine": "*",
+    "@tavern/contracts": "*",
+    "@tavern/compatibility": "*",
+    "@tavern/core": "*",
+    "@tavern/database": "*",
+    "@tavern/lore-engine": "*",
+    "@tavern/memory-engine": "*",
+    "@tavern/prompt-engine": "*",
+    "@tavern/provider-gateway": "*",
+    "@tavern/world-engine": "*",
+    "fastify": "5.12.8",
+    "sharp": "0.35.6"
+  }
+}

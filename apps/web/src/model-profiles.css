@@ -1,0 +1,12 @@
+.modelSettings fieldset {min-width:0;border:1px solid #604534;border-radius:8px;padding:.7rem;margin:.7rem 0}
+.modelSettings legend {color:#efd1ac;padding-inline:.35rem;font-weight:600}
+.modelSettings .fields {grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));align-items:end}
+.modelSettings label {min-width:0}
+.modelSettings :is(input:not([type=checkbox]),select) {width:100%;min-width:0}
+.modelSettings summary {min-block-size:44px;padding:.65rem .25rem;cursor:pointer}
+.modelList {list-style:none;padding:0;display:grid;gap:.35rem}
+.modelList li {display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;overflow-wrap:anywhere}
+.modelAssignmentActions {display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.6rem}
+.budgetPriority {display:flex;align-items:center;gap:.4rem}
+.budgetPriority label {flex:1}
+.modelStatus {color:#ecc89f}

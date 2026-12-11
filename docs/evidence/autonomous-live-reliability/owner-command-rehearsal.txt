@@ -1,0 +1,1 @@
+Guarded dry rehearsal passed. Demo startup, four-message B projection, 4096 output, exact review, changed body refused, discovery and test refused, simulated consumed reservation refused, zero provider calls.

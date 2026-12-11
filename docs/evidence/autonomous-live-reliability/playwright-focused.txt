@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+(node:14372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 test\browser\generation-reliability.spec.ts:20:1 › shows intact and missing Nexus and exports evidence for the exact failed attempt (4.5s)
+  ok 2 test\browser\model-budget.spec.ts:16:1 › configures pinned model revisions and inspects strict, history and unsupported budgets on desktop and mobile (3.6s)
+
+  2 passed (9.5s)

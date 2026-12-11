@@ -1,0 +1,36 @@
+# Phase 3 generation reliability hotfix
+
+The Gateway could reject a valid finish-only SSE choice when `delta` was omitted or null. Tavern now accepts that terminal record and still requires the configured stream completion evidence. No retained artifact identifies the cause of the earlier BeaverNet failures. Intermittent Nexus generation remains an owner-operated validation item.
+
+## Findings
+
+| Stage | Result |
+| --- | --- |
+| Activation and macros | The original selected trackers expanded in both order scopes and strategies. Enabled, disabled and historical cases were tested. Tavern's fresh Nexus wrapper and declarations matched the actual pinned upstream request byte-for-byte. |
+| Assembly, history and projection | Both runtimes carried prior OMP in raw assistant history. The capture documents differences in character/persona formatting, dialogue examples, card overrides, whitespace and Continue behavior. There was no confirmed compiler defect. |
+| Provider rejection | The earlier report of Continue and Regenerate errors contained no response status, terminal evidence or attempt-specific artifact. The mocked 400, 422, 429 and 500 cases are classified separately. A reduction in output and a streaming change occurred together in the owner's initial recovery. Neither setting is established as the cause. |
+| Streaming | The terminal-choice defect was reproduced and fixed. A separate visibility edge case marked a credential-buffer flush of whitespace as visible. Visibility now requires actual non-whitespace text. Strict completion checks, UTF-8 decoding and cancellation remain in place. |
+| Extraction, length, interruption | Streaming and nonstreaming mocked requests retained the full visible prose and Nexus bytes. Length, missing final event, empty output and interruption remain distinguishable. A logged response status or transport-attempt count alone does not establish receipt of a usable reply. |
+| OMP and model adherence | Structured parsing separates a valid wrapper, malformed wrapper, unrecognized markup, absent Nexus, interruption before the expected footer and a completed response missing a required footer. A recognized wrapper can be hidden by the native rendering preference. A structurally valid response still needs human review for semantic accuracy. The owner’s mixed Nexus results across three configurations leave rejection, truncation, model omission and rendering behavior open for future attempt-specific verification. |
+
+[Pinned prompt comparison and classified differences](SILLYTAVERN_PROMPT_PARITY_REPORT.md)
+
+## Changes
+
+- The Gateway maps HTTP rejection to fixed actionable local explanations and tracks available HTTP status, transport stage, SSE or JSON terminal evidence, finish reason and numeric usage. Timeout stages distinguish local preflight, DNS, connection or TLS, awaiting headers and reading the response body when observed. Local transport milestones cannot confirm remote receipt. Raw upstream error prose is excluded because providers can echo arbitrary request content or secrets.
+- Prompt Inspector opens the failed attempt directly from chat. Historical attempts label operation and state, and display the observed dispatch count, request and compilation fingerprints, elapsed time, streaming mode, completion evidence, finish, visible response, partial availability, reasoning signal and provider-reported token counts when available. Missing numbers and unknown terminal fields are explicitly unavailable. A saved provenance record can outlive the exact in-memory artifact. Preview is separately labeled.
+- The default export and **Copy Diagnostic** use allowlisted metadata. A separate confirmation can export the retained canonical and projected messages and the filtered visible response. A continuation's visible response field is the received suffix. The confirmation warns that the file can include narrative. Upstream error prose, authorization, hidden reasoning and permits are excluded. Retention stays in the bounded in-memory attempt cache, up to 12 records with a 512 KiB serialized content cap per record. A restart clears retained request and raw response evidence.
+- Chat displays structural diagnostics collapsed with a **Check Nexus** warning when applicable. **Raw Response** is available in assistant message actions and candidate controls. Provider details and diagnostic actions appear in the failure state. Existing Continue, Regenerate, alternative, swipe, and recovery paths retain their prior permissions and narrative acceptance rules.
+- Invalid proposals remain outside persistent state. A useful narrative can be accepted with an incomplete Nexus. No preset text, generation reinforcement, retry, auto-repair request, authorization rule or data schema was changed.
+
+## Verification
+
+The final runs kept all 221 Vitest and 21 Playwright cases and added ten Vitest cases and one browser case. TypeScript, package boundaries and the production build passed. The build reported a 502.08 kB main JavaScript chunk, above its 500 kB warning threshold. Mocked checks covered complete streaming and nonstreaming, stop and length, incomplete and missing terminal streams, empty and reasoning-only output, HTTP 400/422/429/500, timeout and cancellation. The browser verified full and missing Nexus, exact raw response access, failed Regenerate preserving the accepted head, and safe versus explicit export. Existing suites also exercised Continue, alternatives, swipes, revocation, credentials and regression-safe cancellation. [Exact commands and results](evidence/generation-reliability/TEST_RESULTS.md) · [Actual screenshots](evidence/generation-reliability/INDEX.md)
+
+## Owner-operated revalidation
+
+1. Open the existing isolated practice workspace using `.\tavern.cmd start practice`. Use a synthetic scene and the intended imported preset revision and scope. Connect only through the existing owner-authorized workflow, using the owner’s chosen allowance and verified provider terms.
+2. Keep the provider, model, synthetic context and prompt strategy fixed. Record Normal and a subsequent turn, then deliberately use Regenerate and Continue on an eligible incomplete reply. Use one setting change at a time if comparing streaming or maximum output. Keep the operation and effective settings with each sample.
+3. For a failure, stop the current check without repeating the request. Expand **Provider error details**, select **Inspect failed attempt** and use the default **Copy Diagnostic**. Save the two fingerprints, operation, reported HTTP status, timeout stage, finish, termination, and numeric usage where present. No historical wire result should be reconstructed from a later preview.
+4. For missing or malformed markup, compare the classification with **Raw Response** from that assistant message. Record whether the visible reply originally contained the wrapper and its close. Share only a redacted synthetic excerpt if needed. Check the selected narrative revision and state after a failed or cancelled operation.
+5. Disconnect after the session. Keep the new evidence local unless deliberately sharing the sanitized export. The hotfix did not perform live inference, discovery or external connection testing.
