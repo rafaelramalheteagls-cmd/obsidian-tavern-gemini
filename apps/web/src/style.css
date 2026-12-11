@@ -597,3 +597,40 @@ ol.engineTrace li:before{content:counter(engine-order) ". ";color:var(--gold)}
 .quickInspector {border:1px solid #6f503c;background:#251d21;border-radius:8px;padding:.5rem .7rem;margin:.2rem 0 .4rem}
 .quickInspector p {margin:.15rem 0;color:#e2c9b8}
 .quickInspector button {margin-top:.35rem}
+
+.shellSwitch{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--edge);border-radius:10px;background:#16171d;flex-shrink:0}
+.workspace header .shellSwitchButton,.connections header .shellSwitchButton{min-height:34px;min-width:0;padding:5px 10px;gap:6px;border-radius:7px;font-size:13px;color:#c9c4cd;white-space:nowrap}
+.workspace header .shellSwitchButton[aria-pressed="true"],.connections header .shellSwitchButton[aria-pressed="true"]{background:#332a29;color:var(--gold)}
+.shellSwitchButton svg{width:15px;height:15px}
+.shell[data-mode="tavern"]{grid-template-columns:minmax(0,1fr)}
+.shell[data-mode="tavern"] .workspaceNav,.shell[data-mode="tavern"] .workspaceDetails,.shell[data-mode="tavern"] .panelResize{display:none}
+.shell[data-mode="tavern"] .workspaceNav.open,.shell[data-mode="tavern"] .workspaceDetails.open{display:flex;position:fixed;z-index:5;height:100dvh;inset:0 auto 0 0;width:min(306px,88vw);padding-inline:17px}
+.shell[data-mode="tavern"] .workspaceNav.open{padding-inline:17px}
+.shell[data-mode="tavern"] .workspaceNav.open .brand{justify-content:flex-start;padding-inline:6px}
+.shell[data-mode="tavern"] .workspaceNav.open .brand span,.shell[data-mode="tavern"] .workspaceNav.open .primaryRoutes span{display:inline}
+.shell[data-mode="tavern"] .workspaceNav.open .chronicleNav{display:flex}
+.shell[data-mode="tavern"] .workspaceNav.open .primaryRoutes a{justify-content:flex-start}
+.shell[data-mode="tavern"] .workspaceDetails.open{inset:0 0 0 auto}
+.shell[data-mode="tavern"][data-menu="true"] .scrim,.shell[data-mode="tavern"][data-details="true"] .scrim{display:block;position:fixed;z-index:4;inset:0;border-radius:0}
+.drawerClose{display:inline-flex}
+.brand .drawerClose{margin-left:auto}
+.shell[data-mode="tavern"][data-menu="true"] .toolNewChat{visibility:hidden}
+.tavernToolStrip{display:flex;flex:0 0 auto;align-items:center;gap:6px;padding:6px clamp(12px,2.5vw,18px);border-bottom:1px solid var(--edge);background:#16171d;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tavernToolStrip::-webkit-scrollbar{display:none}
+.tavernToolStrip button{width:auto;justify-content:center;margin-bottom:0;flex-shrink:0}
+.tavernToolStrip .modePill{min-height:36px;padding:5px 11px;font-size:12.5px}
+.toolButton{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 10px;border:1px solid transparent;border-radius:8px;color:#ccc8d2;font-size:12.5px;white-space:nowrap}
+.toolButton:hover:not(:disabled){border-color:#3a3843;background:#23242c;color:#fff}
+.toolButton svg{width:15px;height:15px;color:var(--gold)}
+.toolDivider{width:1px;height:18px;background:var(--edge);flex-shrink:0;margin-inline:2px}
+.workspaceDetails dd>span{display:block}
+@media(max-width:760px){
+  .workspace header .shellSwitchButton,.connections header .shellSwitchButton{min-height:38px;padding:5px 8px;font-size:12px;gap:4px}
+  .workspace header h1,.connections header h1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tavernToolStrip{padding:6px 10px;gap:5px}
+  .tavernToolStrip .modePill,.toolButton{min-height:44px;padding:6px 10px;font-size:12.5px}
+}
+@media(max-width:520px){
+  .shellSwitchButton svg{display:none}
+}
+

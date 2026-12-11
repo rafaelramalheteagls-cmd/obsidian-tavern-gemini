@@ -6,10 +6,29 @@ import {schemaName,trackerIds} from './omp-copy.ts'
 
 const routes=['home','chronicles','chat','characters','personas','engine','settings'] as const
 export type Route=(typeof routes)[number]
+export type StudioRoute=Exclude<Route,'chat'>
+export type ShellMode='tavern'|'studio'
 export type Translator=(english:string,portuguese:string)=>string
 export function readRoute():Route {
   const fragment=location.hash.slice(1)
   return routes.find(route=>route===fragment)??'chat'
+}
+
+export function ShellSwitch({mode,onTavern,onStudio,t,generating,disabled}:{
+  mode:ShellMode;onTavern:()=>void;onStudio:()=>void;t:Translator;generating?:boolean;disabled?:boolean
+}){
+  return <div className="shellSwitch" role="group" aria-label={t('Workspace mode','Modo do espaço de trabalho')}>
+    <button type="button" className="shellSwitchButton" aria-pressed={mode==='tavern'}
+      disabled={disabled&&mode!=='tavern'}
+      title={generating&&mode==='studio'?t('Return to active generation in Tavern','Voltar à geração ativa na Taverna'):undefined}
+      onClick={onTavern}>
+      <Icon name="chat"/><span>{t('Tavern','Taverna')}</span>
+    </button>
+    <button type="button" className="shellSwitchButton" aria-pressed={mode==='studio'}
+      disabled={disabled&&mode!=='studio'} onClick={onStudio}>
+      <Icon name="sliders"/><span>{t('Studio','Estúdio')}</span>
+    </button>
+  </div>
 }
 
 const widthSteps={left:[216,248,280,312],right:[232,264,296,328]} as const

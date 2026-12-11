@@ -14,7 +14,8 @@ export const en = {
   hint:'Enter to send · Shift + Enter for a new line', draft:'Draft as Rowan', role:'Ferrymaster', discard:'Dismiss',
   included:'Included', disabled:'Disabled', clamped:'Adjusted depth', mode:'Mode', omitted:'Over budget',
   one:'message', many:'messages', openChat:'Choose a conversation', offline:'Scripted replies · No external requests',
-  character:'Character', system:'System', user:'User', assistant:'Assistant', actions:'Message actions'
+  character:'Character', system:'System', user:'User', assistant:'Assistant', actions:'Message actions',
+  tavern:'Tavern', studio:'Studio', workspaceMode:'Workspace mode', tavernTools:'Tavern tools', engineShort:'Engine'
 }
 export const pt:typeof en = {
   newChat:'Nova conversa', chats:'Conversas', local:'Somente local', language:'Idioma', open:'Abrir conversas',
@@ -32,5 +33,6 @@ export const pt:typeof en = {
   hint:'Enter para enviar · Shift + Enter para nova linha', draft:'Rascunho como Rowan', role:'Barqueira', discard:'Dispensar',
   included:'Incluído', disabled:'Desativado', clamped:'Profundidade ajustada', mode:'Modo', omitted:'Acima do limite',
   one:'mensagem', many:'mensagens', openChat:'Escolha uma conversa', offline:'Respostas pré-escritas · Sem solicitações externas',
-  character:'Personagem', system:'Sistema', user:'Usuário', assistant:'Assistente', actions:'Ações da mensagem'
+  character:'Personagem', system:'Sistema', user:'Usuário', assistant:'Assistente', actions:'Ações da mensagem',
+  tavern:'Taverna', studio:'Estúdio', workspaceMode:'Modo do espaço de trabalho', tavernTools:'Ferramentas da taverna', engineShort:'Motor'
 }

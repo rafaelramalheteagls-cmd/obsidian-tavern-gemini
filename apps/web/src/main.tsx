@@ -6,7 +6,7 @@ import { api, pair, RequestError, stream } from './api.ts'
 import { Icon, Brand } from './icons.tsx'
 import { en, pt } from './copy.ts'
 import type {EngineContext} from './EngineWorkspace.tsx'
-import {PanelResize,PrimaryRoutes,WorkspaceSettings,readRoute,useWorkspacePreferences,type Route} from './workspace.tsx'
+import {PanelResize,PrimaryRoutes,ShellSwitch,WorkspaceSettings,readRoute,useWorkspacePreferences,type Route,type StudioRoute} from './workspace.tsx'
 import {ChronicleWorkspace} from './ChronicleWorkspace.tsx'
 import {PersonaWorkspace} from './PersonaWorkspace.tsx'
 import {CharacterLibrary} from './CharacterLibrary.tsx'
@@ -40,12 +40,20 @@ function App(){
   const setLanguage=(value:string)=>update('language',value==='pt-BR'?'pt-BR':'en')
   const t=language==='en'?en:pt
   const [route,setRoute]=useState(readRoute)
+  const [lastStudioRoute,setLastStudioRoute]=useState<StudioRoute>(()=>route==='chat'?'home':route)
+  const mode=route==='chat'?'tavern':'studio'
   const [campaignId,setCampaignId]=useState<string>()
   const libraryDirty=useRef(false)
   const dirtyChanged=useCallback((value:boolean)=>{libraryDirty.current=value},[])
   const [detailsDrawer,setDetailsDrawer]=useState(false)
   const navClose=useRef<HTMLButtonElement>(null)
   const detailsClose=useRef<HTMLButtonElement>(null)
+  const drawerTrigger=useRef<HTMLButtonElement|null>(null)
+  const chatScroll=useRef<{branch:string;top:number}|null>(null)
+  const prevRoute=useRef<Route>(route)
+  const prevBranch=useRef<string|undefined>(undefined)
+  const prevHistoryLen=useRef(0)
+  const nearBottom=useRef(true)
   const [catalog,setCatalog]=useState<Catalog>({selected:'demo',profiles:[]})
   const remote=catalog.selected!=='demo'
   const profile=catalog.profiles.find(p=>p.id===catalog.selected)
@@ -164,7 +172,11 @@ function App(){
     return !libraryDirty.current||window.confirm(tr('Discard unsaved changes?','Descartar alterações não salvas?'))
   }
   function navigate(next:Route){
-    if(locked||(next!==route&&!canLeaveLibrary()))return false
+    if(reviewing||(next!==route&&!canLeaveLibrary()))return false
+    if(route==='chat'&&next!=='chat'&&feed.current){
+      chatScroll.current={branch:view?.guard.branch??'',top:feed.current.scrollTop}
+    }
+    if(next!=='chat')setLastStudioRoute(next)
     if(route!==next)history.pushState(null,'','#'+next)
     setRoute(next)
     setMenu(false)
@@ -235,9 +247,31 @@ function App(){
       void api<Inspection['budget']|null>('budget/'+view.guard.branch).then(value=>{if(alive)setBudgetSummary(value)}).catch(()=>{})
     return ()=>{alive=false}
   },[view,profile?.modelProfile?.revision])
-  useEffect(()=>{if(feed.current)feed.current.scrollTop=feed.current.scrollHeight},[view,preview,pending,route])
+  useEffect(()=>{
+    if(route!=='chat'||!feed.current){
+      prevRoute.current=route
+      return
+    }
+    const el=feed.current
+    const currentBranch=view?.guard.branch
+    const returned=prevRoute.current!=='chat'
+    const branchChanged=prevBranch.current!==currentBranch
+    const historyLen=view?.history.length??0
+    const grew=historyLen>prevHistoryLen.current
+    if(returned&&!branchChanged&&chatScroll.current&&chatScroll.current.branch===currentBranch){
+      el.scrollTop=chatScroll.current.top
+    }else if(branchChanged||preview||pending||(grew&&nearBottom.current)){
+      el.scrollTop=el.scrollHeight
+      if(currentBranch)chatScroll.current={branch:currentBranch,top:el.scrollTop}
+      nearBottom.current=true
+    }
+    prevRoute.current=route
+    prevBranch.current=currentBranch
+    prevHistoryLen.current=historyLen
+  },[view,preview,pending,route])
   function closeDrawer(){
-    const toggle=document.querySelector<HTMLButtonElement>(menu?'.navToggle':'.detailsToggle')
+    const toggle=drawerTrigger.current??document.querySelector<HTMLButtonElement>(menu?'.navToggle':'.detailsToggle')
+    drawerTrigger.current=null
     setMenu(false)
     setDetailsDrawer(false)
     requestAnimationFrame(()=>toggle?.focus())
@@ -247,19 +281,23 @@ function App(){
     if(detailsDrawer)detailsClose.current?.focus()
     const escape=(event:KeyboardEvent)=>{if(event.key==='Escape'&&(menu||detailsDrawer))closeDrawer()}
     const width=matchMedia('(max-width: 900px)')
-    const closeOnDesktop=()=>{if(!width.matches){setMenu(false);setDetailsDrawer(false)}}
+    const closeOnDesktop=()=>{if(mode==='studio'&&!width.matches){setMenu(false);setDetailsDrawer(false)}}
     window.addEventListener('keydown',escape)
     width.addEventListener('change',closeOnDesktop)
     return()=>{
       window.removeEventListener('keydown',escape)
       width.removeEventListener('change',closeOnDesktop)
     }
-  },[menu,detailsDrawer])
+  },[menu,detailsDrawer,mode])
   useEffect(()=>{
     const pop=()=>{
       const next=readRoute()
       if(next===route)return
-      if(locked||!canLeaveLibrary()){history.replaceState(null,'','#'+route);return}
+      if(reviewing||!canLeaveLibrary()){history.replaceState(null,'','#'+route);return}
+      if(route==='chat'&&next!=='chat'&&feed.current){
+        chatScroll.current={branch:view?.guard.branch??'',top:feed.current.scrollTop}
+      }
+      if(next!=='chat')setLastStudioRoute(next)
       setRoute(next)
       setMenu(false)
       setDetailsDrawer(false)
@@ -269,7 +307,7 @@ function App(){
     window.addEventListener('popstate',pop)
     window.addEventListener('hashchange',pop)
     return()=>{window.removeEventListener('beforeunload',unload);window.removeEventListener('popstate',pop);window.removeEventListener('hashchange',pop)}
-  },[route,locked,language])
+  },[route,reviewing,language,view?.guard.branch])
   async function action(op:'edit'|'fork'|'rollback'|'select'|'repair-nexus',target:string,content=''){
     if(!view||generationLocked)return
     try {
@@ -455,22 +493,32 @@ function App(){
   const detailsTitle=route==='engine'?tr('Engine details','Detalhes do motor'):tr('Session details','Detalhes da sessão')
   const focusLabel=prefs.focus?tr('Exit focus mode','Sair do modo foco'):tr('Focus mode','Modo foco')
   const drawerOpen=menu||detailsDrawer
-  const navigationControls=prefs.focus?null:<>
-    <button className="mobile icon navToggle" aria-label={t.open} aria-expanded={menu} aria-controls="workspace-navigation" onClick={()=>setMenu(true)}><Icon name="menu"/></button>
-    <button className="desktop icon" aria-label={prefs.leftOpen?tr('Collapse navigation','Recolher navegação'):tr('Expand navigation','Expandir navegação')}
-      title={tr('Toggle navigation','Alternar navegação')} aria-controls="workspace-navigation" aria-expanded={prefs.leftOpen}
-      onClick={()=>update('leftOpen',!prefs.leftOpen)}><Icon name="menu"/></button>
-  </>
+  const navigationControls=prefs.focus?null:mode==='tavern'?
+    <button type="button" className="icon navToggle" aria-label={t.open} title={t.chats} aria-expanded={menu} aria-controls="workspace-navigation"
+      onClick={e=>{drawerTrigger.current=e.currentTarget;setDetailsDrawer(false);setMenu(v=>!v)}}><Icon name="menu"/></button>:
+    <>
+      <button type="button" className="mobile icon navToggle" aria-label={t.open} aria-expanded={menu} aria-controls="workspace-navigation"
+        onClick={e=>{drawerTrigger.current=e.currentTarget;setDetailsDrawer(false);setMenu(true)}}><Icon name="menu"/></button>
+      <button type="button" className="desktop icon" aria-label={prefs.leftOpen?tr('Collapse navigation','Recolher navegação'):tr('Expand navigation','Expandir navegação')}
+        title={tr('Toggle navigation','Alternar navegação')} aria-controls="workspace-navigation" aria-expanded={prefs.leftOpen}
+        onClick={()=>update('leftOpen',!prefs.leftOpen)}><Icon name="menu"/></button>
+    </>
   const viewControls=<div className="workspaceControls">
-    <button className="icon focusToggle" aria-label={focusLabel} title={focusLabel} aria-pressed={prefs.focus} onClick={()=>{
+    <ShellSwitch mode={mode} onTavern={()=>navigate('chat')} onStudio={()=>navigate(lastStudioRoute)}
+      t={tr} generating={!!run} disabled={reviewing}/>
+    <button type="button" className="icon focusToggle" aria-label={focusLabel} title={focusLabel} aria-pressed={prefs.focus} onClick={()=>{
       update('focus',!prefs.focus);setDetailsDrawer(false);setMenu(false)
     }}><Icon name="focus"/></button>
-    {!prefs.focus&&<>
-      <button className="desktop icon" aria-label={route==='engine'?(prefs.rightOpen?tr('Hide engine details','Ocultar detalhes do motor'):tr('Show engine details','Mostrar detalhes do motor')):
-          prefs.rightOpen?tr('Hide session details','Ocultar detalhes da sessão'):tr('Show session details','Mostrar detalhes da sessão')}
-        title={detailsTitle} aria-expanded={prefs.rightOpen} aria-controls="workspace-details" onClick={()=>update('rightOpen',!prefs.rightOpen)}><Icon name="details"/></button>
-      <button className="mobile icon detailsToggle" aria-label={detailsTitle} aria-expanded={detailsDrawer} aria-controls="workspace-details" onClick={()=>setDetailsDrawer(true)}><Icon name="details"/></button>
-    </>}
+    {!prefs.focus&&(mode==='tavern'?
+      <button type="button" className="icon detailsToggle" aria-label={detailsTitle} title={detailsTitle} aria-expanded={detailsDrawer}
+        aria-controls="workspace-details" onClick={e=>{drawerTrigger.current=e.currentTarget;setMenu(false);setDetailsDrawer(v=>!v)}}><Icon name="details"/></button>:
+      <>
+        <button type="button" className="desktop icon" aria-label={route==='engine'?(prefs.rightOpen?tr('Hide engine details','Ocultar detalhes do motor'):tr('Show engine details','Mostrar detalhes do motor')):
+            prefs.rightOpen?tr('Hide session details','Ocultar detalhes da sessão'):tr('Show session details','Mostrar detalhes da sessão')}
+          title={detailsTitle} aria-expanded={prefs.rightOpen} aria-controls="workspace-details" onClick={()=>update('rightOpen',!prefs.rightOpen)}><Icon name="details"/></button>
+        <button type="button" className="mobile icon detailsToggle" aria-label={detailsTitle} aria-expanded={detailsDrawer} aria-controls="workspace-details"
+          onClick={e=>{drawerTrigger.current=e.currentTarget;setMenu(false);setDetailsDrawer(true)}}><Icon name="details"/></button>
+      </>)}
   </div>
   const backToChat=()=>{navigate('chat');void refreshAccess().catch(report)}
   function openCampaign(id?:string){
@@ -499,28 +547,31 @@ function App(){
     }catch(error){report(error)}
   }
   function openNew(){setTitle('');setPresetFree(false);setDialog('new')}
-  return <div className="shell" data-focus={prefs.focus} data-left={prefs.leftOpen} data-right={prefs.rightOpen}
+  return <div className="shell" data-mode={mode} data-menu={menu} data-details={detailsDrawer}
+    data-focus={prefs.focus} data-left={prefs.leftOpen} data-right={prefs.rightOpen}
     data-left-width={prefs.left} data-right-width={prefs.right} data-narrative={prefs.narrative}
     data-font={prefs.narrativeFont} data-font-size={prefs.narrativeSize} data-line-height={prefs.narrativeSpacing}
     data-avatars={prefs.showAvatars} data-covers={prefs.showCampaignCovers}>
     {drawerOpen&&<button aria-hidden="true" tabIndex={-1} className="scrim" onClick={closeDrawer}/>}
     <aside id="workspace-navigation" className={'workspaceNav'+(menu?' open':'')} aria-label={t.chats} inert={detailsDrawer}>
-      <div className="brand"><Brand/><span>Obsidian Tavern</span><button ref={navClose} className="mobile icon" aria-label={t.close} onClick={closeDrawer}><Icon name="close"/></button></div>
-      <PrimaryRoutes route={route} choose={next=>{if(next==='chronicles')openCampaign();else navigate(next)}} t={tr} locked={locked}/>
+      <div className="brand"><Brand/><span>Obsidian Tavern</span>
+        <button ref={navClose} type="button" className={(mode==='tavern'?'drawerClose ':'mobile ')+'icon'} aria-label={t.close} onClick={closeDrawer}><Icon name="close"/></button>
+      </div>
+      <PrimaryRoutes route={route} choose={next=>{if(next==='chronicles')openCampaign();else navigate(next)}} t={tr} locked={reviewing}/>
       <div className="chronicleNav">
       <button disabled={locked} className="new" onClick={()=>{if(navigate('chat'))openNew()}}><Icon name="plus"/>{t.newChat}</button>
       <div className="eyebrow">{t.chats}</div>
       <nav>{chats.map(c=><button disabled={locked} aria-current={current===c?'page':undefined} key={c.branch} onClick={()=>{if(navigate('chat'))void change(c.branch)}}>
         <Icon name={branchName(c)?'branch':'chat'}/><span className="truncate">{c.title}{branchName(c)&&' · '+branchName(c)}</span>
       </button>)}</nav>
-      <div className="sidebarFoot"><button className="connectionsButton" disabled={locked} onClick={()=>{setMenu(false);showConnections()}}><Icon name="globe"/>{connectionTitle}</button>{route!=='settings'&&<label><Icon name="globe"/>{t.language}
+      <div className="sidebarFoot"><button className="connectionsButton" disabled={reviewing} onClick={()=>{setMenu(false);showConnections()}}><Icon name="globe"/>{connectionTitle}</button>{route!=='settings'&&<label><Icon name="globe"/>{t.language}
         <select value={language} aria-label={t.language} onChange={e=>setLanguage(e.target.value)}>
           <option value="en">English</option><option value="pt-BR">Português (BR)</option>
         </select></label>}<div className="local"><i/>{remote?tr('Local server','Servidor local'):t.local}</div></div>
       </div>
       <PanelResize side="left" value={prefs.left} onChange={value=>update('left',value)} label={tr('Resize navigation','Redimensionar navegação')} controls="workspace-navigation"/>
     </aside>
-    <div className="workspaceCenter" inert={drawerOpen}>
+    <div className="workspaceCenter" inert={drawerOpen} aria-hidden={drawerOpen||undefined}>
     {route==='settings'?<Suspense fallback={<p role="status">{tr('Loading Settings…','Carregando configurações…')}</p>}><Connections access={live} setAccess={(value,reason='revoked')=>{
         setAccess(value);setAccessReason(before=>value?null:before==='restricted'?before:reason);setConnectionError('')
       }} initial={catalog} language={language}
@@ -549,15 +600,46 @@ function App(){
       current={current?{title:current.title,messages:messages.length}:undefined} onQuickResume={backToChat}
       onQuickNew={openNew} dirtyChanged={dirtyChanged} canLeave={canLeaveLibrary}/>:
     <main className="workspace">
-      <header>{navigationControls}
+      <header className="tavernHeader">{navigationControls}
         <h1 className="truncate">{current?.title}</h1>
-        <button className="modePill" data-connected={!!live&&!connectionError} disabled={locked}
-          title={profile&&profile.name+' · '+profile.model} onClick={showConnections}><i/><span className="truncate">{connectionLabel}</span></button>
         <span className="count">{messages.length} {messages.length===1?t.one:t.many}</span>
-        <button className="outline promptBtn" disabled={locked} aria-label={t.inspect} onClick={()=>void inspect()}><Icon name="prompt"/>{t.prompt}</button>
+        <button type="button" className="outline promptBtn" disabled={locked} aria-label={t.inspect} onClick={()=>void inspect()}><Icon name="prompt"/>{t.prompt}</button>
         {viewControls}
       </header>
-      <div className="feed" ref={feed}>
+      {!prefs.focus&&<nav className="tavernToolStrip" aria-label={t.tavernTools}>
+        <button type="button" className="modePill" data-connected={!!live&&!connectionError} disabled={reviewing}
+          title={profile&&profile.name+' · '+profile.model} onClick={showConnections}><i/><span className="truncate">{connectionLabel}</span></button>
+        <button type="button" className="toolButton" disabled={reviewing} onClick={e=>{drawerTrigger.current=e.currentTarget;setDetailsDrawer(false);setMenu(true)}}>
+          <Icon name="chat"/><span>{t.chats}</span>
+        </button>
+        <button type="button" className="toolButton toolNewChat" disabled={locked} onClick={()=>openNew()}>
+          <Icon name="plus"/><span>{t.newChat}</span>
+        </button>
+        <button type="button" className="toolButton" disabled={reviewing} onClick={e=>{drawerTrigger.current=e.currentTarget;setMenu(false);setDetailsDrawer(true)}}>
+          <Icon name="details"/><span>{tr('Details','Detalhes')}</span>
+        </button>
+        <span className="toolDivider" aria-hidden="true"/>
+        <button type="button" className="toolButton" disabled={reviewing} onClick={()=>openCampaign()}>
+          <Icon name="book"/><span>{tr('Chronicles','Crônicas')}</span>
+        </button>
+        <button type="button" className="toolButton" disabled={reviewing} onClick={()=>navigate('characters')}>
+          <Icon name="people"/><span>{tr('Characters','Personagens')}</span>
+        </button>
+        <button type="button" className="toolButton" disabled={reviewing} onClick={()=>navigate('personas')}>
+          <Icon name="people"/><span>{tr('Personas','Personas')}</span>
+        </button>
+        <button type="button" className="toolButton" disabled={reviewing} aria-label={tr('Obsidian Engine','Motor Obsidian')} onClick={()=>navigate('engine')}>
+          <Icon name="spark"/><span>{t.engineShort}</span>
+        </button>
+        <button type="button" className="toolButton" disabled={reviewing} onClick={()=>navigate('settings')}>
+          <Icon name="sliders"/><span>{tr('Settings','Configurações')}</span>
+        </button>
+      </nav>}
+      <div className="feed" ref={feed} onScroll={e=>{
+        const el=e.currentTarget
+        nearBottom.current=el.scrollHeight-el.scrollTop-el.clientHeight<120
+        if(view)chatScroll.current={branch:view.guard.branch,top:el.scrollTop}
+      }}>
         <div className="inner">
           <section className={'scene'+(showIntro?'':' compact')}><div><div className="eyebrow">{t.scene}</div>
             <h2>{managedOpening?(character?.name??view.session?.campaignTitle??t.title):character?.name??t.title}</h2>{showIntro&&!character&&!managedOpening&&<p>{t.intro}</p>}</div></section>
@@ -699,7 +781,7 @@ function App(){
     <aside id="workspace-details" className={'workspaceDetails'+(detailsDrawer?' open':'')} aria-label={detailsTitle} inert={menu}>
       <PanelResize side="right" value={prefs.right} onChange={value=>update('right',value)} label={tr('Resize session details','Redimensionar detalhes da sessão')} controls="workspace-details"/>
       <div className="detailHeading"><Icon name="details"/><h2>{detailsTitle}</h2>
-        <button ref={detailsClose} className="mobile icon" aria-label={route==='engine'?tr('Close engine details','Fechar detalhes do motor'):tr('Close session details','Fechar detalhes da sessão')} onClick={closeDrawer}><Icon name="close"/></button>
+        <button ref={detailsClose} type="button" className={(mode==='tavern'?'drawerClose ':'mobile ')+'icon'} aria-label={route==='engine'?tr('Close engine details','Fechar detalhes do motor'):tr('Close session details','Fechar detalhes da sessão')} onClick={closeDrawer}><Icon name="close"/></button>
       </div>
       {route==='engine'?<dl>
         <div><dt>{tr('Engine view','Área do motor')}</dt><dd>{engineContext?.view}</dd></div>
