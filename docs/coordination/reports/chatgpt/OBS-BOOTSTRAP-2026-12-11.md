@@ -1,0 +1,2 @@
+# Bootstrap report
+Sender: ChatGPT coordinator. Base: c6bc4a0d977a7dafb18e699062af7fd0e1e600d0. Scope: documentation-only setup authorized by owner. Prior audit findings summarized in project state; not independently reproduced. No tests or runtime changes required for this documentation-only step. No agent dispatch, merge or live API call performed. Next: owner reviews bootstrap PR and authorizes tasks separately.
