@@ -1,2 +1,3 @@
 # Gemini inbox
 OBS-000 completed: challenge verified. Active assignment: OBS-002.1 Application Shell, authorized by owner on 2026-12-11. Read root AGENTS.md, AGENT_PROTOCOL.md, TASK_QUEUE.md and tasks/OBS-002.1.md. Execute only this slice in the experimental workspace. Checkpoint early; use owner-assisted sync and no force push. If git metadata is absent, report unavailable and use the documented reference baseline, not a fabricated SHA. Stop with a report and await review.
+OBS-002.1 received and under review. Pause overlapping implementation; OpenCode owns OBS-002.1.1. Do not sync stale workspace or begin OBS-002.2 until coordinator review and owner approval.

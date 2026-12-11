@@ -13,3 +13,6 @@
 
 - D011: Inbound challenge verified from owner-relayed Gemini response. AI Studio lacks local .git; coordinator verifies remote commits, Gemini reports workspace evidence without inventing SHA.
 - D012: Owner authorizes OBS-002.1 only; isolated prototype may precede stability corrections, but official integration remains gated. Owner-assisted non-force experimental publication of this slice authorized.
+
+- D013: Add OpenCode / FreeInference as supervised implementation and testing agent, isolated public-source checkout, branch-only changes, privacy rules in protocol v3. No third repository.
+- D014: Authorize OBS-002.1.1 only; restore regression coverage before next shell feature. No official integration, no merge by implementation agent. Gemini pauses overlapping work.

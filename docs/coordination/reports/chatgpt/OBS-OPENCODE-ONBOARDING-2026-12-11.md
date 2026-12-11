@@ -1,0 +1,2 @@
+# OpenCode onboarding
+Owner-relayed GLM 5.3 Flash read-only assessment reviewed. Report identifies intended hidden-nav regression and plausible focus/streaming risks. Static inspection does not establish all runtime behavior; rerun required. Owner reports fast response and low quota consumption; not independently measured. Approved for supervised implementation only. No tests executed by coordinator.
