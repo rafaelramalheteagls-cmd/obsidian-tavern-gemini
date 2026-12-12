@@ -1,2 +1,2 @@
 # OpenCode inbox
-Read AGENTS.md and protocol v3. Execute only authorized OBS-002.1.1 per tasks/OBS-002.1.1.md. Start on experimental fix/obs-002.1.1 branch after fetching and verifying its head. Use public-source isolated checkout, no private data. Save incremental sanitized reports. Stop for review; no merge, no next task.
+OBS-002.1.1 reviewed and merged experimentally. Stop; no further edits or pushes. Gemini owns OBS-002.2.1. Await separate regression task authorization. When reactivated, fetch and reconcile current experimental main into a newly assigned branch; do not reset local changes or use private files. Protocol v3 applies.

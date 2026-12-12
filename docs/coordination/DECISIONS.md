@@ -16,3 +16,6 @@
 
 - D013: Add OpenCode / FreeInference as supervised implementation and testing agent, isolated public-source checkout, branch-only changes, privacy rules in protocol v3. No third repository.
 - D014: Authorize OBS-002.1.1 only; restore regression coverage before next shell feature. No official integration, no merge by implementation agent. Gemini pauses overlapping work.
+
+- D015: Owner approved experimental merge of OBS-002.1.1 reviewed head ccb4564. Experimental PR #1 merged at 3bb1f10e6176f19d5b6e5e76ce61e05c62d604ec. No official runtime integration. Stability and consolidation remain release gates.
+- D016: Owner authorizes Gemini OBS-002.2.1 only. Quick picker selects existing saved connection/model pairs; no new model-ID editing, discovery or authorization shortcuts. Preserve catalog selection scope and existing review/authorization semantics. Later parameter and preset slices remain proposed.

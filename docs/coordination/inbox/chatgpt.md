@@ -5,3 +5,5 @@ OBS-000 authorized: mirror coordination to experimental and verify inbound AI St
 
 OBS-000 challenge matched; Codex readiness received from owner. OBS-002.1 authorized, review experimental changes and report when owner requests. No automatic monitoring.
 Review OBS-002.1.1 branch and evidence after owner notification; no automatic polling. Do not merge without owner approval.
+
+OBS-002.1.1 reviewed and owner-approved merge completed. OBS-002.2.1 authorized; inspect actual experimental diff/reports after owner notification. No automatic monitoring; no official runtime integration.
