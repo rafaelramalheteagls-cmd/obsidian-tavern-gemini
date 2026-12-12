@@ -624,11 +624,44 @@ ol.engineTrace li:before{content:counter(engine-order) ". ";color:var(--gold)}
 .toolButton svg{width:15px;height:15px;color:var(--gold)}
 .toolDivider{width:1px;height:18px;background:var(--edge);flex-shrink:0;margin-inline:2px}
 .workspaceDetails dd>span{display:block}
+.quickProfileTrigger{border:1px solid #353641;background:#1d1e25}
+.quickProfileName{max-width:150px;color:#ece6e0}
+.quickProfileModel{max-width:145px;font-family:Consolas,"Courier New",monospace;font-size:11.5px;color:#b9b5c0}
+.quickProfileTrigger .quickProfileModel::before{content:"· ";color:#878392;font-family:"Segoe UI",system-ui,sans-serif}
+.modalBody h2{padding-right:34px}
+.quickPickerIntro{font-size:13px;color:var(--muted);margin:-8px 0 14px;line-height:1.5}
+.quickPickerCurrent{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px 14px;padding:12px 14px;border:1px solid #3d3e48;border-radius:11px;background:#17181e;margin-bottom:14px}
+.quickPickerCurrent>div{min-width:0;max-width:100%}
+.quickPickerMetaLabel{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:1.4px;color:#a19faa;margin-bottom:3px}
+.quickPickerCurrent strong{display:block;color:#f6e7d8;font-size:15px;overflow-wrap:anywhere}
+.quickPickerCurrent .quickPickerModel{display:block;margin-top:3px;max-width:none;font-size:12px;color:#c7c1cc;overflow-wrap:anywhere}
+.quickPickerStatusBlock{text-align:right;display:grid;gap:3px;justify-items:end}
+.quickPickerStatusBadge{font-size:12.5px;font-weight:600;color:#e8c4ac}
+.quickPickerStatusBadge[data-connected="true"]{color:#9cd9be}
+.quickPickerStatusBlock small{font-size:11.5px;color:var(--muted);max-width:220px;line-height:1.4}
+.quickPickerSearch{display:grid;gap:6px;margin-bottom:12px;font-size:13px;color:#ded6de}
+.quickPickerSearch input{margin-top:0;min-height:42px}
+.quickPickerList{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;max-height:36dvh;overflow-y:auto;padding:2px 1px;margin-bottom:16px;scrollbar-width:thin}
+.quickPickerItem{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:4px;width:100%;min-width:0;max-width:100%;text-align:left;padding:10px 12px;border:1px solid #373742;border-radius:10px;background:#181920;color:#e9e5e1}
+.quickPickerItem:hover:not(:disabled){background:#24252f;border-color:#5b4d45}
+.quickPickerItem[aria-pressed="true"]{background:#2d2424;border-color:#9f7459}
+.quickPickerItemHead{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;width:100%}
+.quickPickerName{font-weight:600;color:#f5eae0;min-width:0;flex:1 1 auto}
+.quickPickerItem[aria-pressed="true"] .quickPickerName{color:var(--gold)}
+.quickPickerState{font-size:11.5px;font-weight:600;color:var(--gold);flex-shrink:0}
+.quickPickerItemMeta{display:block;font-size:12px;color:#bab6c4;min-width:0;width:100%}
+.quickPickerMissing{color:#ebb28c;font-style:italic}
+.quickPickerEmpty{padding:14px;border:1px dashed #45424d;border-radius:10px;color:#c4becb;text-align:center;display:grid;gap:10px;justify-items:center;font-size:13px}
+.quickPickerEmpty button{min-height:36px;padding:6px 12px}
+.quickPickerFoot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--edge);padding-top:14px}
+.quickPickerFoot button{min-height:40px;padding:8px 13px}
 @media(max-width:760px){
   .workspace header .shellSwitchButton,.connections header .shellSwitchButton{min-height:38px;padding:5px 8px;font-size:12px;gap:4px}
   .workspace header h1,.connections header h1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .tavernToolStrip{padding:6px 10px;gap:5px}
   .tavernToolStrip .modePill,.toolButton{min-height:44px;padding:6px 10px;font-size:12.5px}
+  .quickPickerStatusBlock{text-align:left;justify-items:start}
+  .quickPickerFoot button,.quickPickerItem,.quickPickerSearch input{min-height:44px}
 }
 @media(max-width:520px){
   .shellSwitchButton svg{display:none}

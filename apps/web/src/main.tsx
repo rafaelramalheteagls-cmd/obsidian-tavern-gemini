@@ -13,6 +13,7 @@ import {CharacterLibrary} from './CharacterLibrary.tsx'
 import {assetUrl} from './CharacterEditor.tsx'
 import {continueNote} from './omp-copy.ts'
 import {AttemptDetails,attemptExplanation} from './AttemptDetails.tsx'
+import { QuickConnectionPicker } from './QuickConnectionPicker.tsx'
 import './style.css'
 
 const key=()=>crypto.randomUUID()
@@ -27,10 +28,12 @@ function OmpResponse(props:ComponentProps<typeof StructuredResponse>){
   </Suspense>
 }
 type StreamedOmp={contract:OmpContract;text:string;parsed:ParsedOmpResponse}
-function Modal({title,close,children,workspace=false}:{title:string;close:()=>void;children:ReactNode;workspace?:boolean}) {
+function Modal({title,close,children,workspace=false,busy=false}:{title:string;close:()=>void;children:ReactNode;workspace?:boolean;busy?:boolean}) {
   const ref=useRef<HTMLDialogElement>(null)
   useEffect(()=>{const d=ref.current!;d.showModal();return()=>d.close()},[])
-  return <dialog ref={ref} className={workspace?'inspectorDialog':undefined} aria-label={title} onCancel={close} onClick={e=>{if(e.target===ref.current)close()}}>
+  return <dialog ref={ref} className={workspace?'inspectorDialog':undefined} aria-label={title}
+    onCancel={e=>{if(busy)e.preventDefault();else close()}}
+    onClick={e=>{if(!busy&&e.target===ref.current)close()}}>
     {workspace?children:<div className="modalBody"><h2>{title}</h2>{children}</div>}
   </dialog>
 }
@@ -134,7 +137,12 @@ function App(){
   const [blocked,setBlocked]=useState(false)
   const [engineContext,setEngineContext]=useState<EngineContext>()
   const [menu,setMenu]=useState(false)
-  const [dialog,setDialog]=useState<'new'|'prompt'|'edit'|'raw'|null>(null)
+  const [dialog,setDialog]=useState<'new'|'prompt'|'edit'|'raw'|'picker'|null>(null)
+  const [selectingProfile,setSelectingProfile]=useState(false)
+  const [pickerError,setPickerError]=useState('')
+  const selectSeq=useRef(0)
+  const pickerTrigger=useRef<HTMLButtonElement|null>(null)
+  const wasPickerOpen=useRef(false)
   const [title,setTitle]=useState('')
   const [presetFree,setPresetFree]=useState(false)
   const [roleplayDefault,setRoleplayDefault]=useState<{name:string;binding:NonNullable<Inspection['binding']>}|null>(null)
@@ -165,8 +173,9 @@ function App(){
   const choices=view?.alternatives??[]
   const index=choices.indexOf(view?.guard.head??'')
   const locked=!!run||reviewing
+  const profileSwitchBlocked=locked||!!review||selectingProfile
   const archived=!!view?.session?.archived
-  const generationLocked=locked||archived
+  const generationLocked=locked||archived||selectingProfile
   const configuration=view?.session?.configuration.id
   function canLeaveLibrary(){
     return !libraryDirty.current||window.confirm(tr('Discard unsaved changes?','Descartar alterações não salvas?'))
@@ -190,8 +199,18 @@ function App(){
   }
   const close=()=>{
     if(review)void api('live/dismiss',{key:review.key,revision:review.revision}).catch(report)
-    setDialog(null);setReview(undefined);setInitialAttempt(undefined);setRaw('')
+    setDialog(null);setReview(undefined);setInitialAttempt(undefined);setRaw('');setPickerError('')
   }
+  useEffect(()=>{
+    if(dialog==='picker'){
+      wasPickerOpen.current=true
+      return
+    }
+    if(wasPickerOpen.current){
+      wasPickerOpen.current=false
+      if(route==='chat')requestAnimationFrame(()=>pickerTrigger.current?.focus({preventScroll:true}))
+    }
+  },[dialog,route])
   useEffect(()=>{
     if(!access||access.expires===null)return
     const timer=setTimeout(()=>void refreshAccess().catch(report),Math.min(2147483647,Math.max(0,access.expires-Date.now())))
@@ -246,7 +265,7 @@ function App(){
     if(view&&(view.model||view.session?.configuration.preset||profile?.modelProfile))
       void api<Inspection['budget']|null>('budget/'+view.guard.branch).then(value=>{if(alive)setBudgetSummary(value)}).catch(()=>{})
     return ()=>{alive=false}
-  },[view,profile?.modelProfile?.revision])
+  },[view,profile?.id,profile?.modelProfile?.revision])
   useEffect(()=>{
     if(route!=='chat'||!feed.current){
       prevRoute.current=route
@@ -531,8 +550,45 @@ function App(){
     }catch(error){report(error)}
   }
   const preferred=catalog.profiles.find(p=>p.id===view.session?.provider)
+  async function selectConnection(nextId:string){
+    if(profileSwitchBlocked)return false
+    if(nextId===catalog.selected){
+      setDialog(null);setPickerError('')
+      return true
+    }
+    const seq=++selectSeq.current
+    setSelectingProfile(true)
+    setPickerError('')
+    try{
+      const updated=await api<Catalog>('connections/select',nextId)
+      if(seq!==selectSeq.current)return false
+      inspectedDraft.current=undefined
+      setCatalog(updated)
+      setAccess(null)
+      setAccessReason(nextId==='demo'?'not-enabled':'profile-changed')
+      setReviewProfile(undefined)
+      setConnectionError('')
+      setInspection(undefined)
+      setLastPlan(false)
+      await refreshAccess()
+      if(seq!==selectSeq.current)return false
+      setDialog(null)
+      return true
+    }catch(error){
+      if(seq===selectSeq.current){
+        const code=error instanceof Error?error.message:''
+        setPickerError(code==='invalid-profile'
+          ?tr('That saved profile is no longer available. Refresh or check Settings.','Esse perfil salvo não está mais disponível. Atualize ou confira as Configurações.')
+          :tr('Could not switch profile. Existing selection kept.','Não foi possível trocar o perfil. Seleção atual mantida.'))
+        report(error)
+      }
+      return false
+    }finally{
+      if(seq===selectSeq.current)setSelectingProfile(false)
+    }
+  }
   async function usePreferred(){
-    if(!preferred||locked)return
+    if(!preferred||profileSwitchBlocked)return
     try{
       setCatalog(await api<Catalog>('connections/select',preferred.id))
       setReviewProfile(undefined);setConnectionError('')
@@ -607,8 +663,17 @@ function App(){
         {viewControls}
       </header>
       {!prefs.focus&&<nav className="tavernToolStrip" aria-label={t.tavernTools}>
-        <button type="button" className="modePill" data-connected={!!live&&!connectionError} disabled={reviewing}
+        <button type="button" className="modePill" data-connected={!!live&&!connectionError} disabled={reviewing||selectingProfile}
           title={profile&&profile.name+' · '+profile.model} onClick={showConnections}><i/><span className="truncate">{connectionLabel}</span></button>
+        <button ref={pickerTrigger} type="button" className="toolButton quickProfileTrigger"
+          disabled={profileSwitchBlocked} aria-haspopup="dialog" aria-expanded={dialog==='picker'}
+          aria-label={t.quickPicker+': '+(profile?profile.name:t.online)+(profile?' · '+(profile.model||tr('No model ID','Sem ID do modelo')):'')}
+          title={(profile?profile.name:t.online)+(profile?' · '+(profile.model||tr('No model ID','Sem ID do modelo')):'')}
+          onClick={()=>{setPickerError('');setDialog('picker')}}>
+          <Icon name="globe"/>
+          <span className="quickProfileName truncate">{profile?profile.name:t.online}</span>
+          {profile&&<span className="quickProfileModel truncate">{profile.model||tr('No model ID','Sem ID do modelo')}</span>}
+        </button>
         <button type="button" className="toolButton" disabled={reviewing} onClick={e=>{drawerTrigger.current=e.currentTarget;setDetailsDrawer(false);setMenu(true)}}>
           <Icon name="chat"/><span>{t.chats}</span>
         </button>
@@ -836,6 +901,21 @@ function App(){
           close={close} compile={mode=>void inspectOperation(mode)} activate={mode=>void inspectOperation(mode,true)}
           authorize={()=>{if(review)void send('normal',text,review)}} busy={reviewing} locked={locked} problem={inspectorProblem} initialAttempt={initialAttempt}/>
       </Suspense>
+    </Modal>}
+    {dialog==='picker'&&<Modal title={t.quickPicker} busy={selectingProfile} close={close}>
+      <QuickConnectionPicker
+        catalog={catalog}
+        connectionLabel={connectionLabel}
+        connectionNote={!remote?t.offline:connectionError?connectionError:live?'':inactiveReason}
+        connected={!!live&&!connectionError}
+        selecting={selectingProfile}
+        error={pickerError}
+        t={tr}
+        demoLabel={t.online}
+        onSelect={id=>{void selectConnection(id)}}
+        onManage={()=>{setDialog(null);setPickerError('');showConnections()}}
+        onClose={close}
+      />
     </Modal>}
   </div>
 }

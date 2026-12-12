@@ -15,7 +15,8 @@ export const en = {
   included:'Included', disabled:'Disabled', clamped:'Adjusted depth', mode:'Mode', omitted:'Over budget',
   one:'message', many:'messages', openChat:'Choose a conversation', offline:'Scripted replies · No external requests',
   character:'Character', system:'System', user:'User', assistant:'Assistant', actions:'Message actions',
-  tavern:'Tavern', studio:'Studio', workspaceMode:'Workspace mode', tavernTools:'Tavern tools', engineShort:'Engine'
+  tavern:'Tavern', studio:'Studio', workspaceMode:'Workspace mode', tavernTools:'Tavern tools', engineShort:'Engine',
+  quickPicker:'Connection and model'
 }
 export const pt:typeof en = {
   newChat:'Nova conversa', chats:'Conversas', local:'Somente local', language:'Idioma', open:'Abrir conversas',
@@ -34,5 +35,6 @@ export const pt:typeof en = {
   included:'Incluído', disabled:'Desativado', clamped:'Profundidade ajustada', mode:'Modo', omitted:'Acima do limite',
   one:'mensagem', many:'mensagens', openChat:'Escolha uma conversa', offline:'Respostas pré-escritas · Sem solicitações externas',
   character:'Personagem', system:'Sistema', user:'Usuário', assistant:'Assistente', actions:'Ações da mensagem',
-  tavern:'Taverna', studio:'Estúdio', workspaceMode:'Modo do espaço de trabalho', tavernTools:'Ferramentas da taverna', engineShort:'Motor'
+  tavern:'Taverna', studio:'Estúdio', workspaceMode:'Modo do espaço de trabalho', tavernTools:'Ferramentas da taverna', engineShort:'Motor',
+  quickPicker:'Conexão e modelo'
 }
