@@ -11,6 +11,7 @@ import {LoopbackGateway} from '../../packages/provider-gateway/src/index.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {Profiles} from '../../apps/server/src/profiles.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -76,7 +77,8 @@ test('connects with unlimited local limits, restores on restart and explicitly d
     expect((await page.locator('body').innerText()).includes(syntheticKey)).toBe(false)
     await page.screenshot({path:'test-results/live-access-usability/'+name+'.png',animations:'disabled'})
   }
-  const header=page.locator('.workspace header')
+  // The connection-state pill lives in the Tavern tool strip under the Phase 3.10.1 shell.
+  const header=page.getByRole('navigation',{name:'Tavern tools'})
   try{
     await context.route('**/*',route=>{
       const url=new URL(route.request().url())
@@ -87,6 +89,7 @@ test('connects with unlimited local limits, restores on restart and explicitly d
     await context.routeWebSocket('**/*',socket=>socket.close())
     await page.goto(host.link)
     await expect(header.getByRole('button',{name:'Demo',exact:true})).toBeVisible()
+    await openWorkspaceNavigation(page)
     await button('API Connections').click()
     await button('Copper Ferry Studio').click()
     await expect(settings).toContainText('Disconnected')

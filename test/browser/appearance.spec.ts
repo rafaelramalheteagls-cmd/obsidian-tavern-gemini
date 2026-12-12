@@ -11,6 +11,7 @@ import {PersonaService} from '../../apps/server/src/personas.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {workspacePreferences} from '../../packages/contracts/src/index.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -48,6 +49,7 @@ test('previews appearance, restores legacy layout and exercises all workspace ro
     await context.route('**/*',r=>new URL(r.request().url()).origin===host.origin?r.continue():r.abort())
     await context.routeWebSocket('**/*',ws=>ws.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await expect(route('Characters')).toBeVisible()
     const art=Buffer.from(await page.evaluate(()=>{
       const canvas=document.createElement('canvas')
@@ -81,6 +83,7 @@ test('previews appearance, restores legacy layout and exercises all workspace ro
     const campaign=manager.campaign({title:'Porto de Cobre',description:'Crônicas da baía, do farol e das primeiras travessias.',
       cover:image,character:character.character.id,defaultCharacterRevision:character.revision.id,defaultPersonaRevision:persona.revision.id})
     manager.create('owner',{key:'appearance-session',title:'Vigília da maré',campaign:campaign.id,provider:null,opening:{kind:'first'}})
+    await openWorkspaceNavigation(page)
     await route('Settings').click()
     await button('Appearance').click()
     await expect(page.locator('#settings-appearance')).toBeFocused()
@@ -114,6 +117,7 @@ test('previews appearance, restores legacy layout and exercises all workspace ro
     await expect(page.locator('.row .avatar').first()).toBeHidden()
     await expect(page.locator('.inner').first()).toHaveCSS('max-width','640px')
     await shot('02-custom-reading-desktop')
+    await openWorkspaceNavigation(page)
     await route('Settings').click()
     await button('Workspace').click()
     await setSelect('Navigation width','3')
@@ -137,10 +141,12 @@ test('previews appearance, restores legacy layout and exercises all workspace ro
     await expect(shell).toHaveAttribute('data-left','false')
     await expect(shell).toHaveAttribute('data-right','false')
     await persist(()=>button('Exit focus mode').click())
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await page.locator('.campaignCard').filter({hasText:'Porto de Cobre'}).getByRole('button',{name:'Open campaign'}).click()
     await button('Resume conversation').click()
     await expect(greeting).toBeVisible()
+    await openWorkspaceNavigation(page)
     await route('Settings').click()
     await button('Workspace').click()
     await shot('03-workspace-desktop')

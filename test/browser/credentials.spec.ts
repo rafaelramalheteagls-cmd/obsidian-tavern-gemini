@@ -12,6 +12,7 @@ import {openLocal} from '../../apps/server/src/http.ts'
 import {Profiles} from '../../apps/server/src/profiles.ts'
 import {unlock} from '../../apps/server/src/vault.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -78,6 +79,7 @@ test('manages a Windows key in the paired UI, keeps it across restart and probes
         !text.includes(key)&&!text.includes(replacement)))
     })
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await button('API Connections').click()
     await button('New profile').click()
     await page.getByLabel('Display name').fill('Synthetic key practice')
@@ -110,6 +112,7 @@ test('manages a Windows key in the paired UI, keeps it across restart and probes
     await host.close()
     host=await start()
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await button('API Connections').click()
     await expect(form()).toContainText('Encrypted record present')
     await expect(apiKey).toHaveValue('')

@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { openLocal } from '../../apps/server/src/http.ts'
 import { SqliteRepository } from '../../packages/database/src/index.ts'
 import { restrictNetwork } from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 let host:Awaited<ReturnType<typeof openLocal>>
 let root:string
@@ -102,6 +103,7 @@ test('T08 narrow layout, PT-BR, Unicode, keyboard and inert HTML',async({page})=
 test('Connections persist, renew, select and keep discovery and live actions gated',async({page})=>{
   const external:string[]=[]
   page.on('request',r=>{if(new URL(r.url()).origin!==host.origin)external.push(r.url())})
+  await openWorkspaceNavigation(page)
   await button(page,'API Connections').click()
   await button(page,'List demo models').click()
   await expect(page.getByRole('status')).toContainText('river-demo')
@@ -129,6 +131,7 @@ test('Connections persist, renew, select and keep discovery and live actions gat
   await expect(page.getByRole('heading',{name:'Settings',exact:true})).toBeVisible()
   await button(page,'Back to chat').click()
   await expect(page.getByText('Save the required API key in API Connections.')).toBeVisible()
+  await openWorkspaceNavigation(page)
   await page.locator('.sidebarFoot .connectionsButton').click()
   await expect(page.getByLabel('Response limit')).toHaveValue('731')
   await expect(page.getByRole('spinbutton',{name:'Temperature'})).toHaveValue('0')
@@ -137,7 +140,9 @@ test('Connections persist, renew, select and keep discovery and live actions gat
   await button(page,'Save connection').click()
   await expect(page.getByRole('heading',{name:'Updated fixture'})).toBeVisible()
   await button(page,'Back to chat').click()
+  await openWorkspaceNavigation(page)
   await page.getByRole('combobox').selectOption('pt-BR')
+  await page.keyboard.press('Escape')
   await page.setViewportSize({width:390,height:844})
   await button(page,'Abrir conversas').click()
   await page.locator('.sidebarFoot .connectionsButton').click()
@@ -156,6 +161,7 @@ test('BeaverNet synthetic review matches the proposed hash and cannot send witho
     const url=new URL(r.url())
     if(url.origin!==host.origin||url.pathname==='/api/live/send'||url.pathname.includes('/models'))outgoing.push(url.pathname)
   })
+  await openWorkspaceNavigation(page)
   await button(page,'API Connections').click()
   await button(page,'New profile').click()
   await page.getByLabel('Display name').fill('BeaverNet')
@@ -203,6 +209,9 @@ test('workspace routes, resize, focus and mobile drawers preserve an accepted ch
   const answer=page.getByText(/One flash for the ferry/)
   await expect(answer).toBeVisible()
   await expect(button(page,'Stop')).toHaveCount(0)
+  // The workspace-resize sidebars moved to Studio mode under the Phase 3.10.1 shell.
+  await button(page,'Studio').click()
+  await expect(page.locator('.shell')).toHaveAttribute('data-mode','studio')
   await expect(details.getByText('Messages',{exact:true})).toBeVisible()
   await expect(details.getByText('Offline demo',{exact:true})).toBeVisible()
   const navResize=page.getByRole('separator',{name:'Resize navigation'})
@@ -260,16 +269,22 @@ test('workspace routes, resize, focus and mobile drawers preserve an accepted ch
   await expect(button(page,'Exit focus mode')).toBeVisible()
   await expect(page.locator('.shell')).toHaveAttribute('data-narrative','wide')
   await button(page,'Exit focus mode').click()
+  if(await page.locator('.shell').getAttribute('data-mode')==='tavern')await button(page,'Studio').click()
   await expect(navResize).toHaveAttribute('aria-valuenow','280')
   await expect(detailsResize).toHaveAttribute('aria-valuenow','296')
   await button(page,'Collapse navigation').click()
   await expect(navigation.getByRole('link',{name:'Home',exact:true})).toBeVisible()
-  await expect(button(page,'New chat')).toBeHidden()
+  // Studio Home exposes a center-content 'New chat' action; the layout-specific intent of this
+  // assertion is that the navigation sidebar's own New chat control is hidden when collapsed.
+  await expect(navigation.getByRole('button',{name:'New chat',exact:true})).toBeHidden()
   await button(page,'Expand navigation').click()
   await button(page,'Hide session details').click()
   await expect(details).toBeHidden()
   await button(page,'Show session details').click()
   await expect(details).toBeVisible()
+  // The mobile steps assert chat-feed content, so return to Tavern before resizing.
+  await button(page,'Tavern').click()
+  await expect(page.locator('.shell')).toHaveAttribute('data-mode','tavern')
   await page.setViewportSize({width:390,height:844})
   await button(page,'Open conversations').click()
   await expect(button(page,'Close')).toBeFocused()

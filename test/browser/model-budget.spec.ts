@@ -9,6 +9,7 @@ import {Narrative} from '../../apps/server/src/index.ts'
 import {ModelLibrary} from '../../apps/server/src/models.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -54,7 +55,7 @@ test('configures pinned model revisions and inspects strict, history and unsuppo
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBe(page.viewportSize()!.width)
     await page.screenshot({path:'test-results/phase-3.6/'+name+'.png',animations:'disabled'})
   }
-  const settings=async()=>{await nav('Settings').click();await button('Model Profiles').click()}
+  const settings=async()=>{await openWorkspaceNavigation(page);await nav('Settings').click();await button('Model Profiles').click()}
   const openPrompt=async()=>{await button('Inspect prompt').click();await expect(dialog).toBeVisible()}
   const closePrompt=async()=>await dialog.getByRole('button',{name:'Close',exact:true}).click()
   try {
@@ -65,6 +66,7 @@ test('configures pinned model revisions and inspects strict, history and unsuppo
     })
     await context.routeWebSocket('**/*',socket=>socket.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await button('Harbor Watch').click()
     await settings()
     await expect(button('Leading instructions · r1')).toBeVisible()
@@ -126,6 +128,7 @@ test('configures pinned model revisions and inspects strict, history and unsuppo
     await expect(dialog.getByText('Provider-reported input / output / reasoning',{exact:false})).toContainText('356 / 14 / 2')
     await closePrompt()
 
+    await openWorkspaceNavigation(page)
     await button('Signal Tests').click()
     await openPrompt()
     await expect(dialog.getByText('This profile only allows system instructions before dialogue.')).toBeVisible()

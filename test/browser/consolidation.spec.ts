@@ -10,6 +10,7 @@ import {openLocal} from '../../apps/server/src/http.ts'
 import {Narrative} from '../../apps/server/src/index.ts'
 import {closing,fixtureRecord,footerRecords,opening,prose} from '../fixtures/omp.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -83,6 +84,7 @@ test('imports the reviewed reference and exercises its five operations through t
     })
     await context.routeWebSocket('**/*',socket=>socket.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await route('Obsidian Engine').click()
     await page.getByLabel('Import Obsidian preset',{exact:true}).setInputFiles({name:'Obsidian v0.9.9.7.json',mimeType:'application/json',buffer:bytes})
     const preview=page.getByRole('region',{name:'Import preview'})
@@ -118,17 +120,20 @@ test('imports the reviewed reference and exercises its five operations through t
     await button('Save Revision').click()
     await expect(page.getByRole('status')).toContainText('Revision saved')
     expect(repo.readPresets().presetRevisions[revision!.id]).toEqual(revision)
+    await openWorkspaceNavigation(page)
     await route('Characters').click()
     await button('New character').click()
     await page.getByLabel('Name',{exact:true}).fill('Mira Vale')
     await button('Save character').click()
     await expect.poll(()=>Object.keys(repo.readLibrary().characters)).toHaveLength(1)
+    await openWorkspaceNavigation(page)
     await route('Personas').click()
     await button('New persona').click()
     await page.getByLabel('Name',{exact:true}).fill('Rowan Reed')
     await page.getByLabel('Description',{exact:true}).fill('A fictional courier at the quay.')
     await button('Save persona').click()
     await expect.poll(()=>Object.keys(repo.readPersonas().personas)).toHaveLength(1)
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await button('New campaign').click()
     await page.getByLabel('Campaign title').fill('Copper Reach')
@@ -143,6 +148,7 @@ test('imports the reviewed reference and exercises its five operations through t
     const session=Object.values(repo.read().sessions).find(row=>row.title==='Third bell')!
     const branch=Object.values(repo.read().branches).find(row=>row.story===session.id)!.branch
     expect(app.view(branch).configuration?.preset).toBeUndefined()
+    await openWorkspaceNavigation(page)
     await route('Obsidian Engine').click()
     await button('Open preset · Obsidian v0.9.9.7').click()
     await page.getByLabel('Selected revision',{exact:true}).selectOption(revision!.id)
@@ -160,9 +166,11 @@ test('imports the reviewed reference and exercises its five operations through t
     await button('Bind selected revision').click()
     await expect.poll(()=>app.view(branch).configuration?.preset?.revision).toBe(revision!.id)
     await shot('07-session-binding',page.getByRole('region',{name:'Preset bindings'}))
+    await openWorkspaceNavigation(page)
     await route('Chronicles').click()
     await page.locator('.campaignCard').filter({hasText:'Copper Reach'}).getByRole('button',{name:'Open campaign'}).click()
     await page.locator('.sessionCard').filter({hasText:'Third bell'}).getByRole('button',{name:'Resume conversation'}).click()
+    await openWorkspaceNavigation(page)
     await route('Settings').click()
     await button('Model Profiles').click()
     await button('New model profile').click()
@@ -289,6 +297,7 @@ test('imports the reviewed reference and exercises its five operations through t
     },{key:'8eaaed36-eda8-4887-996d-ff6e9634f09c',guard:app.view(branch).guard,configuration:app.view(branch).configuration!.id,
       mode:'normal',text:'What does the coast look like?'})
     const unified=await compilePreview()
+    await openWorkspaceNavigation(page)
     await route('Settings').click()
     await button('Appearance').click()
     await Promise.all([page.waitForResponse(r=>r.url().endsWith('/api/workspace/preferences')&&r.request().method()==='POST'&&r.ok()),

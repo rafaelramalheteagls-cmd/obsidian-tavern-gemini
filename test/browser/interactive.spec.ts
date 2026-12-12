@@ -9,6 +9,7 @@ import { SqliteRepository } from '../../packages/database/src/index.ts'
 import { LoopbackGateway } from '../../packages/provider-gateway/src/index.ts'
 import { openLocal } from '../../apps/server/src/http.ts'
 import { restrictNetwork } from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test('paired web review, explicit send, reload and mobile pre-header stop on loopback',async({page,context})=>{
@@ -37,6 +38,7 @@ test('paired web review, explicit send, reload and mobile pre-header stop on loo
     await context.route('**/*',r=>new URL(r.request().url()).origin===host.origin?r.continue():r.abort())
     await context.routeWebSocket('**/*',ws=>ws.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await button('API Connections').click()
     await button('New profile').click()
     await page.getByLabel('Display name').fill('Loopback · Offline test')
@@ -70,7 +72,9 @@ test('paired web review, explicit send, reload and mobile pre-header stop on loo
     await expect(page.getByText('The last boat leaves at dusk.')).toBeVisible()
     expect((await page.content()).includes(secret)).toBe(false)
     await page.screenshot({path:'test-results/live-chat.png'})
+    await openWorkspaceNavigation(page)
     await page.getByRole('combobox').selectOption('pt-BR')
+    await page.keyboard.press('Escape')
     await page.setViewportSize({width:390,height:844})
     await button('Abrir conversas').click()
     await button('Conexões de API').click()

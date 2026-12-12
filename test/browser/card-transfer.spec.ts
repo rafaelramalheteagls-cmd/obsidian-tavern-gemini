@@ -7,6 +7,7 @@ import {SqliteRepository} from '../../packages/database/src/index.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {v2Fixture,v3Fixture} from '../fixtures/card-fixtures.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -50,6 +51,7 @@ test('previews and confirms PNG imports, handles duplicates and reviews a lossy 
     const good=Buffer.from(attachCard(clean,'ccv3',JSON.stringify(v3Fixture())))
     const split=clean.length-12
     const mixed=Buffer.concat([clean.subarray(0,split),malformed.subarray(split,-12),v2.subarray(split,-12),clean.subarray(-12)])
+    await openWorkspaceNavigation(page)
     await page.getByRole('link',{name:'Characters',exact:true}).click()
     await button('Import card').click()
     const choose=async(name:string,buffer:Buffer)=>{

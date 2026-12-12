@@ -11,6 +11,7 @@ import { LoopbackGateway } from '../../packages/provider-gateway/src/index.ts'
 import { openLocal } from '../../apps/server/src/http.ts'
 import { Profiles } from '../../apps/server/src/profiles.ts'
 import { restrictNetwork } from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -94,6 +95,7 @@ test('owner chat, local swipes, interrupted recovery, revocation and bilingual e
     await page.setViewportSize({width:390,height:844})
     await shot(17)
     await page.setViewportSize({width:1920,height:1080})
+    await openWorkspaceNavigation(page)
     await click('API Connections')
     await click('River studio')
     await click('Select profile')
@@ -171,11 +173,14 @@ test('owner chat, local swipes, interrupted recovery, revocation and bilingual e
     await expect(button('Connection error')).toBeVisible()
     await shot(14)
     await click('Branch here')
-    await expect(page.locator('nav button')).toHaveCount(2)
+    // Scope the conversation count to the sidebar conversation list (tool strip is a separate nav).
+    await expect(page.locator('.chronicleNav nav button')).toHaveCount(2)
     await shot(15)
+    await openWorkspaceNavigation(page)
     await page.getByRole('combobox').selectOption('pt-BR')
     await shot(16)
     await page.getByRole('combobox').selectOption('en')
+    await page.keyboard.press('Escape')
     await page.setViewportSize({width:390,height:844})
     await page.locator('.feed').evaluate(e=>e.scrollTop=0)
     await shot(18)

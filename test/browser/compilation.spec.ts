@@ -11,6 +11,7 @@ import {PresetLibrary} from '../../apps/server/src/presets.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {captureGateway,literalPreset} from '../fixtures/compilation.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -52,6 +53,7 @@ test('shows complete and blocked compilations, dispatches the exact reviewed fix
     })
     await context.routeWebSocket('**/*',socket=>socket.close())
     await page.goto(host.link)
+    await openWorkspaceNavigation(page)
     await button('Synthetic ferry').click()
     await input.fill('Where does the lantern mark the landing?')
     const inspect=page.waitForResponse(response=>response.url().endsWith('/api/inspect/preview')&&response.ok())
@@ -74,6 +76,7 @@ test('shows complete and blocked compilations, dispatches the exact reviewed fix
     expect(calls.map(item=>item.content)).toEqual([reviewed.messages])
     expect(Object.values(repo.read().attempts)[0]?.compilation?.planDigest).toBe(reviewed.digest)
 
+    await openWorkspaceNavigation(page)
     await button('Unresolved reference').click()
     await input.fill('Keep this unsent.')
     await button('Inspect prompt').click()
@@ -88,7 +91,9 @@ test('shows complete and blocked compilations, dispatches the exact reviewed fix
     expect(app.view(second).history).toEqual([])
     expect(Object.keys(repo.read().attempts)).toHaveLength(1)
     await dialog.getByRole('button',{name:'Close',exact:true}).click()
+    await openWorkspaceNavigation(page)
     await page.getByRole('combobox',{name:'Language',exact:true}).selectOption('pt-BR')
+    await page.keyboard.press('Escape')
     await page.setViewportSize({width:390,height:844})
     await button('Inspecionar prompt').click()
     await expect(page.getByRole('region',{name:'Estado da compilação'})).toContainText('Compilação bloqueada')

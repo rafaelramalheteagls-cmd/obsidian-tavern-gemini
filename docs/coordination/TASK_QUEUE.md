@@ -10,3 +10,6 @@ REVIEWED (read-only challenge matched in owner-relayed response). Gemini reads t
 
 ## OBS-002.1 — Application Shell
 AUTHORIZED 2026-12-11. Gemini only, experimental repository only. Follow [task specification](tasks/OBS-002.1.md). Owner may sync approved experimental checkpoints without force push. No official code publication or integration. Stop after this slice and submit evidence. OBS-001 and Codex Cloud remain deferred.
+
+## OBS-002.1.1 — Application Shell Regression & Polish
+AUTHORIZED 2026-12-11 for OpenCode / GLM 5.3 Flash only. OBS-002.1 published at dfd525efed71c8197fdc95c694c53d4cd06ea6e7; review incomplete, regression gate open. See [specification](tasks/OBS-002.1.1.md). Dedicated experimental branch fix/obs-002.1.1; no merge. Gemini pauses overlapping changes; OBS-002.2 and later remain proposed. OBS-001 and Codex Cloud deferred.

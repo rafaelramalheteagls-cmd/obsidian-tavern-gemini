@@ -6,6 +6,7 @@ import {SqliteRepository} from '../../packages/database/src/index.ts'
 import {PersonaService} from '../../apps/server/src/personas.ts'
 import {openLocal} from '../../apps/server/src/http.ts'
 import {restrictNetwork} from '../network.ts'
+import {openWorkspaceNavigation} from './navigation.ts'
 
 test.beforeAll(()=>restrictNetwork())
 test.use({viewport:{width:1920,height:1080},deviceScaleFactor:1})
@@ -49,6 +50,7 @@ test('personas manage defaults and revisions without changing an existing chroni
     ] as const){
       personas.save({fields:{name,description,avatar:null,background:'',appearance:'',personality:'',privateNotes:''},tags:[tag]})
     }
+    await openWorkspaceNavigation(page)
     await route('Personas').click()
     await expect(card('Ansel Fen')).toBeVisible()
     await button('New persona').click()
@@ -91,6 +93,7 @@ test('personas manage defaults and revisions without changing an existing chroni
     await shot('02-global-default-desktop')
     await newChat('Winter crossing')
     await inspect('A winter courier','Navigator')
+    await openWorkspaceNavigation(page)
     await route('Personas').click()
     await card('Lark Reed').getByRole('button',{name:'Open editor',exact:true}).click()
     await page.getByLabel('Name',{exact:true}).fill('Lark the Navigator')
@@ -118,10 +121,12 @@ test('personas manage defaults and revisions without changing an existing chroni
     await page.getByLabel('Search personas').fill('')
     await page.reload()
     await expect(card('Lark the Navigator').getByText('Global default',{exact:true})).toBeVisible()
+    await openWorkspaceNavigation(page)
     await button('Winter crossing').click()
     await inspect('A winter courier','A navigator')
     await newChat('Northern ice')
     await inspect('A navigator familiar','A winter courier')
+    await openWorkspaceNavigation(page)
     await route('Personas').click()
     await page.setViewportSize({width:390,height:844})
     await shot('05-persona-library-mobile')
