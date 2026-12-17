@@ -1,0 +1,11 @@
+.semanticStory { overflow-wrap: anywhere; min-width: 0; }
+.semanticStory pre { white-space: pre-wrap; }
+.semanticPanel { margin-block: 1rem; padding: .6rem; border: 1px solid #727882; border-radius: .5rem; }
+.semanticPanel header { display: flex; align-items: center; justify-content: space-between; gap: .4rem; flex-wrap: wrap; }
+.semanticStory button { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; padding: .4rem; border-radius: .4rem; }
+.semanticStory :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+/* The containing box is outside the shadow host. No author sheet is installed. */
+.semanticPanel .containment { contain: layout paint style; isolation: isolate; overflow: auto; padding: .25rem; }
+.semanticPanel iframe { border: 0; display: block; width: 100%; height: 11rem; background: white; }
+.semanticPanel[data-expanded=true] iframe { height: 80dvh; }
+.semanticPanel[data-expanded=false] .containment { max-height: 22rem; }
