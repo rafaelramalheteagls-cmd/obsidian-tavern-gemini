@@ -1,0 +1,15 @@
+# OBS-RES-002 — Renderer lifecycle addendum
+Read-only source research. No upstream execution, copying, installation or implementation authorization.
+## References
+TauriTavern https://github.com/Darkatse/TauriTavern/tree/9e19cdfae3044ec95ca99b84e220abb5d3ca37d7
+SillyBunny https://github.com/SillyBunnyTeam/SillyBunny/tree/5bbceac46c57f79671fe83ec8857d8a7ba47e337
+Both pinned LICENSE headers identify AGPL v3. Full licensing implications and compatibility review pending; no code reuse authorized.
+## Evidence
+TauriTavern: tests/regex-worker-contract.test.mjs inspected: replacement semantics, shared worker, allowSlow, simulated timeout termination. tests/webview/message-render-transaction.test.mjs inspected: wrapper identity preservation for JS-Slash-Runner and LittleWhiteBox, staged node commit once. Not proof of iframe state survival or security. Prior branch source inspection found per-script timeout and 30 FPS default visual scheduler; exact pinned implementation recheck pending. Extension compatibility is distinct from passive HTML/CSS.
+SillyBunny: tests/chat-render-lifecycle-stream-buffer.test.js and tests/chat-render-lifecycle-render-window.test.js inspected: coalescing latest writes per message, immediate final flush, cancellation, nested writes, window default 100/max 200 and paging anchor. Prior branch source inspection found aggressive window default 5. No tests executed, no performance superiority established.
+## Local inventory
+Obsidian main dd97ddb8f95455170df680e126461d6d0c3c3b7d. apps/web/src/display-window.ts: 32-entry cache, 12 selected visible rows, one active request, cancellation on exit, authority checks, teardown. LocalDisplay.tsx: pinned scope checks, cross-tab revocation, expiry, original fallback and NarrativeText projection. NarrativeText.tsx: React memo/useMemo, literal streaming path, parsed completed text. main.tsx inspected matching lines only: streaming and OMP paths present; frame coalescing and total DOM bounds not established. apps/web/package.json has React and spelling dependencies, no DOMPurify or PostCSS declared directly.
+## Design implications (candidate)
+Reuse current visibility and authority lifecycle, do not replace isolated regex worker with browser worker. Passive HTML/CSS compatibility first; extension runtime separately scoped, no arbitrary scripts. Shared lifecycle concepts for narrative, OMP and compatible HTML, without forcing a common cache implementation. Consider bounded completed projection cache, transient stream state, frame coalescing and stable interface identity; measure before adding complexity. Preserve raw accepted messages and final exact revision, invalidate on edits/swipes/revocation, no stale writes. Test final flush, cancellation, unchanged identity, changed content teardown, scroll anchors and bounded resources.
+## Remaining
+Pinned ST renderer inspection, remaining license checks, CSS parser/sanitizer dependency evaluation, exact local streaming and history call sites, representative synthetic compatibility fixtures, architecture decision and separately authorized prototype. No runtime change or benchmark in this round.
